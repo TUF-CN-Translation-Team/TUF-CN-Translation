@@ -62,9 +62,6 @@
     },
     "rankReady": {
       "label": "可定级"
-    },
-    "fourVote": {
-      "label": "4+ 评级"
     }
   },
   "flows": {

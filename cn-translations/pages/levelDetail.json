@@ -66,6 +66,10 @@
       "value": "{{count}}",
       "tooltip": "共 {{total}} 次，共 {{unique}} 人"
     },
+    "lowestKeyCount": {
+      "label": "最低键数",
+      "value": "{{player}} | {{count}}K"
+    },
     "waiting": "加载中……"
   },
   "info": {
@@ -121,7 +125,8 @@
   },
   "components": {
     "clearCard": {
-      "feeling": "体感难度："
+      "feeling": "体感难度：",
+      "expected": "预期难度："
     }
   },
   "errors": {
@@ -172,8 +177,15 @@
     "judgementLPerfect": "稍慢",
     "judgementLate": "太慢"
   },
+  "toCurationPending": {
+    "header": "正在精选评级中……",
+    "number": "精选评级",
+    "message": "精选信息",
+    "noDetails": "未填写额外精选信息。",
+    "open": "在精选页面中查看"
+  },
   "toRatePending": {
-    "header": "正在评级中……",
+    "header": "正在重评中……",
     "rerateNumber": "请求评级",
     "requesterFR": "请求评级",
     "rerateMessage": "重评信息",

@@ -26,7 +26,9 @@
     "single": "单点",
     "split": "拆分",
     "requestExportDefault": "默认",
-    "requestExportFilters": "使用筛选"
+    "requestExportFilters": "使用筛选",
+    "player": "玩家",
+    "creator": "创作者"
   },
   "accessDenied": {
     "title": "拒绝访问",
