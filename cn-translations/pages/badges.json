@@ -1,813 +1,813 @@
 {
   "meta": {
-    "title": "Badges",
-    "description": "Collectable player and creator badges"
+    "title": "徽章",
+    "description": "可收集的玩家和创作者徽章"
   },
-  "open": "Badges",
-  "title": "Badges",
-  "empty": "No badges to show yet.",
-  "locked": "Locked",
-  "earned": "Earned",
-  "tier": "Tier {{tier}}",
+  "open": "徽章",
+  "title": "徽章",
+  "empty": "暂无可显示的徽章。",
+  "locked": "未解锁",
+  "earned": "已获得",
+  "tier": "等级 {{tier}}",
   "credit": "{{credit}} / {{next}}",
   "creditUnit": "{{credit}} {{unit}}",
   "creditNextUnit": "{{credit}} / {{next}} {{unit}}",
-  "creditChart": "Chart {{credit}}",
-  "reviewHint": "A reviewer awards this badge. The clear video needs to show a webcam.",
+  "creditChart": "关卡 {{credit}}",
+  "reviewHint": "该徽章由审核员手动授予，通关视频需包含手元。",
   "units": {
-    "day": "day",
-    "days": "days",
-    "key": "key",
-    "keys": "keys",
-    "perfect": "perfect",
-    "perfects": "perfects"
+    "day": "天",
+    "days": "天",
+    "key": "键",
+    "keys": "键",
+    "perfect": "个完美",
+    "perfects": "个完美"
   },
-  "saveEquip": "Save slots",
-  "saved": "Badge slots saved",
-  "saveFailed": "Could not save badge slots",
-  "loadFailed": "Could not load badges",
-  "confirmAccuracy": "Accuracy {{value}}",
-  "confirmJudgements": "Judgements {{value}}",
-  "search": "Search",
-  "searchPlaceholder": "Badge name",
-  "status": "Status",
-  "statusAll": "All",
-  "statusEarned": "Earned",
-  "statusLocked": "Locked",
-  "statusEquipped": "Equipped",
-  "tone": "Mark",
-  "toneAll": "All marks",
-  "tonePurple": "Purple",
-  "tonePlain": "Standard",
-  "showing": "Showing {{count}} of {{total}}",
-  "noMatches": "No badges match these filters.",
+  "saveEquip": "保存展示槽位",
+  "saved": "徽章展示槽位已保存",
+  "saveFailed": "无法保存徽章展示槽位",
+  "loadFailed": "无法加载徽章",
+  "confirmAccuracy": "精准度 {{value}}",
+  "confirmJudgements": "判定 {{value}}",
+  "search": "搜索",
+  "searchPlaceholder": "徽章名称",
+  "status": "状态",
+  "statusAll": "全部",
+  "statusEarned": "已获得",
+  "statusLocked": "未解锁",
+  "statusEquipped": "已装备",
+  "tone": "样式",
+  "toneAll": "所有样式",
+  "tonePurple": "紫色",
+  "tonePlain": "标准",
+  "showing": "正在显示 {{count}} / {{total}}",
+  "noMatches": "没有符合当前筛选条件的徽章。",
   "help": {
-    "title": "Badge engine",
-    "subtitle": "Every list, field, and structure a grant script can use.",
-    "close": "Close",
-    "examplesTitle": "Examples",
+    "title": "徽章引擎",
+    "subtitle": "授予脚本可用的所有列表、字段与语法结构。",
+    "close": "关闭",
+    "examplesTitle": "示例",
     "sections": {
       "lists": {
-        "title": "Lists",
-        "intro": "These names are always in scope. Each item is a row of fields. A placeholder 5/40/5 sheet keeps its chart fields, but its accuracy and judgement fields are empty.",
+        "title": "列表",
+        "intro": "这些名称在作用域中始终可用，每一项均为一行字段数据。5/40/5 占位判定表会保留其关卡字段，但精准度与判定字段为空。",
         "fields": {
           "clears": {
-            "title": "Player clears",
-            "desc": "Public clears by this player."
+            "title": "玩家通关记录",
+            "desc": "该玩家的公开通关记录。"
           },
           "levels": {
-            "title": "Charts",
-            "desc": "Public charts."
+            "title": "关卡列表",
+            "desc": "所有公开关卡。"
           },
           "mine": {
-            "title": "Credited or cleared charts",
-            "desc": "Charts this creator is credited on, or charts this player has cleared. Same fields as levels."
+            "title": "参与制作或已通关关卡",
+            "desc": "该创作者署名参与的关卡，或该玩家已通关的关卡。字段结构与 levels 相同。"
           },
           "ratings": {
-            "title": "Ratings",
-            "desc": "Rows of <code>levelId</code> and <code>week</code> for ratings by this user."
+            "title": "评级记录",
+            "desc": "包含该用户评级记录的 <code>levelId</code> 和 <code>week</code> 字段的行数据。"
           }
         }
       },
       "clearFields": {
-        "title": "Clear fields",
-        "intro": "Read these from a row in clears. Names are case-sensitive.",
+        "title": "通关字段",
+        "intro": "从 clears 的每一行中读取。字段名区分大小写。",
         "fields": {
           "passId": {
-            "title": "Clear id",
-            "desc": "Number. The pass id."
+            "title": "通关记录 ID",
+            "desc": "数字。通关记录的 ID。"
           },
           "levelId": {
-            "title": "Chart id",
-            "desc": "Number. The chart this clear is on."
+            "title": "关卡 ID",
+            "desc": "数字。该通关记录对应的关卡 ID。"
           },
           "identity": {
-            "title": "Identity key",
-            "desc": "Text. Charts collapsed by the badge identity share one key."
+            "title": "归并标识键",
+            "desc": "文本。按徽章归并标识合并的关卡共享同一个键。"
           },
           "speed": {
-            "title": "Speed",
-            "desc": "Number, such as 1 or 2. Null when the clear has no speed."
+            "title": "飙速",
+            "desc": "数字，例如 1 或 2。若该通关记录未设置飙速则为 null。"
           },
           "keyCount": {
-            "title": "Key count",
-            "desc": "Number of keys, or null."
+            "title": "按键数",
+            "desc": "按键数量，或 null。"
           },
           "difficulty": {
-            "title": "Current difficulty",
-            "desc": "Text. The chart's difficulty name now, such as G10."
+            "title": "当前难度",
+            "desc": "文本。该关卡当前的难度名称，例如 G10。"
           },
           "difficultyAt": {
-            "title": "Difficulty at upload",
-            "desc": "Text. The difficulty name when the clear was uploaded."
+            "title": "上传时难度",
+            "desc": "文本。上传该通关记录时的关卡难度名称。"
           },
           "family": {
-            "title": "Current family",
-            "desc": "Text. The family of the current difficulty, such as G, U, GQ, UQ, or QQ."
+            "title": "当前难度大类",
+            "desc": "文本。当前难度所属的大类，例如 G、U、GQ、UQ 或 QQ。"
           },
           "familyAt": {
-            "title": "Family at upload",
-            "desc": "Text. The family of difficultyAt."
+            "title": "上传时难度大类",
+            "desc": "文本。difficultyAt 所属的难度大类。"
           },
           "song": {
-            "title": "Song title",
-            "desc": "Text. Empty when the chart has no song title."
+            "title": "歌曲名称",
+            "desc": "文本。当关卡没有歌曲名称时为空。"
           },
           "songId": {
-            "title": "Song id",
-            "desc": "Number, or null."
+            "title": "歌曲 ID",
+            "desc": "数字，或 null。"
           },
           "durationMs": {
-            "title": "Length",
-            "desc": "Chart length in milliseconds, or null."
+            "title": "时长",
+            "desc": "关卡时长（毫秒），或 null。"
           },
           "accuracy": {
-            "title": "Accuracy ratio",
-            "desc": "Number from 0 to 1. Null on a placeholder sheet."
+            "title": "精准度数值",
+            "desc": "0 到 1 之间的数字。在占位判定表上为 null。"
           },
           "accuracyText": {
-            "title": "Displayed accuracy",
-            "desc": "Text such as 99.995, using the same formatter as the site. Empty on a placeholder sheet."
+            "title": "显示的精准度",
+            "desc": "例如 99.995 的文本，使用与全站相同的格式化规则。在占位判定表上为空。"
           },
           "score": {
-            "title": "Score",
-            "desc": "Score v2 as a number. Null on a placeholder sheet."
+            "title": "分数",
+            "desc": "数字形式的 ScoreV2 分数。在占位判定表上为 null。"
           },
           "scoreText": {
-            "title": "Displayed score",
-            "desc": "Score fixed to 3 decimals, such as 100.000."
+            "title": "显示的分数",
+            "desc": "保留 3 位小数的分数文本，例如 100.000。"
           },
           "worldsFirst": {
-            "title": "1.0× world first",
-            "desc": "True only when speed is exactly 1 and the live world-first flag is set."
+            "title": "1.0× 世界首通",
+            "desc": "仅当飙速恰好为 1 且实时世界首通标记生效时为 true。"
           },
           "isWorldsFirst": {
-            "title": "World-first flag",
-            "desc": "The raw flag at any speed. It does not require speed 1."
+            "title": "世界首通标记",
+            "desc": "任意飙速下的原始标记，不要求飙速为 1。"
           },
           "worldsFirstPP": {
-            "title": "PP world first",
-            "desc": "True when this clear holds the world-first pure perfect."
+            "title": "世界首杀",
+            "desc": "当该通关记录持有世界首杀（首个完美无瑕）时为 true。"
           },
           "ancient": {
-            "title": "Placeholder sheet",
-            "desc": "True for the 5/40/5 placeholder. Accuracy and judgement fields are then empty."
+            "title": "占位判定表",
+            "desc": "当记录为 5/40/5 占位数据时为 true，此时精准度与判定字段均为空。"
           },
           "xPerfect": {
-            "title": "X-perfect mode",
-            "desc": "True when the clear was played in X-perfect mode."
+            "title": "X 完美模式",
+            "desc": "当该通关记录开启 X 完美模式游玩时为 true。"
           },
           "reference": {
-            "title": "Reference chart",
-            "desc": "True when the chart is a reference chart."
+            "title": "参考关卡",
+            "desc": "当该关卡为参考关卡时为 true。"
           },
           "curation": {
-            "title": "Curation names",
-            "desc": "List of text, such as C3 or V3. Use <code>.includes</code>."
+            "title": "精选类型名称",
+            "desc": "文本列表，例如 C3 或 V3。请使用 <code>.includes</code> 进行匹配。"
           },
           "charterCount": {
-            "title": "Charter count",
-            "desc": "How many charters are credited on the chart."
+            "title": "采音师数量",
+            "desc": "该关卡署名的采音师人数。"
           },
           "vfxerCount": {
-            "title": "VFXer count",
-            "desc": "How many VFXers are credited on the chart."
+            "title": "特效师数量",
+            "desc": "该关卡署名的特效师人数。"
           },
           "ownerIsCharter": {
-            "title": "Owner is charter",
-            "desc": "True when this creator, or the player as a creator, is a charter of the chart."
+            "title": "本人为采音师",
+            "desc": "当该创作者（或作为创作者的该玩家）是本关卡的采音师时为 true。"
           },
           "ownerIsVfxer": {
-            "title": "Owner is VFXer",
-            "desc": "True when this creator is a VFXer of the chart."
+            "title": "本人为特效师",
+            "desc": "当该创作者是本关卡的特效师时为 true。"
           },
           "noPriorClear": {
-            "title": "First clear of the identity",
-            "desc": "True on the earliest clear of that identity with a known upload time."
+            "title": "该归并标识的首次通关",
+            "desc": "在该归并标识下所有上传时间已知的通关记录中，最早的一条为 true。"
           },
           "month": {
-            "title": "Upload month",
-            "desc": "UTC month, 1 through 12. Null when the upload time is unknown."
+            "title": "上传月份",
+            "desc": "UTC 月份（1 到 12）。上传时间未知时为 null。"
           },
           "day": {
-            "title": "Upload day",
-            "desc": "UTC day of the month. Null when the upload time is unknown."
+            "title": "上传日期",
+            "desc": "UTC 当月日期。上传时间未知时为 null。"
           },
           "uploadMs": {
-            "title": "Upload time",
-            "desc": "Upload time in milliseconds, or null when it is unknown."
+            "title": "上传时间",
+            "desc": "以毫秒计的上传时间戳，未知时为 null。"
           }
         },
         "examples": {
-          "worldsFirst": "<b><code>clear.worldsFirst == true</code></b> is a 1.0× world first. <b><code>clear.isWorldsFirst</code></b> is the flag at any speed.",
-          "accuracyText": "<b><code>clear.accuracyText.endsWith(\"31\")</code></b> matches the displayed accuracy, not the raw ratio."
+          "worldsFirst": "<b><code>clear.worldsFirst == true</code></b> 表示 1.0× 世界首通。<b><code>clear.isWorldsFirst</code></b> 表示任意飙速下的世界首通标记。",
+          "accuracyText": "<b><code>clear.accuracyText.endsWith(\"31\")</code></b> 匹配显示的精准度文本，而非原始小数比例。"
         }
       },
       "judgements": {
-        "title": "Judgement fields",
-        "intro": "These are empty on a placeholder or all-zero sheet. A missing bucket counts as 0. Too-late is not a field here.",
+        "title": "判定字段",
+        "intro": "在占位判定表或全零判定表上这些字段为空。缺失的判定项按 0 计算。此处不包含“过晚”字段。",
         "fields": {
           "misses": {
-            "title": "Misses",
-            "desc": "Too-early count. The earlyDouble bucket."
+            "title": "提前（空敲）",
+            "desc": "提前判定数，即 earlyDouble 项。"
           },
           "earlies": {
-            "title": "Early singles",
-            "desc": "Early single count."
+            "title": "太快",
+            "desc": "太快判定数。"
           },
           "lates": {
-            "title": "Late singles",
-            "desc": "Late single count."
+            "title": "太慢",
+            "desc": "太慢判定数。"
           },
           "ePerfect": {
-            "title": "Early perfects",
-            "desc": "Early perfect count."
+            "title": "稍快",
+            "desc": "稍快判定数。"
           },
           "lPerfect": {
-            "title": "Late perfects",
-            "desc": "Late perfect count."
+            "title": "稍慢",
+            "desc": "稍慢判定数。"
           },
           "perfect": {
-            "title": "Center perfects",
-            "desc": "Perfects in the center bucket."
+            "title": "中心完美",
+            "desc": "中心完美判定项的数量。"
           },
           "perfects": {
-            "title": "Perfect total",
-            "desc": "Center perfects, plus perfect-minus and perfect-plus in X-perfect mode."
+            "title": "完美总数",
+            "desc": "中心完美数，在 X 完美模式下另加上 -完美 与 完美+。"
           },
           "perfectMinus": {
-            "title": "Perfect minus",
-            "desc": "X-perfect bucket. 0 outside that mode."
+            "title": "-完美",
+            "desc": "X 完美判定项，在非 X 完美模式下为 0。"
           },
           "perfectPlus": {
-            "title": "Perfect plus",
-            "desc": "X-perfect bucket. 0 outside that mode."
+            "title": "完美+",
+            "desc": "X 完美判定项，在非 X 完美模式下为 0。"
           },
           "purePerfect": {
-            "title": "Pure perfect",
-            "desc": "True when accuracy is exactly 100%."
+            "title": "完美无瑕",
+            "desc": "当精准度恰好为 100% 时为 true。"
           },
           "ppMinusOne": {
-            "title": "One off pure",
-            "desc": "True when exactly one judgement is outside the perfect band and there are no misses."
+            "title": "PP-1",
+            "desc": "当恰好仅有 1 个判定落在完美区间之外且无提前（空敲）时为 true。"
           },
           "noMisses": {
-            "title": "No misses",
-            "desc": "True when misses are 0 and the sheet is not empty."
+            "title": "无空敲",
+            "desc": "当提前数为 0 且判定表非空时为 true。"
           },
           "symmetry": {
-            "title": "Symmetric spread",
-            "desc": "True when early singles equal late singles and early perfects equal late perfects, and the clear is not a pure perfect."
+            "title": "对称判定分布",
+            "desc": "当太快等于太慢、稍快等于稍慢，且该通关不是完美无瑕时为 true。"
           },
           "technicallyPure": {
-            "title": "Technically pure",
-            "desc": "True when there are no early or late perfects, and both an early single and a late single."
+            "title": "技术性无瑕",
+            "desc": "当没有稍快和稍慢，但同时存在太快和太慢时为 true。"
           },
           "noPerfects": {
-            "title": "No perfects",
-            "desc": "True when the perfect total is 0 and the sheet is not empty."
+            "title": "零完美",
+            "desc": "当完美总数为 0 且判定表非空时为 true。"
           },
           "asymmetry": {
-            "title": "Asymmetric spread",
-            "desc": "True when some non-perfect bucket is larger than the perfect total."
+            "title": "非对称判定分布",
+            "desc": "当任一非完美判定项的数量大于完美总数时为 true。"
           }
         },
         "examples": {
-          "symmetry": "<b><code>clear.symmetry == true && (clear.familyAt == \"G\" || clear.familyAt == \"U\")</code></b> keeps symmetric G or U clears.",
-          "ppMinusOne": "<b><code>clear.ppMinusOne == true</code></b> is one judgement outside the perfect band and zero misses."
+          "symmetry": "<b><code>clear.symmetry == true && (clear.familyAt == \"G\" || clear.familyAt == \"U\")</code></b> 保留判定对称的 G 级或 U 级通关记录。",
+          "ppMinusOne": "<b><code>clear.ppMinusOne == true</code></b> 表示仅有 1 个判定不在完美区间内且零空敲。"
         }
       },
       "levelFields": {
-        "title": "Chart fields",
-        "intro": "Read these from a row in levels or mine.",
+        "title": "关卡字段",
+        "intro": "从 levels 或 mine 的每一行中读取。",
         "fields": {
           "levelId": {
-            "title": "Chart id",
-            "desc": "Number."
+            "title": "关卡 ID",
+            "desc": "数字。"
           },
           "identity": {
-            "title": "Identity key",
-            "desc": "Text. Same collapse rules as a clear."
+            "title": "归并标识键",
+            "desc": "文本。采用与通关记录相同的归并规则。"
           },
           "difficulty": {
-            "title": "Difficulty name",
-            "desc": "Current difficulty name."
+            "title": "难度名称",
+            "desc": "当前难度名称。"
           },
           "family": {
-            "title": "Family",
-            "desc": "Family of the current difficulty."
+            "title": "难度大类",
+            "desc": "当前难度所属的难度大类。"
           },
           "song": {
-            "title": "Song title",
-            "desc": "Text."
+            "title": "歌曲名称",
+            "desc": "文本。"
           },
           "songId": {
-            "title": "Song id",
-            "desc": "Number, or null."
+            "title": "歌曲 ID",
+            "desc": "数字，或 null。"
           },
           "durationMs": {
-            "title": "Length",
-            "desc": "Milliseconds, or null."
+            "title": "时长",
+            "desc": "毫秒数，或 null。"
           },
           "clears": {
-            "title": "Clear count",
-            "desc": "How many public clears the chart has."
+            "title": "通关数",
+            "desc": "该关卡拥有的公开通关记录数量。"
           },
           "reference": {
-            "title": "Reference chart",
-            "desc": "True when the chart is a reference chart."
+            "title": "参考关卡",
+            "desc": "当该关卡为参考关卡时为 true。"
           },
           "curation": {
-            "title": "Curation names",
-            "desc": "List of text. Use <code>.includes</code>."
+            "title": "精选类型名称",
+            "desc": "文本列表。请使用 <code>.includes</code> 进行匹配。"
           },
           "charterCount": {
-            "title": "Charter count",
-            "desc": "How many charters are credited."
+            "title": "采音师数量",
+            "desc": "署名的采音师人数。"
           },
           "vfxerCount": {
-            "title": "VFXer count",
-            "desc": "How many VFXers are credited."
+            "title": "特效师数量",
+            "desc": "署名的特效师人数。"
           },
           "ownerIsCharter": {
-            "title": "Owner is charter",
-            "desc": "True when this creator chartered the chart."
+            "title": "本人为采音师",
+            "desc": "当该创作者参与了本关卡采音时为 true。"
           },
           "ownerIsVfxer": {
-            "title": "Owner is VFXer",
-            "desc": "True when this creator is a VFXer."
+            "title": "本人为特效师",
+            "desc": "当该创作者是本关卡特效师时为 true。"
           },
           "artistIds": {
-            "title": "Artist ids",
-            "desc": "List of artist ids on the song."
+            "title": "艺术家 ID 列表",
+            "desc": "该歌曲关联的艺术家 ID 列表。"
           },
           "rivals": {
-            "title": "Other players",
-            "desc": "How many other players have a non-placeholder clear."
+            "title": "其他玩家数",
+            "desc": "拥有非占位通关记录的其他玩家数量。"
           }
         }
       },
       "structures": {
-        "title": "Structures",
-        "intro": "The script uses JavaScript shape. It does not run arbitrary JavaScript. <code>//</code> line comments and <code>/* */</code> block comments are skipped.",
+        "title": "语法结构",
+        "intro": "脚本采用类 JavaScript 语法，但不会执行任意 JavaScript 代码。<code>//</code> 单行注释与 <code>/* */</code> 块注释会被跳过。",
         "fields": {
           "eq": {
-            "title": "Equal",
-            "desc": "<code>==</code> and a single <code>=</code> compare loosely. <code>===</code> compares strictly. Text is case-sensitive."
+            "title": "相等比较",
+            "desc": "<code>==</code> 与单个 <code>=</code> 进行宽松比较，<code>===</code> 进行严格比较。文本区分大小写。"
           },
           "compare": {
-            "title": "Order",
-            "desc": "<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, and <code>&lt;=</code> compare numbers."
+            "title": "大小比较",
+            "desc": "<code>&gt;</code>、<code>&gt;=</code>、<code>&lt;</code> 和 <code>&lt;=</code> 用于比较数字。"
           },
           "and": {
-            "title": "Combine",
-            "desc": "<code>&amp;&amp;</code> requires both sides. <code>||</code> needs either."
+            "title": "逻辑组合",
+            "desc": "<code>&amp;&amp;</code> 要求两侧均成立；<code>||</code> 只需任一侧成立。"
           },
           "not": {
-            "title": "Not",
-            "desc": "<code>!</code> flips a condition. <code>!=</code> and <code>!==</code> are the negated comparisons."
+            "title": "逻辑非",
+            "desc": "<code>!</code> 对条件取反；<code>!=</code> 和 <code>!==</code> 表示不相等比较。"
           },
           "ternary": {
-            "title": "Choose",
-            "desc": "<code>condition ? whenTrue : whenFalse</code> picks one result."
+            "title": "条件选择",
+            "desc": "<code>condition ? whenTrue : whenFalse</code> 根据条件二选一返回结果。"
           },
           "arrow": {
-            "title": "Function",
-            "desc": "<code>item =&gt; item.speed &gt;= 2</code> is a function. <code>{ return ... }</code> is also allowed."
+            "title": "箭头函数",
+            "desc": "<code>item =&gt; item.speed &gt;= 2</code> 是一个函数，也支持 <code>{ return ... }</code> 写法。"
           },
           "array": {
-            "title": "List literal",
-            "desc": "<code>[1, 2, 3]</code> builds a list. Index with <code>[0]</code>."
+            "title": "列表字面量",
+            "desc": "<code>[1, 2, 3]</code> 构造一个列表，可用 <code>[0]</code> 按索引访问。"
           },
           "filter": {
-            "title": "Keep rows",
-            "desc": "<code>.filter(item =&gt; ...)</code> returns the rows that match.",
-            "example": "<code>clears.filter(clear =&gt; clear.difficultyAt == \"G10\")</code> keeps only the G10 clears."
+            "title": "筛选行",
+            "desc": "<code>.filter(item =&gt; ...)</code> 返回满足条件的行。",
+            "example": "<code>clears.filter(clear =&gt; clear.difficultyAt == \"G10\")</code> 仅保留上传时难度为 G10 的通关记录。"
           },
           "map": {
-            "title": "Transform rows",
-            "desc": "<code>.map(item =&gt; item.levelId)</code> builds a new list.",
-            "example": "<code>clears.map(clear =&gt; clear.levelId)</code> is the list of chart ids, one per clear."
+            "title": "映射转换",
+            "desc": "<code>.map(item =&gt; item.levelId)</code> 生成一个新列表。",
+            "example": "<code>clears.map(clear =&gt; clear.levelId)</code> 返回每条通关记录对应的关卡 ID 列表。"
           },
           "some": {
-            "title": "Any match",
-            "desc": "<code>.some(item =&gt; ...)</code> is true when one row matches.",
-            "example": "<code>clears.some(clear =&gt; clear.misses &gt; 75)</code> is true when any clear has more than 75 misses."
+            "title": "任一匹配",
+            "desc": "<code>.some(item =&gt; ...)</code> 在至少有一行满足条件时返回 true。",
+            "example": "<code>clears.some(clear =&gt; clear.misses &gt; 75)</code> 在任一通关记录的提前数大于 75 时为 true。"
           },
           "every": {
-            "title": "All match",
-            "desc": "<code>.every(item =&gt; ...)</code> is true when every row matches. An empty list is true.",
-            "example": "<code>[\"C1\", \"C2\"].every(name =&gt; mine.some(level =&gt; level.curation.includes(name)))</code> is true only when both curations are present."
+            "title": "全部匹配",
+            "desc": "<code>.every(item =&gt; ...)</code> 在每一行都满足条件时返回 true；空列表返回 true。",
+            "example": "<code>[\"C1\", \"C2\"].every(name =&gt; mine.some(level =&gt; level.curation.includes(name)))</code> 仅在同时拥有这两种精选类型时为 true。"
           },
           "find": {
-            "title": "First match",
-            "desc": "<code>.find(item =&gt; ...)</code> returns the first matching row, or null.",
-            "example": "<code>clears.find(clear =&gt; clear.levelId == 1)</code> is the first clear of chart 1, or null."
+            "title": "首个匹配",
+            "desc": "<code>.find(item =&gt; ...)</code> 返回第一条满足条件的行，若无匹配则返回 null。",
+            "example": "<code>clears.find(clear =&gt; clear.levelId == 1)</code> 返回关卡 1 的首条通关记录，或 null。"
           },
           "includes": {
-            "title": "Contains",
-            "desc": "On a list, <code>.includes(value)</code>. On text, <code>.includes</code>, <code>.startsWith</code>, and <code>.endsWith</code>.",
-            "example": "<code>clear.curation.includes(\"V3\")</code> is true when that chart has a V3 curation."
+            "title": "包含判断",
+            "desc": "列表支持 <code>.includes(value)</code>；文本支持 <code>.includes</code>、<code>.startsWith</code> 和 <code>.endsWith</code>。",
+            "example": "<code>clear.curation.includes(\"V3\")</code> 在该关卡拥有 V3 精选时为 true。"
           },
           "length": {
-            "title": "Size",
-            "desc": "<code>.length</code> on a list or on text. <code>count(list)</code> is the same size for a list.",
-            "example": "<code>clears.length</code> is how many clears there are. <code>\"G10\".length</code> is 3."
+            "title": "长度",
+            "desc": "可用于列表或文本的 <code>.length</code>。对列表而言，与 <code>count(list)</code> 结果相同。",
+            "example": "<code>clears.length</code> 表示通关记录条数；<code>\"G10\".length</code> 结果为 3。"
           },
           "text": {
-            "title": "Text case",
-            "desc": "<code>.toLowerCase()</code> and <code>.toUpperCase()</code>.",
-            "example": "<code>\"WYSI\".toLowerCase()</code> is wysi. <code>clear.accuracyText.endsWith(\"31\")</code> checks the displayed accuracy."
+            "title": "大小写转换",
+            "desc": "<code>.toLowerCase()</code> 与 <code>.toUpperCase()</code>。",
+            "example": "<code>\"WYSI\".toLowerCase()</code> 结果为 wysi；<code>clear.accuracyText.endsWith(\"31\")</code> 用于检查显示的精准度。"
           },
           "optional": {
-            "title": "Missing field",
-            "desc": "<code>row?.field</code> is null when the row is null, instead of failing."
+            "title": "可选链访问",
+            "desc": "当对象为 null 时，<code>row?.field</code> 返回 null 而不会报错。"
           }
         },
         "examples": {
-          "filter": "<b><code>clears.filter(clear =&gt; clear.difficultyAt == \"G10\")</code></b> keeps G10 clears.",
-          "text": "<b><code>clear.song.toLowerCase().includes(\"wysi\")</code></b> matches the song title without case."
+          "filter": "<b><code>clears.filter(clear =&gt; clear.difficultyAt == \"G10\")</code></b> 保留 G10 通关记录。",
+          "text": "<b><code>clear.song.toLowerCase().includes(\"wysi\")</code></b> 忽略大小写匹配歌曲名称。"
         }
       },
       "numbers": {
-        "title": "Number functions",
-        "intro": "These turn rows or numbers into one number. A missing number counts as 0 inside arithmetic.",
+        "title": "数值函数",
+        "intro": "将多行数据或数值归约为单个数字。缺失的数字在算术运算中按 0 处理。",
         "fields": {
           "count": {
-            "title": "How many",
-            "desc": "<code>count(list)</code> is the number of rows. The rows it counts are the clears shown on the badge.",
-            "example": "<code>count(clears.filter(clear =&gt; clear.speed &gt;= 2))</code> is 4 when four clears are at 2.0× or faster."
+            "title": "计数",
+            "desc": "<code>count(list)</code> 返回列表行数。所计数的通关记录也会作为凭证显示在徽章上。",
+            "example": "当有 4 条飙速不低于 2.0× 的通关记录时，<code>count(clears.filter(clear =&gt; clear.speed &gt;= 2))</code> 结果为 4。"
           },
           "distinct": {
-            "title": "One per key",
-            "desc": "<code>distinct(list, item =&gt; item.identity)</code> keeps the first row of each key.",
-            "example": "<code>distinct(clears, clear =&gt; clear.identity)</code> keeps one row when the same chart was cleared twice."
+            "title": "按键去重",
+            "desc": "<code>distinct(list, item =&gt; item.identity)</code> 为每个键值仅保留第一行。",
+            "example": "同一关卡被通关两次时，<code>distinct(clears, clear =&gt; clear.identity)</code> 仅保留一条记录。"
           },
           "sum": {
-            "title": "Add",
-            "desc": "<code>sum(list)</code> adds the numbers. <code>sum(list, item =&gt; item.speed)</code> adds a field.",
-            "example": "<code>sum([1, 0.5, 0.5])</code> is 2. <code>sum(clears, clear =&gt; clear.speed)</code> adds every speed."
+            "title": "求和",
+            "desc": "<code>sum(list)</code> 对数值求和；<code>sum(list, item =&gt; item.speed)</code> 对指定字段求和。",
+            "example": "<code>sum([1, 0.5, 0.5])</code> 结果为 2；<code>sum(clears, clear =&gt; clear.speed)</code> 对所有飙速求和。"
           },
           "min": {
-            "title": "Smallest",
-            "desc": "<code>min(list)</code> or <code>min(list, item =&gt; item.keyCount)</code>. <code>min(a, b)</code> compares two numbers.",
-            "example": "<code>min(4, 1)</code> is 1. <code>min(clears.map(clear =&gt; clear.keyCount))</code> is the lowest key count."
+            "title": "最小值",
+            "desc": "<code>min(list)</code> 或 <code>min(list, item =&gt; item.keyCount)</code>；<code>min(a, b)</code> 比较两个数字。",
+            "example": "<code>min(4, 1)</code> 结果为 1；<code>min(clears.map(clear =&gt; clear.keyCount))</code> 返回最低按键数。"
           },
           "max": {
-            "title": "Largest",
-            "desc": "<code>max(list)</code> or <code>max(a, b)</code>.",
-            "example": "<code>max(3, 9)</code> is 9. <code>max(mine.map(level =&gt; level.clears))</code> is the busiest chart."
+            "title": "最大值",
+            "desc": "<code>max(list)</code> 或 <code>max(a, b)</code>。",
+            "example": "<code>max(3, 9)</code> 结果为 9；<code>max(mine.map(level =&gt; level.clears))</code> 返回通关人数最多的关卡。"
           },
           "abs": {
-            "title": "Absolute value",
-            "desc": "<code>abs(n)</code>.",
-            "example": "<code>abs(-2)</code> is 2."
+            "title": "绝对值",
+            "desc": "<code>abs(n)</code>。",
+            "example": "<code>abs(-2)</code> 结果为 2。"
           },
           "floor": {
-            "title": "Round down",
-            "desc": "<code>floor(n)</code>.",
-            "example": "<code>floor(1.9)</code> is 1."
+            "title": "向下取整",
+            "desc": "<code>floor(n)</code>。",
+            "example": "<code>floor(1.9)</code> 结果为 1。"
           },
           "round": {
-            "title": "Nearest integer",
-            "desc": "<code>round(n)</code>.",
-            "example": "<code>round(1.5)</code> is 2. <code>round(1.4)</code> is 1."
+            "title": "四舍五入",
+            "desc": "<code>round(n)</code>。",
+            "example": "<code>round(1.5)</code> 结果为 2；<code>round(1.4)</code> 结果为 1。"
           },
           "ceil": {
-            "title": "Round up",
-            "desc": "<code>ceil(n)</code>.",
-            "example": "<code>ceil(1.1)</code> is 2."
+            "title": "向上取整",
+            "desc": "<code>ceil(n)</code>。",
+            "example": "<code>ceil(1.1)</code> 结果为 2。"
           },
           "threshold": {
-            "title": "Reached a cutoff",
-            "desc": "<code>threshold(n, 10)</code> is 1 when n is at least 10, otherwise 0.",
-            "example": "<code>threshold(9, 10)</code> is 0. <code>threshold(10, 10)</code> is 1."
+            "title": "阈值判断",
+            "desc": "当 n 大于等于 10 时，<code>threshold(n, 10)</code> 返回 1，否则返回 0。",
+            "example": "<code>threshold(9, 10)</code> 结果为 0；<code>threshold(10, 10)</code> 结果为 1。"
           }
         },
         "examples": {
-          "distinct": "<b><code>count(distinct(clears.filter(clear =&gt; clear.speed &gt;= 2), clear =&gt; clear.identity))</code></b> counts charts cleared at 2.0× or faster, once each."
+          "distinct": "<b><code>count(distinct(clears.filter(clear =&gt; clear.speed &gt;= 2), clear =&gt; clear.identity))</code></b> 统计在 2.0× 及以上飙速通关的关卡数（每关只计一次）。"
         }
       },
       "curves": {
-        "title": "Curves and results",
-        "intro": "The script should return a tier. A curve turns a count into tiers and sets the progress bar.",
+        "title": "梯度曲线与结果",
+        "intro": "脚本应返回一个徽章等级。梯度曲线可将计数转换为等级并设置进度条。",
         "fields": {
           "curve": {
-            "title": "Climbing tiers",
-            "desc": "<code>curve(credit, start, step)</code> earns a tier at start, then start plus step, and so on.",
-            "example": "<code>curve(30, 10, 20)</code> is tier 2: 10 earns tier 1 and 30 earns tier 2."
+            "title": "递增等级",
+            "desc": "<code>curve(credit, start, step)</code> 在达到 start 时获得 1 级，此后每增加 step 升一级。",
+            "example": "<code>curve(30, 10, 20)</code> 为 2 级：达到 10 获得 1 级，达到 30 获得 2 级。"
           },
           "curveDown": {
-            "title": "Descending tiers",
-            "desc": "<code>curveDown(credit, start, step)</code> earns a tier at start, then start minus step.",
-            "example": "<code>curveDown(2, 4, 1)</code> is tier 3, stepping from 4 down through 3 to 2."
+            "title": "递减等级",
+            "desc": "<code>curveDown(credit, start, step)</code> 在达到 start 时获得 1 级，此后每减少 step 升一级。",
+            "example": "<code>curveDown(2, 4, 1)</code> 为 3 级，从 4 依次递减经 3 至 2。"
           },
           "result": {
-            "title": "Set the tier and the bar",
-            "desc": "<code>result(tier, credit, from, to)</code> sets them directly, so a partial count does not earn a tier by itself.",
-            "example": "<code>result(0, 6, 0, 8)</code> stays at tier 0 while the bar shows 6 of 8."
+            "title": "自定义等级与进度条",
+            "desc": "<code>result(tier, credit, from, to)</code> 直接指定等级与进度条范围，从而避免未达标的计数单独触发升级。",
+            "example": "<code>result(0, 6, 0, 8)</code> 保持为 0 级，同时进度条显示 6 / 8。"
           },
           "number": {
-            "title": "Plain number",
-            "desc": "A number of 1 or more is itself the tier. Anything smaller is tier 0.",
-            "example": "<code>2</code> is tier 2. <code>0.5</code> is tier 0."
+            "title": "纯数字",
+            "desc": "大于等于 1 的数字本身即作为等级，小于 1 则视为 0 级。",
+            "example": "<code>2</code> 表示 2 级；<code>0.5</code> 表示 0 级。"
           }
         },
         "examples": {
-          "up": "<b><code>curve(count(clears), 10, 20)</code></b> earns tier 1 at 10 clears, then every 20.",
-          "down": "<b><code>curveDown(min(clears.map(clear =&gt; clear.keyCount)), 4, 1)</code></b> starts at 4 keys and steps down.",
-          "result": "<b><code>result(ratio &gt;= 0.75 ? 1 : 0, cleared, 0, total)</code></b> shows the count and awards the tier only at 75%."
+          "up": "<b><code>curve(count(clears), 10, 20)</code></b> 通关 10 次获得 1 级，此后每多 20 次升一级。",
+          "down": "<b><code>curveDown(min(clears.map(clear =&gt; clear.keyCount)), 4, 1)</code></b> 从 4 键起算，按键越少等级越高。",
+          "result": "<b><code>result(ratio &gt;= 0.75 ? 1 : 0, cleared, 0, total)</code></b> 展示当前数量，且仅在比例达到 75% 时授予 1 级。"
         }
       },
       "functions": {
-        "title": "Host functions",
-        "intro": "These read this player, this creator, or other players.",
+        "title": "内置函数",
+        "intro": "用于读取当前玩家、当前创作者或其他玩家的数据。",
         "fields": {
           "difficulty": {
-            "title": "One difficulty",
-            "desc": "<code>difficulty(\"G10\")</code> returns a row with <code>total</code>, <code>cleared</code>, and <code>ratio</code>.",
-            "example": "<code>difficulty(\"G10\").cleared</code> is 6 when six G10 charts are cleared. <code>.ratio</code> is cleared divided by total."
+            "title": "单个难度统计",
+            "desc": "<code>difficulty(\"G10\")</code> 返回包含 <code>total</code>、<code>cleared</code> 和 <code>ratio</code> 的对象。",
+            "example": "当通关了 6 个 G10 关卡时，<code>difficulty(\"G10\").cleared</code> 为 6；<code>.ratio</code> 为 cleared 除以 total。"
           },
           "sequence": {
-            "title": "Ordered chart ids",
-            "desc": "<code>sequence([id, id])</code> walks clears in upload order and returns how many ids matched in order.",
-            "example": "<code>sequence([5017, 52])</code> is 2 when chart 52 is cleared after 5017. It is 1 when only 5017 has been cleared."
+            "title": "按序通关关卡 ID",
+            "desc": "<code>sequence([id, id])</code> 按上传顺序遍历通关记录，返回按指定顺序匹配的 ID 数量。",
+            "example": "在 5017 之后通关 52 时，<code>sequence([5017, 52])</code> 为 2；若仅通关了 5017 则为 1。"
           },
           "consecutive": {
-            "title": "Order with no gap",
-            "desc": "<code>consecutive([id, id], item =&gt; item.ppMinusOne)</code> is the same walk, each step must pass the test, and the clears must be consecutive.",
-            "example": "<code>consecutive([5017, 52], clear =&gt; clear.ppMinusOne)</code> is 2 only when those PP-1 clears follow each other with nothing uploaded between them."
+            "title": "连续无间隔按序通关",
+            "desc": "<code>consecutive([id, id], item =&gt; item.ppMinusOne)</code> 同样按顺序遍历，但每一步都必须通过条件检测，且通关记录之间必须紧邻连续。",
+            "example": "仅当这两次 PP-1 通关紧挨着上传、中间没有任何其他上传记录时，<code>consecutive([5017, 52], clear =&gt; clear.ppMinusOne)</code> 才为 2。"
           },
           "blocks": {
-            "title": "Id blocks",
-            "desc": "<code>blocks(10, \"Impossible\", \"Censored\")</code> returns how many complete id blocks of that size exist, skipping those difficulties.",
-            "example": "<code>blocks(10, \"Impossible\", \"Censored\")</code> is 1 when every other chart in ids 1–10 is cleared. It stops at the first unfinished block."
+            "title": "ID 区间块",
+            "desc": "<code>blocks(10, \"Impossible\", \"Censored\")</code> 返回已完成多少个指定大小的完整 ID 区间块，并跳过列出的难度。",
+            "example": "当 ID 1–10 中除跳过难度外的所有关卡均已通关时，<code>blocks(10, \"Impossible\", \"Censored\")</code> 为 1；遇到首个未完成的区间块即停止。"
           },
           "prefix": {
-            "title": "Leading set",
-            "desc": "<code>prefix(\"planetary\")</code> counts how far a named difficulty set is cleared from the start, using difficulty at upload.",
-            "example": "<code>prefix(\"planetary\")</code> is 3 when P1, P2, and P3 were the difficulties at upload, and P4 was not cleared."
+            "title": "前缀集合进度",
+            "desc": "<code>prefix(\"planetary\")</code> 依据上传时难度，统计命名难度集合从头开始连续通关的进度。",
+            "example": "当上传时难度为 P1、P2、P3 均已通关而 P4 尚未通关时，<code>prefix(\"planetary\")</code> 为 3。"
           },
           "gap": {
-            "title": "Longest gap",
-            "desc": "<code>gap()</code> is the longest gap in days between clears of the same identity.",
-            "example": "<code>gap()</code> is 730 when the longest gap between two clears of the same chart is 730 days."
+            "title": "最长间隔天数",
+            "desc": "<code>gap()</code> 返回同一归并标识的两次通关记录之间的最长间隔天数。",
+            "example": "当同一关卡两次通关最长相隔 730 天时，<code>gap()</code> 结果为 730。"
           },
           "pack": {
-            "title": "Pack chart ids",
-            "desc": "<code>pack()</code> is the chart ids in this badge's pack. A chart listed twice counts once.",
-            "example": "<code>count(pack())</code> is 12 when the pack lists 12 charts. A chart listed twice still counts once."
+            "title": "地图包关卡 ID",
+            "desc": "<code>pack()</code> 返回该徽章关联地图包中的关卡 ID 列表。重复列出的关卡只计一次。",
+            "example": "当地图包包含 12 个关卡时，<code>count(pack())</code> 为 12；重复列出的关卡仍只计一次。"
           },
           "complete": {
-            "title": "Charted set",
-            "desc": "<code>complete(\"end-to-end\")</code> is 1 when this creator has charted every difficulty in the named set.",
-            "example": "<code>complete(\"end-to-end\")</code> is 1 only when this creator has charted every difficulty in that set. Otherwise it is 0."
+            "title": "已制谱难度集合",
+            "desc": "当该创作者已为命名集合中的每个难度都制作过关卡时，<code>complete(\"end-to-end\")</code> 返回 1。",
+            "example": "仅当该创作者覆盖了该集合中的全部难度时，<code>complete(\"end-to-end\")</code> 为 1，否则为 0。"
           },
           "nth": {
-            "title": "Nth clearer",
-            "desc": "<code>nth(100)</code> counts charts where this player was the 100th distinct clearer.",
-            "example": "<code>nth(100)</code> is 2 when this player was the 100th distinct clearer on two charts."
+            "title": "第 N 位通关者",
+            "desc": "<code>nth(100)</code> 统计该玩家作为第 100 位不同通关者的关卡数量。",
+            "example": "当该玩家在两个关卡中都是第 100 位不同通关者时，<code>nth(100)</code> 为 2。"
           },
           "lead": {
-            "title": "Current lead",
-            "desc": "<code>lead(level, \"accuracy\")</code> is true when this player leads that chart. The metric is accuracy, score, or speed.",
-            "example": "<code>lead(level, \"score\")</code> is true when this player's score on that chart is the highest."
+            "title": "当前榜首",
+            "desc": "当该玩家在指定关卡上领先时，<code>lead(level, \"accuracy\")</code> 为 true。指标可选 accuracy、score 或 speed。",
+            "example": "当该玩家在该关卡上的分数最高时，<code>lead(level, \"score\")</code> 为 true。"
           },
           "first": {
-            "title": "Any-speed world first",
-            "desc": "<code>first(level)</code> is true when this player has the raw world-first flag on that chart.",
-            "example": "<code>first(level)</code> is true when this player holds the world-first flag on that chart, even at a speed other than 1.0×."
+            "title": "任意飙速世界首通",
+            "desc": "当该玩家在该关卡上持有原始世界首通标记时，<code>first(level)</code> 为 true。",
+            "example": "只要该玩家持有该关卡的世界首通标记，即便不是 1.0× 飙速，<code>first(level)</code> 也为 true。"
           },
           "shared": {
-            "title": "Shared accuracy",
-            "desc": "<code>shared()</code> counts galactic or universal charts where this player's displayed accuracy also appears on another chart.",
-            "example": "<code>shared()</code> is 1 when this player's displayed accuracy on a G or U chart also appears on a different chart."
+            "title": "相同精准度",
+            "desc": "<code>shared()</code> 统计该玩家在 G 级或 U 级关卡中，显示的精准度也在另一关卡出现过的关卡数量。",
+            "example": "当该玩家在某个 G 级或 U 级关卡上显示的精准度同样出现在另一个不同关卡时，<code>shared()</code> 为 1。"
           },
           "inSet": {
-            "title": "Named set",
-            "desc": "<code>inSet(clear.difficultyAt, \"planetary\")</code> is true when the value is in that named set.",
-            "example": "<code>inSet(\"P3\", \"planetary\")</code> is true. <code>inSet(\"G3\", \"planetary\")</code> is false."
+            "title": "属于命名集合",
+            "desc": "当指定值位于该命名集合内时，<code>inSet(clear.difficultyAt, \"planetary\")</code> 为 true。",
+            "example": "<code>inSet(\"P3\", \"planetary\")</code> 为 true；<code>inSet(\"G3\", \"planetary\")</code> 为 false。"
           },
           "maxGroup": {
-            "title": "Largest group",
-            "desc": "<code>maxGroup(rows, \"artistIds\", \"songId\")</code> is the most distinct values grouped by the first field.",
-            "example": "<code>maxGroup(mine, \"artistIds\", \"songId\")</code> is 20 when one artist has 20 songs charted by this creator."
+            "title": "最大分组计数",
+            "desc": "<code>maxGroup(rows, \"artistIds\", \"songId\")</code> 按第一个字段分组，返回第二个字段去重后的最大数量。",
+            "example": "当该创作者为同一位艺术家的 20 首歌曲制作过关卡时，<code>maxGroup(mine, \"artistIds\", \"songId\")</code> 为 20。"
           }
         },
         "examples": {
-          "sequence": "<b><code>sequence([5017, 52]) == 2</code></b> means those two charts were cleared in that upload order.",
-          "lead": "<b><code>count(levels.filter(level =&gt; level.family == \"G\" &amp;&amp; lead(level, \"accuracy\")))</code></b> counts galactic charts where this player leads accuracy."
+          "sequence": "<b><code>sequence([5017, 52]) == 2</code></b> 表示这两个关卡按该上传先后顺序被通关。",
+          "lead": "<b><code>count(levels.filter(level =&gt; level.family == \"G\" &amp;&amp; lead(level, \"accuracy\")))</code></b> 统计该玩家精准度排名第一的 G 级关卡数量。"
         }
       },
       "clears": {
-        "title": "Public clears",
-        "intro": "The engine only sees passes and charts that are public.",
+        "title": "公开通关记录",
+        "intro": "引擎仅读取处于公开状态的通关记录和关卡。",
         "bullets": {
-          "visible": "Hidden and deleted passes and charts are skipped. Wrong-judgement passes stay.",
-          "buckets": "A missing judgement bucket counts as 0.",
-          "worldsFirst": "A world-first check also requires speed exactly 1, then follows the live flag. The flag moves when an earlier 1.0x upload is accepted.",
-          "placeholder": "The 5/40/5 placeholder sheet is skipped by anything that reads judgements, accuracy, or score. An all-zero sheet is ignored the same way.",
-          "unknownTime": "Upload times 2023-01-01 07:27:27 and 2023-07-27 07:27:27 are unknown. gap, sequence, nth, and earned-time ordering skip them."
+          "visible": "已隐藏和已删除的通关记录及关卡会被跳过；存在错误判定的通关记录仍会保留。",
+          "buckets": "缺失的判定项按 0 计算。",
+          "worldsFirst": "世界首通检查还会要求飙速恰好为 1，并以实时标记为准。当有更早的 1.0x 通关被通过时，标记会随之转移。",
+          "placeholder": "任何读取判定、精准度或分数的逻辑都会跳过 5/40/5 占位判定表；全零判定表同理。",
+          "unknownTime": "上传时间为 2023-01-01 07:27:27 和 2023-07-27 07:27:27 视为未知时间；gap、sequence、nth 及获得时间排序均会跳过它们。"
         }
       },
       "identity": {
-        "title": "Chart identity",
-        "intro": "Identity decides whether linked charts count as one chart or many.",
+        "title": "关卡归并标识",
+        "intro": "归并标识决定多个绑定关卡算作同一个关卡还是分别计算。",
         "fields": {
           "level": {
-            "title": "Chart id",
-            "desc": "Each chart id is its own chart."
+            "title": "关卡 ID",
+            "desc": "每个关卡 ID 均独立计算。"
           },
           "chartSubgroup": {
-            "title": "Charter subgroup",
-            "desc": "Linked charts that share a charter subgroup collapse into one."
+            "title": "采音分组",
+            "desc": "共享同一采音分组的绑定关卡合并算作一个关卡。"
           },
           "vfxSubgroup": {
-            "title": "VFX subgroup",
-            "desc": "Linked charts that share a VFX subgroup collapse into one."
+            "title": "特效分组",
+            "desc": "共享同一特效分组的绑定关卡合并算作一个关卡。"
           },
           "group": {
-            "title": "Link group",
-            "desc": "The whole link group collapses into one."
+            "title": "绑定组",
+            "desc": "整个绑定组合并算作一个关卡。"
           }
         },
         "bullets": {
-          "ownChart": "A clear only contributes its own chart's key count, difficulty, and curation. Clearing the unlimited sibling does not inherit the 10-key chart's key count.",
-          "reclear": "For a collapsed identity, the sibling clear is a reclear, not a second chart."
+          "ownChart": "每条通关记录仅贡献其对应关卡自身的按键数、难度和精选信息。通关无键数限制的关联版本不会继承 10 键版本的按键数。",
+          "reclear": "对于已合并的归并标识，通关同组关联关卡会视为重击破，而非第二个独立关卡。"
         }
       },
       "history": {
-        "title": "Difficulty at the time",
-        "intro": "difficultyAt uses the chart's difficulty when the pass was uploaded.",
+        "title": "上传时难度",
+        "intro": "difficultyAt 使用该通关记录上传时关卡所处的难度。",
         "bullets": {
-          "walk": "The engine walks rerate history against the upload time. Before the first recorded change, the difficulty is that row's previous difficulty.",
-          "fallback": "With no history, the clear-time snapshot is used, then the chart's current difficulty.",
-          "snapshot": "A snapshot is written when a pass is accepted or a world-first flag is refreshed. It stores difficulty, base score, PP base score, curation type ids, and charter and VFXer ids.",
-          "older": "Older passes stay on the current difficulty until something rewrites them."
+          "walk": "引擎会对照上传时间回溯重评历史。若早于首条重评变更记录，则取该记录中的先前难度。",
+          "fallback": "若无重评历史，则优先使用通关时的快照，其次回退到关卡当前难度。",
+          "snapshot": "在通关记录通过审核或刷新世界首通标记时会写入快照，记录难度、基础分、完美无瑕基础分、精选类型 ID 以及采音师和特效师 ID。",
+          "older": "更早的旧通关记录会保持使用当前难度，直至被重新写入。"
         }
       },
       "grants": {
-        "title": "Grant modes",
-        "intro": "The grant mode decides whether a tier can be lost.",
+        "title": "授予模式",
+        "intro": "授予模式决定已获得的徽章等级是否会丢失。",
         "fields": {
           "live": {
-            "title": "Recompute",
-            "desc": "The tier is recalculated and can be lost."
+            "title": "重新计算",
+            "desc": "等级会实时重新计算，条件不再满足时可能会丢失。"
           },
           "persistTier": {
-            "title": "Keep the best tier",
-            "desc": "The highest tier reached is kept."
+            "title": "保留最高等级",
+            "desc": "永久保留曾达到过的最高等级。"
           },
           "persistSnapshot": {
-            "title": "Freeze the set",
-            "desc": "The chart set that satisfied a percent badge stays frozen, so later charts do not raise the denominator."
+            "title": "冻结关卡集",
+            "desc": "达成百分比徽章时所满足的关卡集合会被冻结，后续新增关卡不会抬高分母。"
           },
           "resetOnGrowth": {
-            "title": "Live target",
-            "desc": "The pack default. A chart added to the pack removes completion until it is cleared."
+            "title": "动态目标",
+            "desc": "地图包默认模式。地图包新增关卡后会暂时取消完成状态，直到新关卡也被通关。"
           },
           "manualLock": {
-            "title": "Needs a review",
-            "desc": "Stays off until a reviewer approves a video."
+            "title": "需要审核",
+            "desc": "在审核员批准通关视频前保持未解锁状态。"
           },
           "chase": {
-            "title": "Store a number",
-            "desc": "Keeps the current number, such as the lowest uncleared chart id."
+            "title": "记录数值",
+            "desc": "持续保留当前计算出的数值，例如最小的未通关关卡 ID。"
           }
         },
         "bullets": {
-          "replace": "Saving a definition keeps persistTier and persistSnapshot results unless Replace earned tiers is on."
+          "replace": "保存徽章定义时默认保留 persistTier 与 persistSnapshot 结果，除非开启了“覆盖已获得的等级”。"
         }
       },
       "backfill": {
-        "title": "Backfill",
-        "intro": "Backfill decides which existing clears are eligible when the badge is published. Adding a badge later uses the same job.",
+        "title": "回填",
+        "intro": "回填决定徽章发布时哪些现有通关记录符合计算资格。后续新增徽章也会使用同一套任务机制。",
         "fields": {
           "now": {
-            "title": "All current clears",
-            "desc": "Evaluates every current public clear."
+            "title": "所有现有通关",
+            "desc": "评估当前全部公开通关记录。"
           },
           "forward": {
-            "title": "New clears only",
-            "desc": "Ignores passes created before publication."
+            "title": "仅限新通关",
+            "desc": "忽略发布前创建的通关记录。"
           },
           "queue": {
-            "title": "Reviews only",
-            "desc": "Creates review rows and does not grant, except a manualLock badge, which grants after approval."
+            "title": "仅创建审核项",
+            "desc": "仅生成审核队列条目而不直接授予；manualLock 徽章会在审核通过后授予。"
           }
         },
         "bullets": {
-          "skips": "The job records how many passes it skipped for a placeholder sheet, an unknown upload time, or a missing difficulty history.",
-          "unreconstructed": "Facts that were never stored, such as curation at the moment of an old clear, cannot be reconstructed."
+          "skips": "任务会记录因占位判定表、上传时间未知或缺少难度历史而被跳过的通关记录数。",
+          "unreconstructed": "历史上从未保存过的状态（例如旧通关当下的精选状态）无法重建。"
         }
       },
       "reviews": {
-        "title": "Reviews and secrecy",
-        "intro": "Reviews gate manual badges. Secrecy controls what a locked badge shows.",
+        "title": "审核与隐藏设置",
+        "intro": "审核用于把关手动授予的徽章；隐藏设置控制未解锁徽章的展示方式。",
         "bullets": {
-          "video": "Approving a review requires a video URL and records the reviewer.",
-          "secret": "Unearned secret badges are omitted from profiles.",
-          "locked": "Other unearned badges show a name, icon, and progress bar, including the next number, but not the requirement text or the expression.",
-          "earned": "After a badge is earned, its tier label and proving passes are shown.",
-          "confirm": "accuracyFull and judgementsFull add server-rendered confirm text on that badge only. Public score cards keep the normal accuracy formatter."
+          "video": "批准审核时必须填写视频链接，并会记录审核员。",
+          "secret": "未获得的隐藏徽章不会显示在个人资料页中。",
+          "locked": "其他未获得的徽章会显示名称、图标和进度条（含下一级目标数值），但不会展示达成条件说明或表达式。",
+          "earned": "徽章获得后，会显示其等级标签及对应的凭证通关记录。",
+          "confirm": "accuracyFull 与 judgementsFull 仅会在该徽章上附加服务端渲染的核验文本，公开成绩卡片仍沿用常规精准度格式。"
         }
       }
     }
   },
   "admin": {
-    "metaTitle": "Badge editor",
-    "metaDescription": "Create and recompute collectable badges",
-    "title": "Badges",
-    "help": "Engine help",
-    "new": "New badge",
-    "list": "Definitions",
-    "reviews": "Reviews",
-    "jobs": "Jobs",
-    "save": "Save",
-    "saved": "Badge saved",
-    "saveFailed": "Could not save the badge",
-    "recompute": "Recompute",
-    "recomputed": "Recompute queued",
-    "replace": "Replace earned tiers",
-    "enabled": "Enabled",
-    "secret": "Secret",
-    "slug": "Slug",
-    "name": "Name",
-    "audience": "Audience",
+    "metaTitle": "徽章编辑器",
+    "metaDescription": "创建并重新计算可收集徽章",
+    "title": "徽章",
+    "help": "引擎帮助",
+    "new": "新建徽章",
+    "list": "徽章定义",
+    "reviews": "待审核",
+    "jobs": "任务",
+    "save": "保存",
+    "saved": "徽章已保存",
+    "saveFailed": "无法保存徽章",
+    "recompute": "重新计算",
+    "recomputed": "重新计算已加入队列",
+    "replace": "覆盖已获得的等级",
+    "enabled": "启用",
+    "secret": "隐藏",
+    "slug": "标识符",
+    "name": "名称",
+    "audience": "适用对象",
     "reducer": "Reducer",
-    "grant": "Grant",
-    "identity": "Identity",
-    "backfill": "Backfill",
-    "round": "Round",
-    "direction": "Direction",
-    "start": "Start",
-    "step": "Step",
-    "weight": "Weight",
-    "icon": "Icon",
-    "color": "Color",
-    "stat": "Stat",
-    "purple": "Purple",
-    "confirm": "Confirm",
-    "labels": "Tier labels",
-    "addLabel": "Add label",
-    "minTier": "From tier",
-    "label": "Label",
-    "params": "Params",
-    "packSearch": "Find a pack",
-    "approve": "Approve",
-    "reject": "Reject",
-    "video": "Video URL",
-    "reviewSaved": "Review saved",
-    "reviewFailed": "Could not save the review",
-    "videoRequired": "Add the video URL before approving",
-    "loadFailed": "Could not load badges",
-    "importCode": "Import code",
-    "importTitle": "Import badges",
-    "importHint": "Paste a configuration. Sets match by name and badges match by slug. Packs must already exist.",
-    "loadRequested": "Load requested set",
-    "requestedLoaded": "Requested set loaded",
-    "importAction": "Import",
-    "imported": "Imported {{count}} badges",
-    "importFailed": "Could not import badges",
-    "replaceImport": "Replace earned tiers",
-    "search": "Search",
-    "searchPlaceholder": "Name or slug",
-    "filterAll": "All",
-    "filterPlayer": "Player",
-    "filterCreator": "Creator",
-    "filterSecretOnly": "Secret",
-    "filterPublic": "Public",
-    "filterEnabledOnly": "Enabled",
-    "filterDisabled": "Disabled",
-    "showing": "Showing {{count}} of {{total}}",
-    "noMatches": "No badges match these filters.",
-    "refreshBackfill": "Refresh backfill",
-    "backfillStarting": "Starting backfill",
-    "backfillStarted": "Replacement backfill started",
-    "backfillAlready": "A replacement backfill is already running",
-    "backfillFailed": "Could not start the backfill",
-    "backfillWaiting": "Waiting to count owners",
-    "backfillLoading": "Loading every public clear and chart. Owners are not counted yet.",
-    "backfillPending": "Queued. The worker has not picked it up yet.",
-    "backfillOwners": "Owners {{done}} / {{total}}",
-    "backfillBadgesPlayer": "Badges for {{name}} {{done}} / {{total}}",
-    "backfillBadgesCreator": "Badges for {{name}} {{done}} / {{total}}",
-    "startFrom": "Start from #:",
-    "backfillReport": "Slowest badges",
-    "backfillReportDownload": "Download CSV",
-    "backfillReportFailed": "Could not download the timing report",
-    "backfillEta": "About {{eta}} left",
-    "backfillPlayersFinished": "{{done}} / {{total}} players finished",
-    "backfillCreatorsFinished": "{{done}} / {{total}} creators finished",
-    "backfillHeartbeat": "Checked in {{seconds}}s ago",
-    "cancelBackfill": "Cancel backfill",
-    "backfillCancelConfirm": "Cancel the running backfill?",
-    "backfillCancelled": "Backfill cancelled",
-    "backfillCancelFailed": "Could not cancel the backfill",
-    "backfillQueued": "Replacement is waiting behind this run",
-    "backfillCursor": "{{status}} · owner {{current}} / {{total}} · badge {{badge}} / {{badgeTotal}} · {{players}} / {{playerTotal}} players finished · {{creators}} / {{creatorTotal}} creators finished",
-    "backfillProgress": "{{processed}} / {{total}} · {{players}} / {{playerTotal}} players · {{creators}} / {{creatorTotal}} creators",
-    "backfillPlayers": "{{processed}} / {{total}} players",
-    "backfillCreators": "{{processed}} / {{total}} creators"
+    "grant": "授予模式",
+    "identity": "归并标识",
+    "backfill": "回填",
+    "round": "取整方式",
+    "direction": "方向",
+    "start": "起始值",
+    "step": "步长",
+    "weight": "权重",
+    "icon": "图标",
+    "color": "颜色",
+    "stat": "统计项",
+    "purple": "紫色样式",
+    "confirm": "核验展示",
+    "labels": "等级标签",
+    "addLabel": "添加标签",
+    "minTier": "起始等级",
+    "label": "标签",
+    "params": "参数",
+    "packSearch": "查找地图包",
+    "approve": "批准",
+    "reject": "拒绝",
+    "video": "视频链接",
+    "reviewSaved": "审核结果已保存",
+    "reviewFailed": "无法保存审核结果",
+    "videoRequired": "批准前请先填写视频链接",
+    "loadFailed": "无法加载徽章",
+    "importCode": "导入配置",
+    "importTitle": "导入徽章",
+    "importHint": "粘贴配置代码。集合按名称匹配，徽章按标识符匹配。关联的地图包必须已存在。",
+    "loadRequested": "加载申请集合",
+    "requestedLoaded": "申请集合已加载",
+    "importAction": "导入",
+    "imported": "已导入 {{count}} 个徽章",
+    "importFailed": "无法导入徽章",
+    "replaceImport": "覆盖已获得的等级",
+    "search": "搜索",
+    "searchPlaceholder": "名称或标识符",
+    "filterAll": "全部",
+    "filterPlayer": "玩家",
+    "filterCreator": "创作者",
+    "filterSecretOnly": "隐藏",
+    "filterPublic": "公开",
+    "filterEnabledOnly": "已启用",
+    "filterDisabled": "已禁用",
+    "showing": "正在显示 {{count}} / {{total}}",
+    "noMatches": "没有符合当前筛选条件的徽章。",
+    "refreshBackfill": "刷新回填状态",
+    "backfillStarting": "正在启动回填",
+    "backfillStarted": "覆盖式回填已启动",
+    "backfillAlready": "已有覆盖式回填正在运行",
+    "backfillFailed": "无法启动回填",
+    "backfillWaiting": "正在等待统计对象数量",
+    "backfillLoading": "正在加载全部公开通关记录与关卡，尚未统计对象数量。",
+    "backfillPending": "已排队，工作进程尚未开始处理。",
+    "backfillOwners": "对象 {{done}} / {{total}}",
+    "backfillBadgesPlayer": "{{name}} 的徽章 {{done}} / {{total}}",
+    "backfillBadgesCreator": "{{name}} 的徽章 {{done}} / {{total}}",
+    "startFrom": "起始编号 #：",
+    "backfillReport": "最慢徽章统计",
+    "backfillReportDownload": "下载 CSV",
+    "backfillReportFailed": "无法下载耗时报告",
+    "backfillEta": "预计剩余 {{eta}}",
+    "backfillPlayersFinished": "已完成 {{done}} / {{total}} 名玩家",
+    "backfillCreatorsFinished": "已完成 {{done}} / {{total}} 名创作者",
+    "backfillHeartbeat": "{{seconds}} 秒前上报心跳",
+    "cancelBackfill": "取消回填",
+    "backfillCancelConfirm": "确定取消正在运行的回填任务吗？",
+    "backfillCancelled": "回填已取消",
+    "backfillCancelFailed": "无法取消回填",
+    "backfillQueued": "覆盖式回填正在排队等待当前任务完成",
+    "backfillCursor": "{{status}} · 对象 {{current}} / {{total}} · 徽章 {{badge}} / {{badgeTotal}} · 玩家 {{players}} / {{playerTotal}} 已完成 · 创作者 {{creators}} / {{creatorTotal}} 已完成",
+    "backfillProgress": "{{processed}} / {{total}} · 玩家 {{players}} / {{playerTotal}} · 创作者 {{creators}} / {{creatorTotal}}",
+    "backfillPlayers": "{{processed}} / {{total}} 名玩家",
+    "backfillCreators": "{{processed}} / {{total}} 名创作者"
   }
 }
