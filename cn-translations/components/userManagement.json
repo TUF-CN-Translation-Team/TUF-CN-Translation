@@ -17,10 +17,7 @@
   },
   "userEntry": {
     "unknown": "未知",
-    "protected": "受保护",
-    "buttons": {
-      "remove": "删除"
-    }
+    "protected": "受保护"
   },
   "roles": {
     "rater": "评级员",
@@ -37,34 +34,6 @@
     "addFailed": "添加用户失败",
     "selectUser": "请先选择一个用户",
     "cannotRemoveOwnRole": "不能移除你自己的管理身份组",
-    "userNotFound": "未找到用户",
-    "deleteConfirm": "你确定删除此用户？",
-    "deleteFailed": "删除用户失败",
-    "alreadyHighestRole": "该用户已有最高身份组",
-    "alreadyLowestRole": "该用户已有最低身份组",
-    "noRoleToRemove": "该用户没有可删除的身份组",
-    "cannotRemoveBottomRole": "无法从基础身份组中删除用户 - 他们只能被降级",
-    "scheduleAccountConfirm": "为该用户安排账户注销？其资料将从排行榜隐藏 3 天，之后账户将被永久注销。",
-    "scheduleWithCreatorConfirm": "安排账户注销，并在执行时清理其绑定的创作者资料？仅由其制作的关卡将永久删除，合作谱面将删除其参与信息。",
-    "scheduleOwnConfirm": "你正在为自己的管理员账户安排注销，是否继续？",
-    "scheduleDeletionFailed": "无法安排账户注销。"
-  },
-  "modeToggle": {
-    "rater": "评级员",
-    "curator": "精选委员"
-  },
-  "buttons": {
-    "promote": "升职",
-    "demote": "降职",
-    "promoteTo": "升职至 {{role}}",
-    "demoteTo": "降职至 {{role}}"
-  },
-  "adminDeletion": {
-    "regionLabel": "账户注销（超管）",
-    "pendingTitle": "已安排账户注销",
-    "executesAt": "永久注销：{{date}}",
-    "includesCreator": "执行时将包含创作者资料清理。",
-    "includeCreator": "执行时也清理绑定的创作者资料（单人关卡软删除，删除参与信息）",
-    "scheduleButton": "安排账户注销"
+    "userNotFound": "未找到用户"
   }
 }

@@ -12,8 +12,8 @@
       "label": "判定结果信息",
       "tilecountMismatchTooltip": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致。",
       "tilecountMismatchTooltipWithAuto": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个）",
-      "tilecountMismatchTooltipWithMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，中旋{{autoTileCount}}个）",
-      "tilecountMismatchTooltipWithAutoAndMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个，中旋{{autoTileCount}}个）",
+      "tilecountMismatchTooltipWithMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，中旋{{midspinCount}}个）",
+      "tilecountMismatchTooltipWithAutoAndMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个，中旋{{midspinCount}}个）",
       "fields": {
         "earlyDouble": "提前",
         "earlySingle": "太快",
@@ -55,7 +55,6 @@
   },
   "midspinWarning": {
     "willApply": "此关卡有{{count}}个中旋砖块。保存时将从完美数中减去。",
-    "alreadyApplied": "由中旋造成的额外完美判定数已从该通关记录中减去。",
     "missing": "此关卡没有中旋砖块，因此完美数不会被调整。",
     "perfectLt": "完美数比中旋格数少，因此完美数不会被调整。"
   },
@@ -124,4 +123,4 @@
   "notifications": {
     "autoAllow": "已自动通过 {{count}} 项通关记录"
   }
-} 
+}

@@ -6,6 +6,7 @@
   "open": "徽章",
   "title": "徽章",
   "empty": "暂无可显示的徽章。",
+  "ungrouped": "未分组",
   "locked": "未解锁",
   "earned": "已获得",
   "tier": "等级 {{tier}}",
@@ -46,6 +47,44 @@
     "subtitle": "授予脚本可用的所有列表、字段与语法结构。",
     "close": "关闭",
     "examplesTitle": "示例",
+    "copyMarkdown": "复制 .md",
+    "copyMarkdownAria": "复制用于 AI 辅助编写授予脚本的 Markdown 说明",
+    "copyMarkdownCopied": "AI 说明已复制",
+    "copyMarkdownFailed": "无法复制 AI 说明",
+    "agentBrief": {
+      "intro": "将此 Markdown 粘贴给 AI 助手，填写期望的行为描述，并让其编写授予表达式。",
+      "requestedTitle": "期望行为",
+      "requestedPlaceholder": "（在此描述该徽章的规则。）",
+      "outputTitle": "返回要求",
+      "output": "返回管理员可直接粘贴到徽章编辑器中的授予表达式。只要“保持低开销”中存在可用的高效内置函数就优先使用。仅当归并标识、授予模式或梯度曲线也需要调整时补充简短说明。不要编造不存在的函数、字段或语法。",
+      "rulesTitle": "引擎规则",
+      "rules": "- 解析器所见即所得：保存的表达式会按原文直接求值。\n- 语法类似 JavaScript，但不支持执行任意 JavaScript。允许单行和块注释；不支持模块、赋值及对象内部操作。\n- 优先使用内置函数（`difficulty`、`chase`、`maxCount`、`maxGroup`、`blocks`、`nth`、`lead`、`first`、`shared`），而非嵌套 `.filter` / `.map` / `.some` / `.every`。\n- 除非必要，不要在同一列表上嵌套 `.filter` 或 `.map`；请改用 `maxCount` 或 `maxGroup`。\n- 按关卡去重时请传入字段名 `\"identity\"`，而非 `clear => clear.identity`。\n- `familyAt` 表示通关记录上传时的难度大类，而非关卡当前难度。\n- 返回 `curve(...)`、`result(...)` 或一个数字。",
+      "cheapTitle": "保持低开销",
+      "cheapIntro": "对 `levels` 和 `clears` 进行嵌套遍历通常是导致徽章计算变慢的主要原因。优先使用内置函数或单次遍历辅助函数，再用 `curve` 或 `result` 包装。仅当徽章确实需要全量关卡目录时再引用 `levels`。",
+      "cheapPreferTitle": "推荐写法",
+      "cheapAvoidTitle": "避免写法",
+      "cheapNotesTitle": "引擎说明",
+      "cheap": {
+        "prefer": {
+          "difficulty": "<b>单个难度的完成比例：</b><code>result(difficulty(\"U6\").total &gt;= 8 &amp;&amp; difficulty(\"U6\").ratio &gt;= 0.75 ? 1 : 0, difficulty(\"U6\").cleared, 0, difficulty(\"U6\").total)</code> —— 而非 <code>levels.filter</code> 搭配 <code>clears.some</code>。",
+          "reclears": "<b>单个关卡的最多重击破数：</b><code>maxCount(clears.filter(clear =&gt; clear.familyAt == \"G\" || clear.familyAt == \"U\"), \"identity\")</code> —— 而非在同一列表上嵌套 <code>map</code> / <code>filter</code>。",
+          "distinct": "<b>去重后的不同关卡数：</b><code>count(distinct(clears.filter(...), \"identity\"))</code> —— 请传入字段名 <code>\"identity\"</code>，而非 <code>clear =&gt; clear.identity</code>。",
+          "chase": "<b>最小的未通关关卡 ID：</b><code>chase(\"Impossible\", \"Censored\")</code> —— 而非 <code>min(levels.filter(level =&gt; !clears.some(...)))</code>。",
+          "blocks": "<b>完整 ID 区间块：</b><code>blocks(10, \"Impossible\", \"Censored\")</code> —— 不要自行遍历 <code>levels</code>。",
+          "world": "<b>第 N 位通关者、榜首、世界首通、相同精准度：</b><code>nth(100)</code>、<code>lead(level, \"accuracy\")</code>、<code>first(level)</code>、<code>shared()</code>。为了调用 <code>lead</code> / <code>first</code> 而筛选 <code>levels</code> 是可以的，但不要同时再扫描 <code>clears</code>。",
+          "sets": "<b>地图包与命名集合：</b><code>pack()</code>、<code>complete(\"end-to-end\")</code>、<code>inSet(clear.difficultyAt, \"planetary\")</code>、<code>prefix(\"planetary\")</code>、<code>maxGroup(mine, \"artistIds\", \"songId\")</code>。"
+        },
+        "avoid": {
+          "completeScan": "不要写 <code>levels.filter(...).every(level =&gt; clears.some(clear =&gt; clear.levelId == level.levelId))</code>。这种写法复杂度为 O(关卡数 × 通关数)，请改用 <code>difficulty(\"G10\")</code> 或其他内置函数。",
+          "nested": "不要为了统计同一归并标识而在 <code>clears</code> 上嵌套 <code>.filter</code> / <code>.map</code> / <code>.some</code>，请改用 <code>maxCount</code> 或 <code>distinct(..., \"identity\")</code>。",
+          "levels": "除非徽章需要访问全量关卡目录（<code>lead</code>、<code>first</code> 或真正的逐关检测），否则不要引用 <code>levels</code>。<code>levels</code> 会为每个公开关卡构建一行数据。"
+        },
+        "notes": {
+          "familyAt": "<code>familyAt</code> 是通关记录上传时的难度大类；<code>family</code> 是关卡当前的难度大类。",
+          "lower": "编译器可将 <code>difficulty</code>、<code>chase</code>、<code>maxCount</code>、<code>maxGroup</code> 以及 <code>count(distinct(..., \"identity\"))</code> 下沉优化为单次共享遍历；嵌套遍历关卡目录的脚本无法获得此优化。"
+        }
+      }
+    },
     "sections": {
       "lists": {
         "title": "列表",
@@ -57,7 +96,7 @@
           },
           "levels": {
             "title": "关卡列表",
-            "desc": "所有公开关卡。"
+            "desc": "所有公开关卡。构建开销较高；仅在需要 lead、first 或真正的逐关检测时使用此列表。"
           },
           "mine": {
             "title": "参与制作或已通关关卡",
@@ -349,7 +388,7 @@
       },
       "structures": {
         "title": "语法结构",
-        "intro": "脚本采用类 JavaScript 语法，但不会执行任意 JavaScript 代码。<code>//</code> 单行注释与 <code>/* */</code> 块注释会被跳过。",
+        "intro": "脚本采用类 JavaScript 语法，但不会执行任意 JavaScript 代码。<code>//</code> 单行注释与 <code>/* */</code> 块注释会被跳过。所写即所跑：除非必要，不要在同一列表上嵌套 <code>.filter</code> 或 <code>.map</code>；请改用 <code>maxCount</code> 或 <code>maxGroup</code>。",
         "fields": {
           "eq": {
             "title": "相等比较",
@@ -440,8 +479,8 @@
           },
           "distinct": {
             "title": "按键去重",
-            "desc": "<code>distinct(list, item =&gt; item.identity)</code> 为每个键值仅保留第一行。",
-            "example": "同一关卡被通关两次时，<code>distinct(clears, clear =&gt; clear.identity)</code> 仅保留一条记录。"
+            "desc": "<code>distinct(list, \"identity\")</code> 为每个键值仅保留第一行。请传入字段名，而非箭头函数。",
+            "example": "同一关卡被通关两次时，<code>distinct(clears, \"identity\")</code> 仅保留一条记录。"
           },
           "sum": {
             "title": "求和",
@@ -457,6 +496,11 @@
             "title": "最大值",
             "desc": "<code>max(list)</code> 或 <code>max(a, b)</code>。",
             "example": "<code>max(3, 9)</code> 结果为 9；<code>max(mine.map(level =&gt; level.clears))</code> 返回通关人数最多的关卡。"
+          },
+          "maxCount": {
+            "title": "单键最大行数",
+            "desc": "<code>maxCount(list, \"identity\")</code> 统计每个键值对应的行数并返回最大值。请用它替代在同一列表上对筛选结果做映射的写法。",
+            "example": "当某个 G 级或 U 级关卡被通关了 100 次时，<code>maxCount(clears.filter(clear =&gt; clear.familyAt == \"G\" || clear.familyAt == \"U\"), \"identity\")</code> 结果为 100。"
           },
           "abs": {
             "title": "绝对值",
@@ -485,7 +529,7 @@
           }
         },
         "examples": {
-          "distinct": "<b><code>count(distinct(clears.filter(clear =&gt; clear.speed &gt;= 2), clear =&gt; clear.identity))</code></b> 统计在 2.0× 及以上飙速通关的关卡数（每关只计一次）。"
+          "distinct": "<b><code>count(distinct(clears.filter(clear =&gt; clear.speed &gt;= 2), \"identity\"))</code></b> 统计在 2.0× 及以上飙速通关的关卡数（每关只计一次）。"
         }
       },
       "curves": {
@@ -521,7 +565,7 @@
       },
       "functions": {
         "title": "内置函数",
-        "intro": "用于读取当前玩家、当前创作者或其他玩家的数据。",
+        "intro": "用于读取当前玩家、当前创作者或其他玩家的数据。请优先使用这些函数，而非嵌套遍历 levels 与 clears。",
         "fields": {
           "difficulty": {
             "title": "单个难度统计",
@@ -542,6 +586,11 @@
             "title": "ID 区间块",
             "desc": "<code>blocks(10, \"Impossible\", \"Censored\")</code> 返回已完成多少个指定大小的完整 ID 区间块，并跳过列出的难度。",
             "example": "当 ID 1–10 中除跳过难度外的所有关卡均已通关时，<code>blocks(10, \"Impossible\", \"Censored\")</code> 为 1；遇到首个未完成的区间块即停止。"
+          },
+          "chase": {
+            "title": "最小未通关 ID",
+            "desc": "<code>chase(\"Impossible\", \"Censored\")</code> 跳过列出的难度，当剩余最小关卡 ID 已通关时授予 1 级，并记录下一个未通关的 ID。",
+            "example": "<code>chase(\"Impossible\", \"Censored\")</code> 可替代嵌套扫描 levels/clears 的写法，进度值为下一个未通关的 ID。"
           },
           "prefix": {
             "title": "前缀集合进度",
@@ -681,15 +730,15 @@
       },
       "backfill": {
         "title": "回填",
-        "intro": "回填决定徽章发布时哪些现有通关记录符合计算资格。后续新增徽章也会使用同一套任务机制。",
+        "intro": "回填决定徽章发布时哪些现有通关记录符合计算资格。默认为仅限新通关，因此保存徽章不会遍历所有对象。",
         "fields": {
           "now": {
             "title": "所有现有通关",
-            "desc": "评估当前全部公开通关记录。"
+            "desc": "评估当前全部公开通关记录。除非计算脚本发生改动，否则保存时仍会跳过该任务。"
           },
           "forward": {
             "title": "仅限新通关",
-            "desc": "忽略发布前创建的通关记录。"
+            "desc": "默认。忽略发布前创建的通关记录。保存时绝不会触发历史对象遍历。"
           },
           "queue": {
             "title": "仅创建审核项",
@@ -762,8 +811,11 @@
     "videoRequired": "批准前请先填写视频链接",
     "loadFailed": "无法加载徽章",
     "importCode": "导入配置",
+    "exportCode": "导出",
+    "exported": "已复制全部徽章",
+    "exportFailed": "无法复制徽章",
     "importTitle": "导入徽章",
-    "importHint": "粘贴配置代码。集合按名称匹配，徽章按标识符匹配。关联的地图包必须已存在。",
+    "importHint": "粘贴全部徽章的导出数据。分组和集合按名称匹配，徽章按标识符匹配。关联的地图包必须已存在。",
     "loadRequested": "加载申请集合",
     "requestedLoaded": "申请集合已加载",
     "importAction": "导入",
@@ -792,7 +844,17 @@
     "backfillOwners": "对象 {{done}} / {{total}}",
     "backfillBadgesPlayer": "{{name}} 的徽章 {{done}} / {{total}}",
     "backfillBadgesCreator": "{{name}} 的徽章 {{done}} / {{total}}",
-    "startFrom": "起始编号 #：",
+    "startFrom": "起始玩家 ID：",
+    "ownerFrom": "起始玩家 ID：",
+    "ownerTo": "结束玩家 ID：",
+    "playerFrom": "起始玩家 ID：",
+    "playerTo": "结束玩家 ID：",
+    "creatorFrom": "起始创作者 ID：",
+    "creatorTo": "结束创作者 ID：",
+    "backfillScan": "扫描",
+    "backfillOwnerRange": "ID {{from}}–{{to}}",
+    "backfillPlayerRange": "玩家 {{from}}–{{to}}",
+    "backfillCreatorRange": "创作者 {{from}}–{{to}}",
     "backfillReport": "最慢徽章统计",
     "backfillReportDownload": "下载 CSV",
     "backfillReportFailed": "无法下载耗时报告",
@@ -808,6 +870,64 @@
     "backfillCursor": "{{status}} · 对象 {{current}} / {{total}} · 徽章 {{badge}} / {{badgeTotal}} · 玩家 {{players}} / {{playerTotal}} 已完成 · 创作者 {{creators}} / {{creatorTotal}} 已完成",
     "backfillProgress": "{{processed}} / {{total}} · 玩家 {{players}} / {{playerTotal}} · 创作者 {{creators}} / {{creatorTotal}}",
     "backfillPlayers": "{{processed}} / {{total}} 名玩家",
-    "backfillCreators": "{{processed}} / {{total}} 名创作者"
+    "backfillCreators": "{{processed}} / {{total}} 名创作者",
+    "backfillNow": "正在为 {{kind}} {{owner}} 评估 {{badge}}。当前对象 {{current}} / {{total}}，该对象的徽章 {{badgeIndex}} / {{badgeTotal}}。已全部完成 {{players}} / {{playerTotal}} 名玩家与 {{creators}} / {{creatorTotal}} 名创作者。",
+    "backfillUnknownBadge": "下一个徽章",
+    "backfillCancelling": "正在取消回填",
+    "backfillBadges": "当前对象的徽章 {{done}} / {{total}}",
+    "backfillRunning": "已完成 {{players}} / {{playerTotal}} 名玩家 · 已完成 {{creators}} / {{creatorTotal}} 名创作者",
+    "sectionBadge": "徽章",
+    "sectionFormula": "授予脚本",
+    "sectionDisplay": "显示",
+    "sectionPublish": "发布",
+    "scriptHelp": "脚本参考",
+    "formulaOk": "表达式有效",
+    "packName": "地图包名称",
+    "description": "描述",
+    "noScript": "无授予脚本",
+    "noReviews": "暂无待审核项。",
+    "noJobs": "暂无任务。",
+    "pageTabs": {
+      "definitions": "徽章",
+      "groups": "分组",
+      "reviews": "待审核",
+      "jobs": "任务"
+    },
+    "dragDisabled": "请清除搜索与筛选条件以调整徽章顺序。",
+    "groups": {
+      "createButton": "创建分组",
+      "noGroups": "暂无分组。创建一个分组来整理徽章。",
+      "ungrouped": "未分组",
+      "badgeCount": "{{count}} 个徽章",
+      "badgeCount_plural": "{{count}} 个徽章",
+      "create": {
+        "title": "创建分组",
+        "name": "名称",
+        "createButton": "创建"
+      },
+      "edit": {
+        "title": "编辑分组",
+        "name": "名称",
+        "updateButton": "更新"
+      },
+      "delete": {
+        "title": "删除分组",
+        "message": "确定删除分组“{{name}}”吗？",
+        "description": "该分组中的徽章将变为未分组。",
+        "deleteButton": "删除"
+      },
+      "notifications": {
+        "reordered": "分组顺序已更新",
+        "reorderFailed": "无法调整分组顺序",
+        "created": "分组已创建",
+        "createFailed": "无法创建分组",
+        "updated": "分组已重命名",
+        "updateFailed": "无法重命名分组",
+        "deleted": "分组已删除",
+        "deleteFailed": "无法删除分组",
+        "badgesReordered": "徽章顺序已更新",
+        "badgesReorderFailed": "无法调整徽章顺序"
+      }
+    }
   }
 }

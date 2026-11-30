@@ -62,8 +62,7 @@
       "following": "关注",
       "notices": "提醒",
       "references": "参考关卡"
-    },
-    "pushHint": "使用与收件箱相同的类型和分类开关。"
+    }
   },
   "preferences": {
     "title": "偏好设置",

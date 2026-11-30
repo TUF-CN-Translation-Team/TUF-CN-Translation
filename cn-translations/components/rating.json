@@ -217,9 +217,7 @@
         "requestBands": "自动评级 PGU",
         "requestBandsDesc": "隐藏自动评级为 P 级、G 级或 U 级的关卡",
         "rankState": "评级状态",
-        "rankStateDesc": "显示所有卡片，或仅显示“可评级”或“评级已关闭”的卡片。",
-        "fourVote": "4+ 评级",
-        "fourVoteDesc": "筛选拥有超过4个评级的关卡"
+        "rankStateDesc": "显示所有卡片，或仅显示“可评级”或“评级已关闭”的卡片。"
       },
       "requirements": {
         "title": "需求",
