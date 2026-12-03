@@ -1,5 +1,5 @@
 {
-  "loading": "Loading rules…",
+  "loading": "正在加载规则信息……",
   "groupNav": "Condition groups",
   "loadError": "Could not load the rules.",
   "censorLink": "Censor conditions",

@@ -1,34 +1,35 @@
 {
-  "title": "Top Curators",
-  "loading": "Loading top curators...",
-  "noRaters": "No curators found for the selected period",
-  "loadError": "Failed to fetch top curators",
+  "title": "精选委员排行榜",
+  "loading": "正在加载精选委员排行榜……",
+  "noRaters": "未找到所选时间的精选委员",
+  "loadError": "获取精选委员排行榜失败",
   "filters": {
-    "title": "Filters & Stats"
+    "title": "筛选 & 数据",
+    "tl_comment": "???"
   },
   "dateSelector": {
-    "startDate": "Start Date",
-    "endDate": "End Date"
+    "startDate": "起始日期",
+    "endDate": "截止日期"
   },
   "stats": {
-    "totalUsers": "Total Users",
-    "averageRatingsPerDay": "Avg Curations/Day",
-    "totalRatings": "Total"
+    "totalUsers": "总用户数",
+    "averageRatingsPerDay": "平均每天精选数",
+    "totalRatings": "总精选数"
   },
   "legend": {
-    "circleOrnament": "5+ curations/day",
-    "crownOrnament": "15+ curations/day"
+    "circleOrnament": "每天 5+ 个精选",
+    "crownOrnament": "每天 15+ 个精选"
   },
   "raterEntry": {
-    "unknown": "Unknown User",
+    "unknown": "未知用户",
     "stats": {
-      "totalRatings": "Total",
-      "averagePerDay": "Avg/Day"
+      "totalRatings": "总计",
+      "averagePerDay": "平均每天"
     }
   },
   "pagination": {
-    "previous": "Previous",
-    "next": "Next",
-    "pageInfo": "Page {{current}} of {{total}}"
+    "previous": "上一页",
+    "next": "下一页",
+    "pageInfo": "第 {{current}} 页，共 {{total}} 页"
   }
 }
