@@ -241,6 +241,21 @@
       "noAccount": "This player has no account to notify.",
       "sendButton": "Send notification"
     },
+    "clearRules": {
+      "title": "Clear rules",
+      "standing": "{{active}} active and {{pending}} pending of {{cap}}. Ladder bans so far: {{bans}}.",
+      "note": "Optional note stored with this action",
+      "apply": "Apply selected rules",
+      "applied": "Rules applied",
+      "applyError": "Could not apply the rules",
+      "withdraw": "Withdraw",
+      "withdrawn": "Warning withdrawn",
+      "withdrawError": "Could not withdraw the warning",
+      "appeal": "Appeal permanent ban",
+      "appealed": "Permanent ban appealed. The warning ladder starts over.",
+      "appealError": "Could not appeal the ban",
+      "loadError": "Could not load clear rules"
+    },
     "errors": {
       "updateFailed": "Failed to update player",
       "banUpdate": "Failed to update ban status",

@@ -34,7 +34,9 @@
     "resources": "Resources",
     "resourcesDesc": "Add, edit, and reorder useful Notion and documentation links",
     "badges": "Badges",
-    "badgesDesc": "Define collectable player and creator badges"
+    "badgesDesc": "Define collectable player and creator badges",
+    "rules": "Rules",
+    "rulesDesc": "Edit pass rules, censor conditions, and the warning ladder"
   },
   "oauthClients": {
     "meta": {

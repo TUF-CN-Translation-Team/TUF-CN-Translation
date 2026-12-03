@@ -160,6 +160,47 @@
           "title": "Request completed",
           "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} is complete."
         },
+        "completedWithNote": {
+          "title": "Request completed",
+          "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} is complete: \"{{publicNote}}\"."
+        },
+        "reportItem": {
+          "pass": "pass",
+          "level": "level",
+          "other": "Other"
+        },
+        "reportCompleted": {
+          "title": "Report confirmed",
+          "body": "After a manual review, the administration has determined that this {{item}} has violated our rules, specifically {{rule}}."
+        },
+        "reportCompletedWithNote": {
+          "title": "Report confirmed",
+          "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} is complete: \"{{publicNote}}\"."
+        },
+        "reportCompletedWithActor": {
+          "title": "Report confirmed",
+          "body": "After a manual review, the administration has determined that this {{item}} has violated our rules, specifically {{rule}} — {{actorName}}."
+        },
+        "reportCompletedWithNoteAndActor": {
+          "title": "Report confirmed",
+          "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} is complete: \"{{publicNote}}\" — {{actorName}}."
+        },
+        "reportRejected": {
+          "title": "Report rejected",
+          "body": "After a manual review, the administration has determined that this {{item}} has not violated our rules, specifically {{rule}}."
+        },
+        "reportRejectedWithNote": {
+          "title": "Report rejected",
+          "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} was rejected: \"{{publicNote}}\"."
+        },
+        "reportRejectedWithActor": {
+          "title": "Report rejected",
+          "body": "After a manual review, the administration has determined that this {{item}} has not violated our rules, specifically {{rule}} — {{actorName}}."
+        },
+        "reportRejectedWithNoteAndActor": {
+          "title": "Report rejected",
+          "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} was rejected: \"{{publicNote}}\" — {{actorName}}."
+        },
         "completed_changed": {
           "title": "Request completed",
           "body": "Your {{requestTypeLabel}} request for {{song}} by {{artist}} is complete — difficulty changed from {{previousDifficulty}} to {{settledDifficulty}}."

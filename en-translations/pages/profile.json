@@ -9,6 +9,7 @@
   "emailVerification": "Please verify your email address to access all features",
   "emailMissing": "Add an email address to access all features",
   "banned": "Your account has been banned",
+  "passWarnings": "{{active}} active warnings and {{pending}} waiting out their grace period. {{cap}} warnings lead to a ban.",
   "bannedUntil": "Your account has been banned until {{date}}",
   "accountScheduledDeletion": "Your account is scheduled for deletion on {{date}}. You can cancel from Edit profile until then.",
   "accountScheduledDeletionWithCreator": "Your account is scheduled for deletion on {{date}}, including your creator profile (credits removed, solo charts soft-deleted). You can cancel from Edit profile until then.",
@@ -142,6 +143,7 @@
     "difficultyBreakdown": {
       "title": "Clears by difficulty",
       "includeDupes": "Include duplicates",
+      "display": "Display",
       "expand": "Expand difficulty breakdown",
       "collapse": "Collapse difficulty breakdown"
     },

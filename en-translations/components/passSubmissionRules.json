@@ -1,5 +1,7 @@
 {
   "title": "Submission Rules and Guidelines",
+  "confirm": "I confirm that my pass does not break these rules.",
+  "confirmWait": "I confirm that my pass does not break these rules. ({{count}}s)",
   "close": "×",
   "strictOnly": {
     "title": "ONLY STRICT CLEARS ARE ACCEPTED",

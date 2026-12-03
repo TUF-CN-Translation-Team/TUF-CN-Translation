@@ -10,11 +10,35 @@
   "locked": "Locked",
   "earned": "Earned",
   "tier": "Tier {{tier}}",
+  "maxTier": "Max tier",
   "credit": "{{credit}} / {{next}}",
   "creditUnit": "{{credit}} {{unit}}",
   "creditNextUnit": "{{credit}} / {{next}} {{unit}}",
   "creditChart": "Chart {{credit}}",
   "reviewHint": "A reviewer awards this badge. The clear video needs to show a webcam.",
+  "request": {
+    "action": "Submit request",
+    "title": "Request {{name}}",
+    "hint": "Choose a pass, a separate video, or both. The clear video needs to show a webcam.",
+    "pass": "Pass",
+    "noPass": "No pass",
+    "video": "Video URL",
+    "reason": "Reason",
+    "reasonRequired": "Add a reason",
+    "evidenceRequired": "Choose a pass, a video, or both",
+    "confirm": "Submit this badge request?",
+    "submit": "Submit request",
+    "save": "Save request",
+    "submitted": "Request submitted",
+    "updated": "Request updated",
+    "failed": "Could not submit the request",
+    "edit": "Edit request",
+    "editFailed": "Could not open the request",
+    "withdraw": "Withdraw",
+    "withdrawConfirm": "Withdraw this request?",
+    "withdrawn": "Request withdrawn",
+    "withdrawFailed": "Could not withdraw the request"
+  },
   "units": {
     "day": "day",
     "days": "days",
@@ -538,13 +562,13 @@
         "fields": {
           "curve": {
             "title": "Climbing tiers",
-            "desc": "<code>curve(credit, start, step)</code> earns a tier at start, then start plus step, and so on.",
-            "example": "<code>curve(30, 10, 20)</code> is tier 2: 10 earns tier 1 and 30 earns tier 2."
+            "desc": "<code>curve(credit, start, step, end?)</code> earns a tier at start, then start plus step, and so on. <code>end</code> is the highest tier it can reach.",
+            "example": "<code>curve(30, 10, 20)</code> is tier 2. <code>curve(90, 10, 20, 2)</code> stays at tier 2."
           },
           "curveDown": {
             "title": "Descending tiers",
-            "desc": "<code>curveDown(credit, start, step)</code> earns a tier at start, then start minus step.",
-            "example": "<code>curveDown(2, 4, 1)</code> is tier 3, stepping from 4 down through 3 to 2."
+            "desc": "<code>curveDown(credit, start, step, end?)</code> earns a tier at start, then start minus step. <code>end</code> is the highest tier it can reach.",
+            "example": "<code>curveDown(2, 4, 1)</code> is tier 3. <code>curveDown(0, 4, 1, 2)</code> stays at tier 2."
           },
           "result": {
             "title": "Set the tier and the bar",
@@ -717,7 +741,7 @@
           },
           "manualLock": {
             "title": "Needs a review",
-            "desc": "Stays off until a reviewer approves a video."
+            "desc": "The worker never awards this badge. The expression only shows that the player matches, and a manager awards it from a request."
           },
           "chase": {
             "title": "Store a number",
@@ -741,8 +765,8 @@
             "desc": "Default. Ignores passes created before publication. Saving never starts a historical owner walk."
           },
           "queue": {
-            "title": "Reviews only",
-            "desc": "Creates review rows and does not grant, except a manualLock badge, which grants after approval."
+            "title": "Skip backfill",
+            "desc": "Never walks owners and never writes state. Manual badges also skip, regardless of this setting."
           }
         },
         "bullets": {
@@ -752,12 +776,12 @@
       },
       "reviews": {
         "title": "Reviews and secrecy",
-        "intro": "Reviews gate manual badges. Secrecy controls what a locked badge shows.",
+        "intro": "A matching player files a request. Each manager approval writes one award.",
         "bullets": {
-          "video": "Approving a review requires a video URL and records the reviewer.",
-          "secret": "Unearned secret badges are omitted from profiles.",
+          "video": "The player attaches a pass, a video URL, or both. Staff play the request video, or the pass video when that URL is empty.",
+          "secret": "A manual badge stays hidden until the expression matches. An award already stored stays visible.",
           "locked": "Other unearned badges show a name, icon, and progress bar, including the next number, but not the requirement text or the expression.",
-          "earned": "After a badge is earned, its tier label and proving passes are shown.",
+          "earned": "Each approval adds one stored tier. Rejecting a request leaves awards already given.",
           "confirm": "accuracyFull and judgementsFull add server-rendered confirm text on that badge only. Public score cards keep the normal accuracy formatter."
         }
       }
@@ -809,6 +833,45 @@
     "reviewSaved": "Review saved",
     "reviewFailed": "Could not save the review",
     "videoRequired": "Add the video URL before approving",
+    "reviewStatus": "Status",
+    "statusAll": "All",
+    "statusPending": "Pending",
+    "statusApproved": "Approved",
+    "statusRejected": "Rejected",
+    "statusWithdrawn": "Withdrawn",
+    "sectionAward": "Award",
+    "sectionEvidence": "Evidence",
+    "sectionDecision": "Decision",
+    "grantBadge": "Grant badge",
+    "grantTitle": "Grant badge",
+    "grantHint": "Award a manual badge without a player request. Evidence is optional.",
+    "grantConfirm": "Grant this badge now?",
+    "granted": "Badge granted",
+    "grantFailed": "Could not grant the badge",
+    "manageTitle": "Request #{{id}}",
+    "manageHint": "Change the decision, notes, or evidence. Approving writes one award; leaving approved removes one.",
+    "searchRequests": "Search",
+    "searchRequestsPlaceholder": "Badge, owner, or reason",
+    "reopen": "Reopen",
+    "saveDecision": "Save",
+    "owner": "Owner",
+    "ownerType": "Audience",
+    "requester": "Requester",
+    "badge": "Badge",
+    "noManualBadges": "No manual badges for this audience.",
+    "creatorSearch": "Creator",
+    "creatorPlaceholder": "Search creators",
+    "noCreators": "No creators found",
+    "pickOwner": "Choose who receives the badge",
+    "pickBadge": "Choose a badge",
+    "undoConfirm": "This will remove one award from this owner. Continue?",
+    "loadingReviews": "Loading requests…",
+    "reviewsError": "Could not load requests",
+    "reviewPass": "Pass #{{id}}",
+    "publicNote": "Public note",
+    "internalNote": "Internal note",
+    "watchVideo": "Open video",
+    "noVideo": "No video",
     "loadFailed": "Could not load badges",
     "importCode": "Import code",
     "exportCode": "Export",
@@ -885,7 +948,7 @@
     "packName": "Pack name",
     "description": "Description",
     "noScript": "No grant script",
-    "noReviews": "No pending reviews.",
+    "noReviews": "No requests.",
     "noJobs": "No jobs yet.",
     "pageTabs": {
       "definitions": "Badges",

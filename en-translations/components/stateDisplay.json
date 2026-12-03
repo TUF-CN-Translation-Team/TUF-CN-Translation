@@ -28,7 +28,9 @@
     "single": "Single point",
     "split": "Split",
     "requestExportDefault": "Default",
-    "requestExportFilters": "Use filters"
+    "requestExportFilters": "Use filters",
+    "bars": "Bars",
+    "pie": "Pie"
   },
   "accessDenied": {
     "title": "Access Denied",

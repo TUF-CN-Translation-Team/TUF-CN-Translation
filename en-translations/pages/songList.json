@@ -5,7 +5,34 @@
     "description": "Browse all songs"
   },
   "search": {
-    "placeholder": "Search songs..."
+    "placeholder": "Search songs, or time:>3m"
+  },
+  "buttons": {
+    "searchHelp": "Search Help"
+  },
+  "toolTip": {
+    "search": "Learn how to search songs",
+    "filter": "Filter songs",
+    "sort": "Sort songs",
+    "reset": "Reset search, filters, and sort",
+    "orderAsc": "Ascending",
+    "orderDesc": "Descending"
+  },
+  "settings": {
+    "filter": {
+      "title": "Filters"
+    },
+    "sort": {
+      "title": "Sort",
+      "header": "Sort by",
+      "order": "Order",
+      "name": "Name",
+      "id": "ID",
+      "duration": "Length"
+    }
+  },
+  "duration": {
+    "aria": "Length {{duration}}"
   },
   "filter": {
     "verificationState": "Verification State",
@@ -16,7 +43,78 @@
     "nameAsc": "Name (A-Z)",
     "nameDesc": "Name (Z-A)",
     "idAsc": "ID (Low to High)",
-    "idDesc": "ID (High to Low)"
+    "idDesc": "ID (High to Low)",
+    "durationAsc": "Length (shortest)",
+    "durationDesc": "Length (longest)"
+  },
+  "helpPopup": {
+    "title": "Search Help",
+    "closeButton": "Close",
+    "v2": {
+      "subtitle": "Find a song by name, or narrow the list by its length the same way chart time works on levels.",
+      "examplesTitle": "Examples",
+      "groups": {
+        "basics": {
+          "title": "Name search",
+          "intro": "Plain text matches the song name and aliases. A comma combines conditions.",
+          "examples": {
+            "name": "<b><code>coma</code></b> matches song names and aliases that contain that text.",
+            "id": "<b><code>#203</code></b> opens the song with that id.",
+            "and": "<b><code>coma, time:>2m</code></b> — the name and the length both have to match."
+          }
+        },
+        "length": {
+          "title": "Song length",
+          "intro": "time: uses the same units as chart length on the level search. Songs with no measured length are left out. Open Sort to order by length.",
+          "examples": {
+            "longer": "<b><code>time:>3m</code></b> — songs longer than 3 minutes.",
+            "shorter": "<b><code>time:<50s</code></b> — songs shorter than 50 seconds.",
+            "range": "<b><code>time:>=2m, time:<5m</code></b> — from 2 minutes up to, but not including, 5 minutes.",
+            "withName": "<b><code>camellia, time:>4m</code></b> — name search and a minimum length.",
+            "plainMs": "<b><code>time:>180000</code></b> — a plain number is milliseconds."
+          }
+        },
+        "artists": {
+          "title": "Artist count",
+          "intro": "artists: filters by how many artists are credited on the song.",
+          "examples": {
+            "exact": "<b><code>artists:2</code></b> — songs with exactly two artists.",
+            "min": "<b><code>artists:2+</code></b> — songs with two or more artists.",
+            "range": "<b><code>artists:2-4</code></b> — songs with two, three, or four artists."
+          }
+        }
+      },
+      "fields": {
+        "operatorColon": {
+          "title": "Field match",
+          "desc": "Write <code>field:value</code>. For length, the value can include a comparison such as <code>>3m</code>."
+        },
+        "operatorComma": {
+          "title": "And",
+          "desc": "A comma means every condition in the box has to match."
+        },
+        "hashtag": {
+          "title": "Song id",
+          "desc": "<code>#123</code> finds that song id. Pasting a song page link does the same."
+        },
+        "time": {
+          "title": "Song length",
+          "desc": "Filter by the measured song length. Use <code>h</code>, <code>m</code>, <code>s</code>, and <code>ms</code>, or a plain number of milliseconds."
+        },
+        "opGt": {
+          "title": "Comparisons",
+          "desc": "<code>></code>, <code><</code>, <code>>=</code>, and <code><=</code> set a bound. <code>time:3m</code> with no sign asks for that exact length."
+        },
+        "operatorNot": {
+          "title": "Exclude",
+          "desc": "<code>\\!time:>10m</code> keeps songs that are 10 minutes or shorter. Songs with no length stay hidden."
+        },
+        "artists": {
+          "title": "Artist count",
+          "desc": "A number is an exact count. <code>2+</code> is at least two. <code>2-4</code> is a range."
+        }
+      }
+    }
   },
   "infScroll": {
     "end": "You've reached the end!"

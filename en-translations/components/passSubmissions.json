@@ -78,7 +78,10 @@
   },
   "declinePrompt": {
     "title": "Decline this pass?",
-    "message": "The submitter will be notified. You can optionally explain why."
+    "message": "The submitter will be notified. You can optionally explain why.",
+    "rulesMessage": "Choose every rule this clear breaks. Warning points add together and start after a one day grace period.",
+    "needPlayer": "Assign a player on the submission before applying a warning or a ban.",
+    "notePlaceholder": "Optional note for the submitter"
   },
   "errors": {
     "noPlayer": "Please assign a player before approving",

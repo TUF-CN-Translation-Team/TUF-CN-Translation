@@ -20,7 +20,8 @@
     "unlike": "Unlike",
     "update": "Update Level",
     "saveRating": "Save Rating",
-    "addToPack": "Add to Pack"
+    "addToPack": "Add to Pack",
+    "report": "Report level"
   },
   "tooltips": {
     "loginRequired": "Login to like this level",

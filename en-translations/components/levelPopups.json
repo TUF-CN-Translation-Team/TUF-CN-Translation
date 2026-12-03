@@ -177,6 +177,17 @@
       }
     }
   },
+  "curationDisplay": {
+    "openButton": "Curations",
+    "openButtonTitle": "Choose which curations show on this level",
+    "title": "Curation display",
+    "close": "Close",
+    "empty": "No curations assigned",
+    "blockLabel": "Block from curation page",
+    "toastSaved": "Curation display saved",
+    "toastError": "Failed to save curation display",
+    "blockedTooltip": "Curation blocked by creator"
+  },
   "payloadSwap": {
     "openButton": "Swap",
     "openButtonTitle": "Swap chart details with another level",
