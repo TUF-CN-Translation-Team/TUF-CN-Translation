@@ -191,6 +191,8 @@
     "expandAria": "Show all statistics",
     "collapseAria": "Hide detailed statistics",
     "difficultyHeaderGridCellTooltip": "{{name}} · {{count}} clears",
+    "difficultyFrameCreditPp": "{{count}} PP",
+    "difficultyFrameCreditWf": "{{count}} WF",
     "clearsByTypeTooltip": "{{count}} unique levels cleared",
     "clearsByTypeTooltipWithReclears": "{{unique}} unique levels cleared ({{total}} total passes)",
     "groups": {
