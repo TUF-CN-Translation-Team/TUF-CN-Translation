@@ -31,11 +31,11 @@
   "profile": {
     "intro": "管理该创作者在公开资料页顶部的显示方式。",
     "headerBadges": {
-      "title": "资料卡片徽章",
+      "title": "资料卡片勋章",
       "hint": "选择显示在资料卡片上的精选类型（最多五个）。更改会立即保存。",
-      "selectorLabel": "显示的徽章类型",
-      "loading": "正在加载徽章数据……",
-      "noPermission": "你无权编辑该创作者资料卡片徽章。"
+      "selectorLabel": "显示的勋章类型",
+      "loading": "正在加载勋章数据……",
+      "noPermission": "你无权编辑该创作者资料卡片勋章。"
     }
   },
   "user": {
@@ -236,10 +236,27 @@
     "notice": {
       "notes": {
         "label": "备注",
-        "placeholder": "你想对Ta说些什么"
+        "placeholder": "你想告诉这位用户什么"
       },
       "noAccount": "此玩家没有可提醒的账号。",
-      "sendButton": "发送提醒"
+      "sendButton": "发送消息"
+    },
+    "clearRules": {
+      "title": "通关规则",
+      "standing": "已生效：{{active}}，待办：{{cap}} 中的 {{pending}}。已生效梯度：{{bans}}。",
+      "pickPlaceholder": "选择规则",
+      "removeRule": "删除 {{title}}",
+      "note": "该操作的可选备注",
+      "apply": "应用已选规则",
+      "applied": "规则已应用",
+      "applyError": "无法应用规则",
+      "withdraw": "取消",
+      "withdrawn": "警告已取消",
+      "withdrawError": "无法取消规则",
+      "appeal": "应用永久封禁",
+      "appealed": "永久封禁已应用。警告梯度已重启。",
+      "appealError": "无法应用封禁",
+      "loadError": "无法加载通关规则"
     },
     "errors": {
       "updateFailed": "玩家更新失败",

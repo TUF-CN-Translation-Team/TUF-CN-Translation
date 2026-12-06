@@ -3,15 +3,25 @@
     "visualSettings": {
       "title": "回放显示设置",
       "description": "选择此通关记录的按键显示和信息显示。查看者可以从你的库中选择其他可见预设，而无需更改这些默认值。",
-      "close": "关闭", "working": "正在处理……", "retry": "重试",
+      "close": "关闭",
+      "working": "正在处理……",
+      "retry": "重试",
       "loadFailed": "无法加载你的显示设置。请检查你的连接并重试。",
       "saveFailed": "无法保存你的默认设置。所选预设可能已被隐藏或删除。请重新加载设置并重试。",
       "visibilityFailed": "该预设可见性无法更改。请检查你的连接并重试。",
-      "keyviewer": "按键显示", "overlay": "信息显示", "none": "无",
-      "save": "保存默认值", "saved": "默认值已保存。", "library": "你的预设库",
+      "keyviewer": "按键显示",
+      "overlay": "信息显示",
+      "none": "无",
+      "save": "保存默认值",
+      "saved": "默认值已保存。",
+      "library": "你的预设库",
       "hideHint": "“隐藏”操作适用于你的整个资源库。隐藏后的预设无法用于新提交的通关记录，也无法被查看者选中。若现有默认设置使用了这些预设，该设置将变为“无”。重新显示预设并不会恢复这些默认设置。",
-      "empty": "你没有已保存预设。", "hidden": "已隐藏",
-      "showNamed": "显示 {{name}}", "hideNamed": "隐藏 {{name}}", "show": "显示", "hide": "隐藏"
+      "empty": "你没有已保存预设。",
+      "hidden": "已隐藏",
+      "showNamed": "显示 {{name}}",
+      "hideNamed": "隐藏 {{name}}",
+      "show": "显示",
+      "hide": "隐藏"
     },
     "title": "回放",
     "expand": "宽屏模式",
@@ -72,7 +82,7 @@
     "baseScore": "{{score}}分",
     "credits": {
       "team": "{{team}}",
-      "charter": "由 {{charter}} 制作轨道",
+      "charter": "由 {{charter}} 采音",
       "vfxer": "由 {{vfxer}} 制作特效"
     }
   },
@@ -124,10 +134,10 @@
     "noHoldTap": "非默认长按设置",
     "adofaiV2": "<adofaiicon></adofaiicon> v2",
     "adofaiV2Note": "录制于v2版本的ADOFAI ",
-      "adofaiPre340": "3.4.0前",
-      "adofaiPre340Note": "录制于3.4.0版本前的ADOFAI ",
-      "xPerfect": "X完美",
-      "wrongJudgement": "判定数据错误"
+    "adofaiPre340": "3.4.0前",
+    "adofaiPre340Note": "录制于3.4.0版本前的ADOFAI ",
+    "xPerfect": "X完美",
+    "wrongJudgement": "判定数据错误"
   },
   "judgements": {
     "title": "判定结果",

@@ -184,7 +184,7 @@
     "difficultyAtSubmit": "请求时难度",
     "current": "当前难度",
     "team": "团队",
-    "comparisons": "对照",
+    "comparisons": "对比谱面",
     "frozenVsCurrent": "提交时 {{frozen}}，当前 {{current}}",
     "clear": "最好通关记录",
     "noClear": "无可见通关记录",
@@ -365,7 +365,7 @@
     "searchPlaceholder": "按歌曲，关卡，请求者或状态搜索",
     "searchHelp": "搜索帮助",
     "completed": "已完成",
-    "statusIgnoresCompleted": "当选择了状态或在搜索中使用了 status: 时，将忽略“已完成”筛选。",
+    "statusIgnoresCompleted": "当选择了状态或在搜索中使用了 status: 时，将忽略“已完成”筛选条件。",
     "filterTitle": "筛选",
     "sortTitle": "排序",
     "sortBy": "排序依据",
@@ -416,7 +416,9 @@
     "info": "信息",
     "tag": "标签",
     "curation": "精选",
-    "curationRerate": "精选重评"
+    "curationRerate": "精选重评",
+    "levelReport": "关卡举报",
+    "passReport": "通关记录举报"
   },
   "admin": {
     "title": "关卡请求",

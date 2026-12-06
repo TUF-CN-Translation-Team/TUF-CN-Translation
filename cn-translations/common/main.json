@@ -143,5 +143,8 @@
     "unlistedNote": "不公开列出的视频将保持隐藏。",
     "allowAccess": "允许访问频道",
     "loadFailed": "无法加载你的YouTube视频"
+  },
+  "videoResolver": {
+    "resolving": "正在解析短链接……"
   }
 }

@@ -259,5 +259,16 @@
     "searchPlaceholder": "搜索创作者…",
     "noResults": "没有匹配的创作者",
     "keepSelfOwner": "自己是所有者时不能把自己删除"
+  },
+  "curationDisplay": {
+    "blockedTooltip": "精选已被创作者禁用",
+    "toastError": "精选显示保存失败",
+    "blockLabel": "从精选页面中隐藏",
+    "title": "精选显示设置",
+    "empty": "未被精选",
+    "openButtonTitle": "选择哪个精选显示在关卡上",
+    "close": "关闭",
+    "toastSaved": "精选显示设置已保存",
+    "openButton": "精选显示设置"
   }
 }

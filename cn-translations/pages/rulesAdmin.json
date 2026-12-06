@@ -1,62 +1,63 @@
 {
   "metaTitle": "规则 —— 管理界面",
-  "metaDescription": "Edit pass rules, censor conditions, and the warning ladder",
-  "title": "Rules",
-  "back": "Back to admin",
-  "scope": "Catalog",
-  "language": "Language",
-  "enabled": "Shown",
-  "edit": "Edit",
-  "editRule": "Rule settings",
-  "editGroup": "Group settings",
-  "editPolicy": "Warning policy",
+  "metaDescription": "编辑通关规则，Censored 条件和警告梯度",
+  "title": "规则",
+  "back": "返回管理员界面",
+  "scope": "分类",
+  "language": "语言",
+  "enabled": "显示",
+  "edit": "编辑",
+  "editRule": "规则设置",
+  "editGroup": "分组设置",
+  "editPolicy": "警告政策",
   "tabs": {
-    "rules": "Rules",
-    "groups": "Groups"
+    "rules": "规则",
+    "groups": "分组"
   },
-  "ruleCount_one": "{{count}} rule",
-  "ruleCount_other": "{{count}} rules",
-  "noRules": "No rules in this catalog yet.",
-  "noGroups": "No groups in this catalog yet.",
-  "save": "Save rule",
-  "savePolicy": "Save policy",
-  "saved": "Saved",
-  "saveError": "Could not save",
-  "loadError": "Could not load the catalog",
-  "close": "Close",
-  "up": "Up",
-  "down": "Down",
-  "create": "Create",
-  "newGroup": "New group",
-  "newRule": "New rule",
+  "ruleCount_one": "{{count}} 条规则",
+  "ruleCount_other": "{{count}} 条规则",
+  "noRules": "该类别下无规则。",
+  "noGroups": "该类别下无分组。",
+  "save": "保存规则",
+  "savePolicy": "保存政策",
+  "saved": "已保存",
+  "saveError": "无法保存",
+  "loadError": "无法加载类别",
+  "close": "关闭",
+  "up": "上",
+  "down": "下",
+  "tl_comment": "上面那两个有点不知道所以先直译",
+  "create": "新建",
+  "newGroup": "创建新分组",
+  "newRule": "创建新规则",
   "scopes": {
-    "pass": "Pass clears",
-    "level": "Censor conditions"
+    "pass": "通关记录",
+    "level": "Censored 条件"
   },
   "roles": {
-    "prose": "Explanation",
-    "offense": "Offense"
+    "prose": "说明",
+    "offense": "过错"
   },
   "punishments": {
-    "inherit": "Inherit from group",
-    "none": "None",
-    "decline": "Decline only",
-    "warnings": "Warnings",
-    "permanent": "Permanent ban"
+    "inherit": "跟随分组设置",
+    "none": "无",
+    "decline": "仅拒绝通关记录",
+    "warnings": "警告次数",
+    "permanent": "永久封禁"
   },
   "fields": {
-    "title": "Title",
-    "body": "Body",
-    "punishment": "Punishment",
-    "points": "Warning points",
-    "role": "Kind",
-    "group": "Group",
-    "summary": "Summary"
+    "title": "标题",
+    "body": "内容",
+    "punishment": "惩戒措施",
+    "points": "警告次数",
+    "role": "分类",
+    "group": "分组",
+    "summary": "概述"
   },
   "policy": {
-    "cap": "Warnings before a ban",
-    "ttl": "Warning lifetime (months)",
-    "grace": "Grace period (hours)",
-    "ladder": "Ban ladder (months, or permanent)"
+    "cap": "封禁所需警告次数",
+    "ttl": "警告生效期（单位：月）",
+    "grace": "宽限期（小时）",
+    "ladder": "封禁梯度（单位：月，或永久封禁）"
   }
 }

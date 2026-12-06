@@ -51,7 +51,8 @@
         "scoreCalculator": "分数计算器",
         "adofaiModManager": "ADOFAI Mod Manager",
         "tufReplay": "TUFReplay",
-        "tufReplayDownload": "下载 TUFReplay"
+        "tufReplayDownload": "下载 TUFReplay",
+        "webAdofai": "WebADOFAI"
       },
       "more": {
         "passes": "通关记录列表",
@@ -66,7 +67,8 @@
         "mods": "模组",
         "apiDocs": "API 文档",
         "assets": "资源",
-        "developers": "开发者门户"
+        "developers": "开发者门户",
+        "rules": "规则"
       },
       "user": {
         "myProfile": "个人资料",
@@ -92,7 +94,8 @@
         "artists": "艺术家",
         "keyboards": "键盘信息",
         "resources": "资料",
-        "badges": "徽章"
+        "badges": "勋章",
+        "rules": "规则"
       }
     },
     "badges": {

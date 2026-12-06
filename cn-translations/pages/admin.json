@@ -33,8 +33,10 @@
     "keyboardsDesc": "管理配列、键盘型号和轴体",
     "resources": "资料",
     "resourcesDesc": "添加、编辑并调整实用 Notion 与文档链接的顺序",
-    "badges": "徽章",
-    "badgesDesc": "定义可收集的玩家和创作者徽章"
+    "badges": "勋章",
+    "badgesDesc": "定义可收集的玩家和创作者勋章",
+    "rules": "规则",
+    "rulesDesc": "编辑通关规则，Censored 条件和警告梯度"
   },
   "oauthClients": {
     "meta": {
@@ -114,11 +116,11 @@
       "layout": "布局"
     },
     "formFactors": {
+      "65": "65%",
+      "75": "75%",
+      "96": "96%",
       "full": "全尺寸",
       "tkl": "80%",
-      "96": "96%",
-      "75": "75%",
-      "65": "65%",
       "other": "其他"
     },
     "loadError": "键盘名录加载失败",

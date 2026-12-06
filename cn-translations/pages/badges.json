@@ -1,20 +1,44 @@
 {
   "meta": {
-    "title": "徽章",
-    "description": "可收集的玩家和创作者徽章"
+    "title": "勋章",
+    "description": "可收集的玩家和创作者勋章"
   },
-  "open": "徽章",
-  "title": "徽章",
-  "empty": "暂无可显示的徽章。",
+  "open": "勋章",
+  "title": "勋章",
+  "empty": "暂无可显示的勋章。",
   "ungrouped": "未分组",
   "locked": "未解锁",
   "earned": "已获得",
   "tier": "等级 {{tier}}",
+  "maxTier": "最高等级",
   "credit": "{{credit}} / {{next}}",
   "creditUnit": "{{credit}} {{unit}}",
   "creditNextUnit": "{{credit}} / {{next}} {{unit}}",
   "creditChart": "关卡 {{credit}}",
-  "reviewHint": "该徽章由审核员手动授予，通关视频需包含手元。",
+  "reviewHint": "该勋章由管理员手动授予。通关视频必须有手元。",
+  "request": {
+    "action": "提交请求",
+    "title": "请求 {{name}}",
+    "hint": "选择一个通关记录，一个视频，或者都选择。通关视频必须有手元",
+    "pass": "通关记录",
+    "noPass": "无通关记录",
+    "video": "视频链接",
+    "reason": "原因",
+    "reasonRequired": "需要原因",
+    "evidenceRequired": "请选择通关或视频中的至少一个",
+    "confirm": "确认提交该勋章请求？",
+    "submit": "提交请求",
+    "save": "保存请求",
+    "submitted": "请求已提交",
+    "updated": "请求已更新",
+    "failed": "无法提交该请求",
+    "edit": "编辑请求",
+    "editFailed": "无法打开该请求",
+    "withdraw": "取消",
+    "withdrawConfirm": "取消该请求？",
+    "withdrawn": "请求已取消",
+    "withdrawFailed": "无法取消该请求"
+  },
   "units": {
     "day": "天",
     "days": "天",
@@ -24,13 +48,13 @@
     "perfects": "个完美"
   },
   "saveEquip": "保存展示槽位",
-  "saved": "徽章展示槽位已保存",
-  "saveFailed": "无法保存徽章展示槽位",
-  "loadFailed": "无法加载徽章",
+  "saved": "勋章展示槽位已保存",
+  "saveFailed": "无法保存勋章展示槽位",
+  "loadFailed": "无法加载勋章",
   "confirmAccuracy": "精准度 {{value}}",
   "confirmJudgements": "判定 {{value}}",
   "search": "搜索",
-  "searchPlaceholder": "徽章名称",
+  "searchPlaceholder": "勋章名称",
   "status": "状态",
   "statusAll": "全部",
   "statusEarned": "已获得",
@@ -41,9 +65,9 @@
   "tonePurple": "紫色",
   "tonePlain": "标准",
   "showing": "正在显示 {{count}} / {{total}}",
-  "noMatches": "没有符合当前筛选条件的徽章。",
+  "noMatches": "没有符合当前筛选条件的勋章。",
   "help": {
-    "title": "徽章引擎",
+    "title": "勋章引擎",
     "subtitle": "授予脚本可用的所有列表、字段与语法结构。",
     "close": "关闭",
     "examplesTitle": "示例",
@@ -54,13 +78,13 @@
     "agentBrief": {
       "intro": "将此 Markdown 粘贴给 AI 助手，填写期望的行为描述，并让其编写授予表达式。",
       "requestedTitle": "期望行为",
-      "requestedPlaceholder": "（在此描述该徽章的规则。）",
+      "requestedPlaceholder": "（在此描述该勋章的规则）",
       "outputTitle": "返回要求",
-      "output": "返回管理员可直接粘贴到徽章编辑器中的授予表达式。只要“保持低开销”中存在可用的高效内置函数就优先使用。仅当归并标识、授予模式或梯度曲线也需要调整时补充简短说明。不要编造不存在的函数、字段或语法。",
+      "output": "返回管理员可直接粘贴到勋章编辑器中的授予表达式。只要“保持低开销”中存在可用的高效内置函数就优先使用。仅当归并标识、授予模式或梯度曲线也需要调整时补充简短说明。不要编造不存在的函数、字段或语法。",
       "rulesTitle": "引擎规则",
       "rules": "- 解析器所见即所得：保存的表达式会按原文直接求值。\n- 语法类似 JavaScript，但不支持执行任意 JavaScript。允许单行和块注释；不支持模块、赋值及对象内部操作。\n- 优先使用内置函数（`difficulty`、`chase`、`maxCount`、`maxGroup`、`blocks`、`nth`、`lead`、`first`、`shared`），而非嵌套 `.filter` / `.map` / `.some` / `.every`。\n- 除非必要，不要在同一列表上嵌套 `.filter` 或 `.map`；请改用 `maxCount` 或 `maxGroup`。\n- 按关卡去重时请传入字段名 `\"identity\"`，而非 `clear => clear.identity`。\n- `familyAt` 表示通关记录上传时的难度大类，而非关卡当前难度。\n- 返回 `curve(...)`、`result(...)` 或一个数字。",
       "cheapTitle": "保持低开销",
-      "cheapIntro": "对 `levels` 和 `clears` 进行嵌套遍历通常是导致徽章计算变慢的主要原因。优先使用内置函数或单次遍历辅助函数，再用 `curve` 或 `result` 包装。仅当徽章确实需要全量关卡目录时再引用 `levels`。",
+      "cheapIntro": "对 `levels` 和 `clears` 进行嵌套遍历通常是导致勋章计算变慢的主要原因。优先使用内置函数或单次遍历辅助函数，再用 `curve` 或 `result` 包装。仅当勋章确实需要全量关卡目录时再引用 `levels`。",
       "cheapPreferTitle": "推荐写法",
       "cheapAvoidTitle": "避免写法",
       "cheapNotesTitle": "引擎说明",
@@ -77,7 +101,7 @@
         "avoid": {
           "completeScan": "不要写 <code>levels.filter(...).every(level =&gt; clears.some(clear =&gt; clear.levelId == level.levelId))</code>。这种写法复杂度为 O(关卡数 × 通关数)，请改用 <code>difficulty(\"G10\")</code> 或其他内置函数。",
           "nested": "不要为了统计同一归并标识而在 <code>clears</code> 上嵌套 <code>.filter</code> / <code>.map</code> / <code>.some</code>，请改用 <code>maxCount</code> 或 <code>distinct(..., \"identity\")</code>。",
-          "levels": "除非徽章需要访问全量关卡目录（<code>lead</code>、<code>first</code> 或真正的逐关检测），否则不要引用 <code>levels</code>。<code>levels</code> 会为每个公开关卡构建一行数据。"
+          "levels": "除非勋章需要访问全量关卡目录（<code>lead</code>、<code>first</code> 或真正的逐关检测），否则不要引用 <code>levels</code>。<code>levels</code> 会为每个公开关卡构建一行数据。"
         },
         "notes": {
           "familyAt": "<code>familyAt</code> 是通关记录上传时的难度大类；<code>family</code> 是关卡当前的难度大类。",
@@ -122,7 +146,7 @@
           },
           "identity": {
             "title": "归并标识键",
-            "desc": "文本。按徽章归并标识合并的关卡共享同一个键。"
+            "desc": "文本。按勋章归并标识合并的关卡共享同一个键。"
           },
           "speed": {
             "title": "飙速",
@@ -362,11 +386,11 @@
           },
           "charterCount": {
             "title": "采音师数量",
-            "desc": "署名的采音师人数。"
+            "desc": "参与的采音师人数。"
           },
           "vfxerCount": {
             "title": "特效师数量",
-            "desc": "署名的特效师人数。"
+            "desc": "参与的特效师人数。"
           },
           "ownerIsCharter": {
             "title": "本人为采音师",
@@ -474,7 +498,7 @@
         "fields": {
           "count": {
             "title": "计数",
-            "desc": "<code>count(list)</code> 返回列表行数。所计数的通关记录也会作为凭证显示在徽章上。",
+            "desc": "<code>count(list)</code> 返回列表行数。所计数的通关记录也会作为凭证显示在勋章上。",
             "example": "当有 4 条飙速不低于 2.0× 的通关记录时，<code>count(clears.filter(clear =&gt; clear.speed &gt;= 2))</code> 结果为 4。"
           },
           "distinct": {
@@ -534,7 +558,7 @@
       },
       "curves": {
         "title": "梯度曲线与结果",
-        "intro": "脚本应返回一个徽章等级。梯度曲线可将计数转换为等级并设置进度条。",
+        "intro": "脚本应返回一个勋章等级。梯度曲线可将计数转换为等级并设置进度条。",
         "fields": {
           "curve": {
             "title": "递增等级",
@@ -604,7 +628,7 @@
           },
           "pack": {
             "title": "地图包关卡 ID",
-            "desc": "<code>pack()</code> 返回该徽章关联地图包中的关卡 ID 列表。重复列出的关卡只计一次。",
+            "desc": "<code>pack()</code> 返回该勋章关联地图包中的关卡 ID 列表。重复列出的关卡只计一次。",
             "example": "当地图包包含 12 个关卡时，<code>count(pack())</code> 为 12；重复列出的关卡仍只计一次。"
           },
           "complete": {
@@ -697,7 +721,7 @@
       },
       "grants": {
         "title": "授予模式",
-        "intro": "授予模式决定已获得的徽章等级是否会丢失。",
+        "intro": "授予模式决定已获得的勋章等级是否会丢失。",
         "fields": {
           "live": {
             "title": "重新计算",
@@ -709,7 +733,7 @@
           },
           "persistSnapshot": {
             "title": "冻结关卡集",
-            "desc": "达成百分比徽章时所满足的关卡集合会被冻结，后续新增关卡不会抬高分母。"
+            "desc": "达成百分比勋章时所满足的关卡集合会被冻结，后续新增关卡不会抬高分母。"
           },
           "resetOnGrowth": {
             "title": "动态目标",
@@ -725,12 +749,12 @@
           }
         },
         "bullets": {
-          "replace": "保存徽章定义时默认保留 persistTier 与 persistSnapshot 结果，除非开启了“覆盖已获得的等级”。"
+          "replace": "保存勋章定义时默认保留 persistTier 与 persistSnapshot 结果，除非开启了“覆盖已获得的等级”。"
         }
       },
       "backfill": {
         "title": "回填",
-        "intro": "回填决定徽章发布时哪些现有通关记录符合计算资格。默认为仅限新通关，因此保存徽章不会遍历所有对象。",
+        "intro": "回填决定勋章发布时哪些现有通关记录符合计算资格。默认为仅限新通关，因此保存勋章不会遍历所有对象。",
         "fields": {
           "now": {
             "title": "所有现有通关",
@@ -742,7 +766,7 @@
           },
           "queue": {
             "title": "仅创建审核项",
-            "desc": "仅生成审核队列条目而不直接授予；manualLock 徽章会在审核通过后授予。"
+            "desc": "仅生成审核队列条目而不直接授予；manualLock 勋章会在审核通过后授予。"
           }
         },
         "bullets": {
@@ -752,29 +776,29 @@
       },
       "reviews": {
         "title": "审核与隐藏设置",
-        "intro": "审核用于把关手动授予的徽章；隐藏设置控制未解锁徽章的展示方式。",
+        "intro": "审核用于把关手动授予的勋章；隐藏设置控制未解锁勋章的展示方式。",
         "bullets": {
           "video": "批准审核时必须填写视频链接，并会记录审核员。",
-          "secret": "未获得的隐藏徽章不会显示在个人资料页中。",
-          "locked": "其他未获得的徽章会显示名称、图标和进度条（含下一级目标数值），但不会展示达成条件说明或表达式。",
-          "earned": "徽章获得后，会显示其等级标签及对应的凭证通关记录。",
-          "confirm": "accuracyFull 与 judgementsFull 仅会在该徽章上附加服务端渲染的核验文本，公开成绩卡片仍沿用常规精准度格式。"
+          "secret": "未获得的隐藏勋章不会显示在个人资料页中。",
+          "locked": "其他未获得的勋章会显示名称、图标和进度条（含下一级目标数值），但不会展示达成条件说明或表达式。",
+          "earned": "勋章获得后，会显示其等级标签及对应的凭证通关记录。",
+          "confirm": "accuracyFull 与 judgementsFull 仅会在该勋章上附加服务端渲染的核验文本，公开成绩卡片仍沿用常规精准度格式。"
         }
       }
     }
   },
   "admin": {
-    "metaTitle": "徽章编辑器",
-    "metaDescription": "创建并重新计算可收集徽章",
-    "title": "徽章",
+    "metaTitle": "勋章编辑器",
+    "metaDescription": "创建并重新计算可收集勋章",
+    "title": "勋章",
     "help": "引擎帮助",
-    "new": "新建徽章",
-    "list": "徽章定义",
+    "new": "新建勋章",
+    "list": "勋章定义",
     "reviews": "待审核",
     "jobs": "任务",
     "save": "保存",
-    "saved": "徽章已保存",
-    "saveFailed": "无法保存徽章",
+    "saved": "勋章已保存",
+    "saveFailed": "无法保存勋章",
     "recompute": "重新计算",
     "recomputed": "重新计算已加入队列",
     "replace": "覆盖已获得的等级",
@@ -809,18 +833,57 @@
     "reviewSaved": "审核结果已保存",
     "reviewFailed": "无法保存审核结果",
     "videoRequired": "批准前请先填写视频链接",
-    "loadFailed": "无法加载徽章",
+    "reviewStatus": "",
+    "statusAll": "",
+    "statusPending": "",
+    "statusApproved": "",
+    "statusRejected": "",
+    "statusWithdrawn": "",
+    "sectionAward": "",
+    "sectionEvidence": "",
+    "sectionDecision": "",
+    "grantBadge": "",
+    "grantTitle": "",
+    "grantHint": "",
+    "grantConfirm": "",
+    "granted": "",
+    "grantFailed": "",
+    "manageTitle": "",
+    "manageHint": "",
+    "searchRequests": "",
+    "searchRequestsPlaceholder": "",
+    "reopen": "",
+    "saveDecision": "",
+    "owner": "",
+    "ownerType": "",
+    "requester": "",
+    "badge": "",
+    "noManualBadges": "",
+    "creatorSearch": "",
+    "creatorPlaceholder": "",
+    "noCreators": "",
+    "pickOwner": "",
+    "pickBadge": "",
+    "undoConfirm": "",
+    "loadingReviews": "",
+    "reviewsError": "",
+    "reviewPass": "",
+    "publicNote": "",
+    "internalNote": "",
+    "watchVideo": "",
+    "noVideo": "",
+    "loadFailed": "无法加载勋章",
     "importCode": "导入配置",
     "exportCode": "导出",
-    "exported": "已复制全部徽章",
-    "exportFailed": "无法复制徽章",
-    "importTitle": "导入徽章",
-    "importHint": "粘贴全部徽章的导出数据。分组和集合按名称匹配，徽章按标识符匹配。关联的地图包必须已存在。",
+    "exported": "已复制全部勋章",
+    "exportFailed": "无法复制勋章",
+    "importTitle": "导入勋章",
+    "importHint": "粘贴全部勋章的导出数据。分组和集合按名称匹配，勋章按标识符匹配。关联的地图包必须已存在。",
     "loadRequested": "加载申请集合",
     "requestedLoaded": "申请集合已加载",
     "importAction": "导入",
-    "imported": "已导入 {{count}} 个徽章",
-    "importFailed": "无法导入徽章",
+    "imported": "已导入 {{count}} 个勋章",
+    "importFailed": "无法导入勋章",
     "replaceImport": "覆盖已获得的等级",
     "search": "搜索",
     "searchPlaceholder": "名称或标识符",
@@ -832,7 +895,7 @@
     "filterEnabledOnly": "已启用",
     "filterDisabled": "已禁用",
     "showing": "正在显示 {{count}} / {{total}}",
-    "noMatches": "没有符合当前筛选条件的徽章。",
+    "noMatches": "没有符合当前筛选条件的勋章。",
     "refreshBackfill": "刷新回填状态",
     "backfillStarting": "正在启动回填",
     "backfillStarted": "覆盖式回填已启动",
@@ -842,8 +905,8 @@
     "backfillLoading": "正在加载全部公开通关记录与关卡，尚未统计对象数量。",
     "backfillPending": "已排队，工作进程尚未开始处理。",
     "backfillOwners": "对象 {{done}} / {{total}}",
-    "backfillBadgesPlayer": "{{name}} 的徽章 {{done}} / {{total}}",
-    "backfillBadgesCreator": "{{name}} 的徽章 {{done}} / {{total}}",
+    "backfillBadgesPlayer": "{{name}} 的勋章 {{done}} / {{total}}",
+    "backfillBadgesCreator": "{{name}} 的勋章 {{done}} / {{total}}",
     "startFrom": "起始玩家 ID：",
     "ownerFrom": "起始玩家 ID：",
     "ownerTo": "结束玩家 ID：",
@@ -855,7 +918,7 @@
     "backfillOwnerRange": "ID {{from}}–{{to}}",
     "backfillPlayerRange": "玩家 {{from}}–{{to}}",
     "backfillCreatorRange": "创作者 {{from}}–{{to}}",
-    "backfillReport": "最慢徽章统计",
+    "backfillReport": "最慢勋章统计",
     "backfillReportDownload": "下载 CSV",
     "backfillReportFailed": "无法下载耗时报告",
     "backfillEta": "预计剩余 {{eta}}",
@@ -867,16 +930,16 @@
     "backfillCancelled": "回填已取消",
     "backfillCancelFailed": "无法取消回填",
     "backfillQueued": "覆盖式回填正在排队等待当前任务完成",
-    "backfillCursor": "{{status}} · 对象 {{current}} / {{total}} · 徽章 {{badge}} / {{badgeTotal}} · 玩家 {{players}} / {{playerTotal}} 已完成 · 创作者 {{creators}} / {{creatorTotal}} 已完成",
+    "backfillCursor": "{{status}} · 对象 {{current}} / {{total}} · 勋章 {{badge}} / {{badgeTotal}} · 玩家 {{players}} / {{playerTotal}} 已完成 · 创作者 {{creators}} / {{creatorTotal}} 已完成",
     "backfillProgress": "{{processed}} / {{total}} · 玩家 {{players}} / {{playerTotal}} · 创作者 {{creators}} / {{creatorTotal}}",
     "backfillPlayers": "{{processed}} / {{total}} 名玩家",
     "backfillCreators": "{{processed}} / {{total}} 名创作者",
-    "backfillNow": "正在为 {{kind}} {{owner}} 评估 {{badge}}。当前对象 {{current}} / {{total}}，该对象的徽章 {{badgeIndex}} / {{badgeTotal}}。已全部完成 {{players}} / {{playerTotal}} 名玩家与 {{creators}} / {{creatorTotal}} 名创作者。",
-    "backfillUnknownBadge": "下一个徽章",
+    "backfillNow": "正在为 {{kind}} {{owner}} 评估 {{badge}}。当前对象 {{current}} / {{total}}，该对象的勋章 {{badgeIndex}} / {{badgeTotal}}。已全部完成 {{players}} / {{playerTotal}} 名玩家与 {{creators}} / {{creatorTotal}} 名创作者。",
+    "backfillUnknownBadge": "下一个勋章",
     "backfillCancelling": "正在取消回填",
-    "backfillBadges": "当前对象的徽章 {{done}} / {{total}}",
+    "backfillBadges": "当前对象的勋章 {{done}} / {{total}}",
     "backfillRunning": "已完成 {{players}} / {{playerTotal}} 名玩家 · 已完成 {{creators}} / {{creatorTotal}} 名创作者",
-    "sectionBadge": "徽章",
+    "sectionBadge": "勋章",
     "sectionFormula": "授予脚本",
     "sectionDisplay": "显示",
     "sectionPublish": "发布",
@@ -888,18 +951,18 @@
     "noReviews": "暂无待审核项。",
     "noJobs": "暂无任务。",
     "pageTabs": {
-      "definitions": "徽章",
+      "definitions": "勋章",
       "groups": "分组",
       "reviews": "待审核",
       "jobs": "任务"
     },
-    "dragDisabled": "请清除搜索与筛选条件以调整徽章顺序。",
+    "dragDisabled": "请清除搜索与筛选条件以调整勋章顺序。",
     "groups": {
       "createButton": "创建分组",
-      "noGroups": "暂无分组。创建一个分组来整理徽章。",
+      "noGroups": "暂无分组。创建一个分组来整理勋章。",
       "ungrouped": "未分组",
-      "badgeCount": "{{count}} 个徽章",
-      "badgeCount_plural": "{{count}} 个徽章",
+      "badgeCount": "{{count}} 个勋章",
+      "badgeCount_plural": "{{count}} 个勋章",
       "create": {
         "title": "创建分组",
         "name": "名称",
@@ -913,7 +976,7 @@
       "delete": {
         "title": "删除分组",
         "message": "确定删除分组“{{name}}”吗？",
-        "description": "该分组中的徽章将变为未分组。",
+        "description": "该分组中的勋章将变为未分组。",
         "deleteButton": "删除"
       },
       "notifications": {
@@ -925,8 +988,8 @@
         "updateFailed": "无法重命名分组",
         "deleted": "分组已删除",
         "deleteFailed": "无法删除分组",
-        "badgesReordered": "徽章顺序已更新",
-        "badgesReorderFailed": "无法调整徽章顺序"
+        "badgesReordered": "勋章顺序已更新",
+        "badgesReorderFailed": "无法调整勋章顺序"
       }
     }
   }

@@ -17,7 +17,7 @@
     "noMatches": "无匹配结果"
   },
   "queue": {
-    "pending": "{{count}} 项待处理"
+    "pending": "待处理 {{count}} 项"
   },
   "hideDifficulty": {
     "label": "隐藏难度",

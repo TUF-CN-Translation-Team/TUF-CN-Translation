@@ -65,5 +65,10 @@
     "missingKeys": "缺少的键值：",
     "extraKeys": "多余的键值：",
     "error": "发生错误：{{message}}"
+  },
+  "helper": {
+    "entryTitle": "实时翻译工具",
+    "entryBody": "在一个标签页中打开该工具页面，然后在另一个标签页中查看网站。该翻译工具将在打开的标签页中显示。",
+    "entryCta": "打开翻译工具"
   }
 }

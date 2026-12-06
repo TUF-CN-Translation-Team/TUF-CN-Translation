@@ -24,7 +24,8 @@
     "superadmin": "管理员",
     "curator": "精选委员",
     "headCurator": "精选委员长",
-    "submissionManager": "提交管理员"
+    "submissionManager": "提交管理员",
+    "translator": "翻译员"
   },
   "errors": {
     "passwordRequired": "需要密码",

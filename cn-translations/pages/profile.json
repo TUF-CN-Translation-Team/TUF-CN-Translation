@@ -143,7 +143,8 @@
       "title": "通关记录统计列表",
       "includeDupes": "包含重击破",
       "expand": "展开",
-      "collapse": "收起"
+      "collapse": "收起",
+      "display": "显示为"
     },
     "rankHistory": {
       "title": "名次变化",

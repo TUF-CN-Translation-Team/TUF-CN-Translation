@@ -78,7 +78,10 @@
   },
   "declinePrompt": {
     "title": "拒绝此通关记录？",
-    "message": "提交者会收到通知。你可以选择说明原因。"
+    "message": "提交者会收到通知。你可以选择说明原因。",
+    "rulesMessage": "选择该通关者未遵守的规则。警告次数将会累加并在一天的宽限期后生效。",
+    "notePlaceholder": "可选的提交者备注",
+    "needPlayer": "在应用警告或封禁前需要为提交项目分配玩家。"
   },
   "errors": {
     "noPlayer": "请在通过前分配一名玩家",

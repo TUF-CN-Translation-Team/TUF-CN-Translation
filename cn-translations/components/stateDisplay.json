@@ -28,10 +28,12 @@
     "requestExportDefault": "默认",
     "requestExportFilters": "使用筛选",
     "player": "玩家",
-    "creator": "创作者"
+    "creator": "创作者",
+    "bars": "条形",
+    "pie": "饼图"
   },
   "accessDenied": {
     "title": "拒绝访问",
     "message": "你需要适当的权限才能访问此页面。"
   }
-} 
+}
