@@ -69,7 +69,8 @@
       "privacyPolicy": "隐私政策",
       "termsOfService": "服务条款",
       "apiDocs": "API 文档",
-      "developers": "开发者门户"
+      "developers": "开发者门户",
+      "rules": "规则"
     },
     "community": {
       "title": "社区链接",
@@ -81,4 +82,4 @@
       "credit": "由 V0W4N 用 ❤️ 开发"
     }
   }
-} 
+}

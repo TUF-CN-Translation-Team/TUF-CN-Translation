@@ -67,7 +67,7 @@
       "tooltip": "共 {{total}} 次，共 {{unique}} 人"
     },
     "lowestKeyCount": {
-      "label": "最低键数",
+      "label": "最少键数",
       "value": "{{player}} | {{count}}K"
     },
     "waiting": "加载中……"
