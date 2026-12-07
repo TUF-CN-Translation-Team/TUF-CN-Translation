@@ -11,7 +11,9 @@
     "info_change": "信息更改",
     "tag": "标签",
     "curation": "精选",
-    "curation_rerate": "精选重评"
+    "curation_rerate": "精选重评",
+    "level_report": "关卡举报",
+    "pass_report": "通关记录举报"
   },
   "statuses": {
     "pending": "待办",
@@ -99,7 +101,17 @@
     "discord_close": "无法关闭 Discord 子区",
     "discord_reopen": "无法重新打开 Discord 子区",
     "missing": "未找到该请求",
-    "level": "该关卡 ID 无效"
+    "level": "该关卡 ID 无效",
+    "reportItems": {
+      "level": "关卡",
+      "pass": "通关记录"
+    },
+    "open_report": "该 {{item}} 已有举报记录。",
+    "reason_min": "原因最少 {{min}} 个字符",
+    "rule": "请选择一项规则",
+    "missing_pass": "未找到通关记录",
+    "pass": "请选择要举报的通关记录",
+    "pass_level": "此通关记录不是该关卡的"
   },
   "form": {
     "title": "请求更改",
@@ -211,7 +223,7 @@
     "discordPosted": "已发帖至 Discord",
     "addToRatingConfirm": "将该谱面与请求等级 {{rating}} 和原因添加至评级页面？",
     "completeConfirm": "将此请求标记为已完成？",
-    "deleteDiscordConfirm": "确定删除此请求的 Discord 帖子吗？",
+    "deleteDiscordConfirm": "确定删除此请求的 Discord 子区吗？",
     "closeDiscordConfirm": "确定关闭此请求的 Discord 子区吗？讨论内容仍会保留在 Discord 上。",
     "ban": "限制重评请求",
     "banMissingPlayer": "请求者无玩家个人资料",
@@ -241,8 +253,8 @@
     "discord_voteDone": "Discord 投票已开启",
     "retry_discord": "重试发帖",
     "retry_discordDone": "已发帖至 Discord",
-    "delete_discord": "删除 Discord 帖子",
-    "delete_discordDone": "Discord 帖子已删除",
+    "delete_discord": "删除 Discord 子区",
+    "delete_discordDone": "Discord 子区已删除",
     "close_discord": "关闭 Discord 子区",
     "close_discordDone": "Discord 子区已关闭",
     "reopen_discord": "重新打开 Discord 子区",
