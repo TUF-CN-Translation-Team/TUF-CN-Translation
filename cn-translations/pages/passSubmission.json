@@ -47,7 +47,10 @@
     "fillRemainder": "填充剩余 {{count}}",
     "fillRemainingZero": "将剩余判定设为 0",
     "purePerfect": "完美无瑕",
-    "purePerfectTooltip": "将“完美”设为 {{count}}，其余判定设为 0"
+    "purePerfectTooltip": "将“完美”设为 {{count}}，其余判定设为 0",
+    "xPerfect": "X完美",
+    "combinePerfectsTooltip": "当“-完美”和“完美+”的判定数据合并显示时请选择该项",
+    "pureXPerfectTooltip": "将“X完美”设为 {{count}}，其余判定设为 0"
   },
   "acc": "精准度：",
   "scoreCalc": "分数：",

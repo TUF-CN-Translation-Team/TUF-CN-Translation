@@ -28,5 +28,7 @@
   "tabs": {
     "pass": "通关记录规则",
     "censor": "Censored 条件"
-  }
+  },
+  "passMetaTitle": "通关记录规则",
+  "passMetaDescription": "TUF的通关记录提交规则，包括警告次数如何累计。"
 }

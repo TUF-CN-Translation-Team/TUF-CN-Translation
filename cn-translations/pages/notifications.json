@@ -150,15 +150,56 @@
         },
         "rejectedWithActor": {
           "title": "请求已拒绝",
-          "body": "你发送的 {{artist}} - {{song}} 的{{requestTypeLabel}}请求已被拒绝。 — {{actorName}}"
+          "body": "你发送的 {{artist}} - {{song}} 的{{requestTypeLabel}}请求已被拒绝。 处理者：{{actorName}}。"
         },
         "rejectedWithNoteAndActor": {
           "title": "请求已拒绝",
-          "body": "你发送的 {{artist}} - {{song}} 的{{requestTypeLabel}}请求已被拒绝：\"{{publicNote}}\"。 — {{actorName}}"
+          "body": "你发送的 {{artist}} - {{song}} 的{{requestTypeLabel}}请求已被拒绝：\"{{publicNote}}\"。 处理者：{{actorName}}。"
         },
         "completed": {
           "title": "请求已完成",
           "body": "你发送的 {{artist}} - {{song}} 的{{requestTypeLabel}}请求已完成。"
+        },
+        "completedWithNote": {
+          "title": "请求已完成",
+          "body": "你对关卡 {{artist}} - {{song}} 的 {{requestTypeLabel}} 请求已完成：\\\"{{publicNote}}\\\"。"
+        },
+        "reportItem": {
+          "pass": "通关记录",
+          "level": "关卡",
+          "other": "其他"
+        },
+        "reportCompleted": {
+          "title": "举报已确认",
+          "body": "在经人工审核后，管理层已确认该{{item}}违反了我们的规则，具体为{{rule}}。"
+        },
+        "reportCompletedWithNote": {
+          "title": "举报已确认",
+          "body": "你对关卡 {{artist}} - {{song}} 的 {{requestTypeLabel}} 请求已完成：\\\"{{publicNote}}\\\"。"
+        },
+        "reportCompletedWithActor": {
+          "title": "举报已确认",
+          "body": "在经人工审核后，管理层已确认该{{item}}违反了我们的规则，具体为{{rule}}。处理者：{{actorName}}。"
+        },
+        "reportCompletedWithNoteAndActor": {
+          "title": "举报已确认",
+          "body": "你对关卡 {{artist}} - {{song}} 的 {{requestTypeLabel}} 请求已完成：\\\"{{publicNote}}\\\"。处理者：{{actorName}}。"
+        },
+        "reportRejected": {
+          "title": "举报已拒绝",
+          "body": "在经人工审核后，管理层已确认该{{item}}未违反我们的规则，具体为{{rule}}。"
+        },
+        "reportRejectedWithNote": {
+          "title": "举报已拒绝",
+          "body": "你对关卡 {{artist}} - {{song}} 的 {{requestTypeLabel}} 请求已拒绝：\\\"{{publicNote}}\\\"。"
+        },
+        "reportRejectedWithActor": {
+          "title": "举报已拒绝",
+          "body": "在经人工审核后，管理层已确认该{{item}}未违反我们的规则，具体为{{rule}}。处理者：{{actorName}}。"
+        },
+        "reportRejectedWithNoteAndActor": {
+          "title": "举报已拒绝",
+          "body": "你对关卡 {{artist}} - {{song}} 的 {{requestTypeLabel}} 请求已拒绝：\\\"{{publicNote}}\\\"。处理者：{{actorName}}。"
         },
         "completed_changed": {
           "title": "请求已完成",

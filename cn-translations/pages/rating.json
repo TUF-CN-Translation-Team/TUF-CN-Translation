@@ -41,7 +41,8 @@
     "topRaters": "评级员排行榜",
     "zenMode": "沉浸模式",
     "resumeZenMode": "继续沉浸模式",
-    "announcements": "公告"
+    "announcements": "公告",
+    "topCurators": "精选委员排行榜"
   },
   "toggles": {
     "detailedView": {

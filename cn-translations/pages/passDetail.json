@@ -177,6 +177,10 @@
       "tooLate": {
         "label": "太慢！！",
         "value": "{{count}}"
+      },
+      "xPerfect": {
+        "label": "X完美",
+        "value": "{{count}}"
       }
     }
   },
@@ -199,7 +203,8 @@
   },
   "actions": {
     "hide": "隐藏",
-    "unhide": "取消隐藏"
+    "unhide": "取消隐藏",
+    "report": "举报通关记录"
   },
   "confirm": {
     "hide": {

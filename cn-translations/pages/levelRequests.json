@@ -4,8 +4,8 @@
   "alreadyRequested": "你已经请求过此项",
   "alreadySent": "此请求已发送",
   "onRatingPage": "关卡已在评级页面上",
-  "onCurationPage": "关卡已在精选页面上",
-  "referenceLevel": "无法重评参考关卡",
+  "onCurationPage": "关卡正在精选中",
+  "referenceLevel": "无法对参考关卡进行重评级",
   "types": {
     "rerate": "重评级",
     "info_change": "信息更改",
@@ -50,7 +50,7 @@
     "email": "提交请求前请先验证邮箱",
     "account_ban": "此账户无法提交请求",
     "rerate_ban": "本账户已被限制重评级请求",
-    "cooldown": "此关卡当前在重评级缓冲期中",
+    "cooldown": "此关卡在{{time}}后可再次申请",
     "open": "此关卡已有相同类型的请求",
     "deleted": "已删除关卡无法进行请求",
     "hidden": "已隐藏关卡无法进行请求",
@@ -111,7 +111,13 @@
     "rule": "请选择一项规则",
     "missing_pass": "未找到通关记录",
     "pass": "请选择要举报的通关记录",
-    "pass_level": "此通关记录不是该关卡的"
+    "pass_level": "此通关记录不是该关卡的",
+    "cooldownUnknown": "此关卡当前在重评级缓冲期中",
+    "evidence": "无法上传凭证图像",
+    "evidence_max": "最多可添加{{max}}张图片",
+    "evidence_size": "每个图片最大{{maxMb}}MB",
+    "evidence_type": "仅支持 .jpeg，.png，.webp 和 .gif 格式的图片",
+    "meta": "无法发送举报"
   },
   "form": {
     "title": "请求更改",
@@ -120,7 +126,7 @@
     "reasonOptional": "原因（可选）",
     "reasonPlaceholder": "说明请求，使用诸如 #123 来提及关卡。",
     "reasonPlaceholderOptional": "说明请求（可选）",
-    "noReferencesConfirm": "你确定不添加任何对比就提交请求？添加对比关卡可加速请求处理（并且让我们的工作更轻松一点）",
+    "noReferencesConfirm": "你确定不添加任何对比关卡就提交请求？添加对比关卡可加速请求处理（并且让我们的工作更轻松一点）",
     "requestedRating": "请求评级",
     "requestedRatingPlaceholder": "例如 G15 或 G18~U2",
     "baseScore": "基础分（可选）",
@@ -181,7 +187,17 @@
     "submitted": "请求已提交",
     "save": "保存",
     "cancel": "取消",
-    "submitting": "保存中……"
+    "submitting": "保存中……",
+    "reportTitle": "举报",
+    "rule": "规则",
+    "rulePlaceholder": "请选择一条规则",
+    "ruleOther": "其他",
+    "ruleOtherGroup": "其他",
+    "reasonPlaceholderReport": "请说明举报信息。（最少{{min}}个字符）",
+    "evidence": "凭证（可选）",
+    "evidenceRemove": "删除图片",
+    "evidenceHint": "最多{{max}}张图片，每张图片最大{{maxMb}}。",
+    "evidenceUpload": "添加图片（已添加{{count}}张，最多{{max}}张）"
   },
   "detail": {
     "levelMissing": "关卡缺失",
@@ -231,7 +247,10 @@
     "chartRequired": "接受此请求前仍需选择一个谱面文件",
     "chooseChart": "选择谱面",
     "chartChosen": "已选择谱面",
-    "selectedChart": "谱面：{{chart}}"
+    "selectedChart": "谱面：{{chart}}",
+    "rule": "已举报规则",
+    "reportedPass": "已举报通关记录",
+    "evidence": "凭证"
   },
   "pipeline": {
     "accept": "接受",
@@ -258,7 +277,10 @@
     "close_discord": "关闭 Discord 子区",
     "close_discordDone": "Discord 子区已关闭",
     "reopen_discord": "重新打开 Discord 子区",
-    "reopen_discordDone": "Discord 子区已重新打开"
+    "reopen_discordDone": "Discord 子区已重新打开",
+    "confirm": "确认",
+    "confirmConfirm": "确认举报",
+    "confirmDone": "举报已确认"
   },
   "statusPopup": {
     "title": "备注",
@@ -440,5 +462,15 @@
   },
   "mine": {
     "title": "我的请求"
-  }
+  },
+  "cooldownUnknown": "评级冷却中",
+  "cooldownParts": {
+    "days_one": "{{count}}天",
+    "days_other": "{{count}}天",
+    "hours_one": "{{count}}小时",
+    "hours_other": "{{count}}小时",
+    "minutes_one": "{{count}}分钟",
+    "minutes_other": "{{count}}分钟"
+  },
+  "cooldown": "{{time}}后可重评级"
 }

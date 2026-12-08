@@ -73,8 +73,8 @@
       "description": "整个网站中使用的语言。“跟随国家设置”将使用你的玩家个人资料中设置的国家语言。",
       "followCountry": "跟随国家设置（{{language}}）",
       "font": {
-        "label": "站点字体",
-        "description": "全站通用。每个选项均以其对应字体显示。",
+        "label": "网站字体",
+        "description": "字体为整个网站通用的设置，每个选项均以其对应字体显示。",
         "system": "系统默认"
       }
     },
@@ -86,7 +86,7 @@
       }
     },
     "performance": {
-      "title": "性能",
+      "title": "性能设置",
       "disableOptionalAnimations": {
         "label": "关闭非必要动画",
         "description": "关闭装饰性的循环动画，保留短暂的过渡动画和鼠标悬停反馈。系统启用减少动态效果设置时，也会自动应用此选项。"
@@ -120,6 +120,13 @@
         "description": "切换是否在关注者列表中显示你。关闭后，你会和其他选择此选项的人一起显示为“隐藏关注者”。",
         "error": "无法更新关注者列表可见性"
       }
+    },
+    "shortcuts": {
+      "title": "快捷键",
+      "ctrlEnter": "Ctrl / Cmd + Enter",
+      "ctrlS": "Ctrl / Cmd + S",
+      "label": "保存快捷键",
+      "description": "当评级页面或翻译编辑器打开时用于确认操作或保存的快捷键。"
     }
   },
   "sessions": {

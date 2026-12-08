@@ -109,12 +109,15 @@
     "decline": "不同意并取消"
   },
   "levelSelection": {
-    "leaveDefault": "使用默认选项？系统将自动选择文件体积最大的谱面，但它可能并非你要提交的那个。"
+    "leaveDefault": "使用默认选项？系统将自动选择文件体积最大的谱面，但它可能不是你要提交的那个。"
   },
   "chartClearNotify": {
     "title": "谱面通关通知",
     "body": "有人通关你的谱面时，要接收通知吗？",
     "enable": "开启",
     "dismiss": "暂不"
+  },
+  "tooltips": {
+    "downloadImport": "将从该链接尝试下载谱面压缩文件"
   }
-} 
+}

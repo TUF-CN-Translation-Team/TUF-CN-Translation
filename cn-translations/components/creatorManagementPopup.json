@@ -40,7 +40,7 @@
   },
   "user": {
     "linked": {
-      "label": "当前绑定用户",
+      "label": "已绑定用户",
       "idLabel": "ID：",
       "unknownUser": "已绑定用户账号",
       "unassignButton": "解绑",

@@ -23,7 +23,9 @@
         "perfectPlus": "完美+",
         "lPerfect": "稍慢",
         "lateSingle": "太慢",
-        "lateDouble": "太慢！！"
+        "lateDouble": "太慢！！",
+        "xPerfect": "X完美",
+        "perfectCombined": "完美"
       }
     },
     "flags": {
@@ -37,7 +39,8 @@
         "16k": "16键",
         "adofaiV2": "ADOFAI v2",
         "adofaiVersion": "游戏版本",
-        "xPerfect": "X完美"
+        "xPerfect": "X完美",
+        "combinePerfects": "当“-完美”和“完美+”的判定数据合并显示时请选择该项"
       },
       "era": {
         "latest": "3.4.0",

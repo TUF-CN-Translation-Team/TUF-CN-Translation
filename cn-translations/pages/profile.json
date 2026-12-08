@@ -266,7 +266,9 @@
       "GALACTIC": "G级谱面",
       "UNIVERSAL": "U级谱面",
       "SPECIAL": "特殊"
-    }
+    },
+    "difficultyFrameCreditPp": "{{count}}个完美无瑕",
+    "difficultyFrameCreditWf": "{{count}}个世界首通"
   },
   "modules": {
     "missing": "此模块无可展示项目。",
@@ -437,5 +439,6 @@
       "generic": "Discord 身份组刷新失败",
       "tooManyRequests": "请求过多。请稍后再试。（{{retryAfter}}）"
     }
-  }
+  },
+  "passWarnings": "已有{{active}}次警告生效，{{pending}}次警告处于宽限期内。{{cap}}次警告将导致封禁。"
 }

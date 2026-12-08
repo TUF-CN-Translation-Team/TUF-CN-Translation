@@ -29,7 +29,7 @@
     "muteChartClears": "关闭此谱面的通关通知",
     "unmuteChartClears": "开启此谱面的通关通知",
     "purePerfectScore": "完美无瑕分数：{{score}}",
-    "referenceLevel": "此关卡为 {{diffName}} 难度参考关卡"
+    "referenceLevel": "此关卡为{{diffName}}的参考关卡"
   },
   "links": {
     "download": "下载关卡",
