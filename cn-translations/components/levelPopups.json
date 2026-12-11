@@ -41,7 +41,9 @@
       },
       "checkboxes": {
         "toRate": "标记为待评级",
-        "toCuration": "标记为待精选"
+        "toCuration": "标记为待精选",
+        "songPassDedupDisabled": "关闭歌曲去重",
+        "songPassDedupDisabledHint": "该关卡的通关记录将不被视为相同歌曲的不同谱面的重击破。"
       },
       "buttons": {
         "save": {

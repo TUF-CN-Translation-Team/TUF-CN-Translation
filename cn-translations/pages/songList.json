@@ -16,7 +16,9 @@
     "nameAsc": "名称（A-Z）",
     "nameDesc": "名称（Z-A）",
     "idAsc": "ID（由低到高）",
-    "idDesc": "ID（由高到低）"
+    "idDesc": "ID（由高到低）",
+    "durationAsc": "时长（最短优先）",
+    "durationDesc": "时长（最长优先）"
   },
   "infScroll": {
     "end": "你已到达底部！"
@@ -36,6 +38,57 @@
   "settings": {
     "filter": {
       "title": "筛选设置"
+    },
+    "sort": {
+      "id": "ID",
+      "duration": "时长",
+      "title": "排序设置",
+      "header": "排序依据",
+      "order": "顺序",
+      "name": "名称"
     }
+  },
+  "helpPopup": {
+    "closeButton": "关闭",
+    "title": "搜索帮助",
+    "v2": {
+      "examplesTitle": "示例",
+      "groups": {
+        "basics": {
+          "title": "按名称搜索",
+          "intro": "纯文本将匹配歌曲名称和别名。逗号用来结合两个搜索条件。"
+        },
+        "artists": {
+          "title": "艺术家数量",
+          "intro": "“artists:” 筛选项将筛选有多少艺术家创作了一首歌曲。"
+        }
+      },
+      "fields": {
+        "artists": {
+          "title": "艺术家数量",
+          "desc": "单个数字为确切数值。<code>2+</code>为至少两个艺术家。<code>2-4</code>表示范围。"
+        },
+        "operatorNot": {
+          "title": "排除",
+          "desc": "<code>\\\\!time:>10m</code> 筛选项将保留时长不超过10分钟的歌曲。没有时长信息的歌曲保持隐藏。"
+        },
+        "hashtag": {
+          "title": "歌曲ID"
+        },
+        "time": {
+          "title": "歌曲时长"
+        },
+        "opGt": {
+          "title": "相对"
+        },
+        "operatorComma": {
+          "title": "和（AND）"
+        }
+      },
+      "subtitle": "按名称查找歌曲，或根据时长在列表中按与关卡中“谱面时长”的筛选逻辑相同的方式筛选。"
+    }
+  },
+  "duration": {
+    "aria": "时长为{{duration}}"
   }
 }

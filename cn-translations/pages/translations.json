@@ -9,77 +9,207 @@
     "entryBody": "在一个标签页中打开该工具页面，然后在另一个标签页中查看网站。该翻译工具将在打开的标签页中显示。",
     "entryCta": "打开实时翻译工具",
     "metaTitle": "实时翻译工具",
-    "metaDescription": "",
+    "metaDescription": "连接翻译工具页面与你在网站上浏览的页面。",
     "title": "实时翻译工具",
-    "body": "",
-    "waiting": "",
+    "body": "保持该标签页开启并在另一标签页中浏览网站，你将看到高亮文本，并可点击进行翻译。",
+    "waiting": "在另一标签页中打开网站。",
     "connectedTitle": "已连接页面",
     "ping": "定位",
     "stop": "退出",
     "start": "重启",
-    "stopped": "",
-    "unsupported": "",
-    "chipWaiting": "",
-    "chipOpen": "",
-    "chipConnected": "",
-    "catchClicks": "",
-    "catchingClicks": "",
-    "viewAll": "",
-    "viewingAll": "",
-    "viewOnlyToast": "",
-    "collapse": "",
-    "expand": "",
+    "stopped": "翻译模式已关闭。其他页面将隐藏翻译工具提示。",
+    "unsupported": "该浏览器无法连接其他页面。请使用正确的Chrome，Edge或火狐浏览器版本。",
+    "chipWaiting": "翻译模式已开启。请打开翻译工具页面。",
+    "chipOpen": "打开翻译工具页面",
+    "chipConnected": "翻译工具已连接",
+    "catchClicks": "点击即翻模式",
+    "catchingClicks": "点击即翻模式已开启",
+    "viewAll": "界面查看模式",
+    "viewingAll": "界面查看模式已开启",
+    "viewOnlyToast": "预览模式已开启。保存未更改。",
+    "collapse": "收起",
+    "expand": "展开",
     "pingToast": "实时翻译工具已连接至此页面。",
-    "chipEditing": "",
-    "filesTitle": "",
-    "filesBody": "",
-    "openFolder": "",
-    "changeFolder": "",
-    "reconnectFolder": "",
-    "folderReady": "",
-    "folderDiskReload": "",
+    "chipEditing": "正在编辑{{language}}",
+    "filesTitle": "翻译文件",
+    "filesBody": "在你开始翻译之前，请选择一个用于保存更改的文件夹。浏览器将记住文件夹设置，所以无需每次打开页面时都进行选择。从编辑器中保存的更改或从外部编辑器中保存的更改将自动获取，然后在网站上显示。",
+    "openFolder": "打开翻译文件夹",
+    "changeFolder": "更改文件夹",
+    "reconnectFolder": "重新连接{{language}}",
+    "folderReady": "已将{{language}}注入到已连接标签页",
+    "folderDiskReload": "已从硬盘中更新翻译文本。",
     "folderWaiting": "",
     "folderRemembered": "",
     "folderReconnectFailed": "",
     "folderInitialized": "",
     "folderInitializeConfirm": "",
     "folderError": "",
-    "folderErrorFile": "",
+    "folderErrorFile": "无法读取文件{{file}}。",
     "folderUnsupported": "",
-    "tooltipEdit": "",
-    "tooltipEditClick": "",
-    "tooltipEditLinked": "",
+    "tooltipPlaceholderClick": "",
+    "tooltipEdit": "双击编辑",
+    "tooltipEditClick": "点击编辑",
+    "tooltipEditLinked": "按住shift点击编辑提示文本",
     "tooltipMissing": "",
     "tooltipMissingClick": "",
-    "editorSave": "",
-    "editorCancel": "",
-    "saved": "",
-    "saveFailed": "",
-    "saveNoFolder": "",
-    "saveNoHelper": "",
-    "progressTitle": "",
-    "progressOverall": "",
-    "missingTitle": "",
-    "missingEmpty": "",
-    "missingMore": "",
-    "openNotepad": "",
-    "notepadTitle": "",
-    "notepadHint": "",
-    "notepadSource": "原始文本",
+    "editorSave": "保存",
+    "editorCancel": "取消",
+    "saved": "已保存{{key}}",
+    "saveFailed": "无法保存{{key}}",
+    "saveNoFolder": "保存前请先在翻译工具标签页打开译文文件夹。",
+    "saveNoHelper": "翻译工具标签页未连接。",
+    "progressTitle": "文件进度",
+    "progressOverall": "共{{total}}个字符串，已完成{{present}}个（{{percent}}%）",
+    "missingTitle": "在{{file}}中缺失：",
+    "missingEmpty": "该文件中包含所有英文原文键值。",
+    "missingMore": "另有{{count}}个",
+    "openNotepad": "在编辑器中打开",
+    "notepadTitle": "翻译编辑器 · {{file}}",
+    "notepadSource": "英文原文",
     "notepadTarget": "翻译文本",
-    "notepadPrefill": "",
-    "notepadPrefillDone": "",
-    "notepadMissingCount": "",
-    "notepadExtraCount": "",
-    "notepadJsonValid": "",
-    "notepadJsonInvalid": "无效JSON文件：{{message}}",
+    "notepadPrefill": "预填并整理",
+    "notepadPrefillDone": "已整理{{file}}已匹配英文原文文件。",
+    "notepadMissingCount": "缺失键值数目：{{count}}",
+    "notepadExtraCount": "多余键值数目：{{count}}",
+    "notepadJsonValid": "JSON格式正确",
+    "notepadJsonInvalid": "JSON格式错误：{{message}}",
     "notepadFillMode": "编辑文本",
     "notepadRawMode": "原始文件",
     "notepadSave": "保存",
     "notepadClose": "关闭",
     "notepadInvalid": "该文件非有效JSON文件。",
     "notepadError": "无法打开文件。",
-    "notepadSaved": "已保存文件 {{file}}"
+    "notepadSaved": "已保存文件 {{file}}",
+    "insertPlaceholder": "插入",
+    "placeholderExtraNote": "原文中不存在：",
+    "placeholdersMatch": "占位符匹配",
+    "placeholdersMissing": "缺失占位符数目：{{count}}",
+    "highlightMissingPlaceholders": "将缺少占位符的字符串显示为不完整",
+    "placeholdersExtra": "额外占位符数目：{{count}}",
+    "searchPlaceholder": "按文件名称或文本搜索",
+    "searchHelp": "搜索帮助",
+    "searchTooltip": "按文件名称和文件内文本搜索",
+    "filterTooltip": "按命名空间和进度筛选",
+    "resetTooltip": "清空搜索、筛选和排序设置",
+    "sortTooltip": "给文件列表排序",
+    "sortTitle": "排序设置",
+    "sortBy": "排序依据",
+    "sortName": "文件名称",
+    "sortCompleteness": "完成度",
+    "sortSize": "文件大小",
+    "sortOrder": "排序设置",
+    "sortAsc": "升序",
+    "sortDesc": "降序",
+    "filterTitle": "筛选设置",
+    "filterNamespace": "命名空间",
+    "filterNamespaceAll": "所有命名空间",
+    "filterNamespaceCommon": "Common",
+    "filterNamespacePages": "Pages",
+    "filterNamespaceComponents": "Components",
+    "filterMissing": "缺失字符串",
+    "filterExtra": "多余键值",
+    "searchCount": "已显示{{shown}}个文件，共{{total}}个",
+    "searchEmpty": "无匹配结果",
+    "resizeList": "调整文件列表大小",
+    "match": {
+      "en": "英文原文",
+      "tr": "翻译文本",
+      "key": "键值"
+    },
+    "helpPopup": {
+      "title": "搜索帮助",
+      "closeButton": "关闭",
+      "v2": {
+        "subtitle": "",
+        "examplesTitle": "示例",
+        "groups": {
+          "basics": {
+            "title": "搜索",
+            "intro": "",
+            "examples": {
+              "plain": "",
+              "and": "",
+              "or": ""
+            }
+          },
+          "fields": {
+            "title": "",
+            "intro": "",
+            "examples": {
+              "file": "",
+              "text": "",
+              "status": "",
+              "percent": ""
+            }
+          },
+          "filters": {
+            "title": "",
+            "intro": "",
+            "bullets": {
+              "namespace": "",
+              "missing": "",
+              "extra": "",
+              "combined": "",
+              "sort": ""
+            }
+          }
+        },
+        "fields": {
+          "operatorColon": {
+            "title": "",
+            "desc": ""
+          },
+          "operatorEquals": {
+            "title": "",
+            "desc": ""
+          },
+          "operatorComma": {
+            "title": "",
+            "desc": ""
+          },
+          "operatorPipe": {
+            "title": "",
+            "desc": ""
+          },
+          "operatorNot": {
+            "title": "",
+            "desc": ""
+          },
+          "file": {
+            "title": "",
+            "desc": ""
+          },
+          "ns": {
+            "title": "",
+            "desc": ""
+          },
+          "key": {
+            "title": "",
+            "desc": ""
+          },
+          "text": {
+            "title": "",
+            "desc": ""
+          },
+          "en": {
+            "title": "",
+            "desc": ""
+          },
+          "tr": {
+            "title": "",
+            "desc": ""
+          },
+          "status": {
+            "title": "",
+            "desc": ""
+          },
+          "percent": {
+            "title": "",
+            "desc": ""
+          }
+        }
+      }
+    }
   },
   "verifier": {
     "title": "翻译文件校验器",

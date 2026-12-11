@@ -158,7 +158,7 @@
       "moderation": "管理",
       "link": "创作者",
       "merge": "合并",
-      "notice": "提醒"
+      "notice": "通知"
     },
     "update": {
       "name": {
@@ -243,7 +243,7 @@
     },
     "clearRules": {
       "title": "通关规则",
-      "standing": "已生效：{{active}}，待办：{{cap}} 中的 {{pending}}。已生效梯度：{{bans}}。",
+      "standing": "已生效：{{active}}个，待办：{{cap}}个中的{{pending}}个。已生效梯度：{{bans}}。",
       "pickPlaceholder": "选择规则",
       "removeRule": "删除 {{title}}",
       "note": "该操作的可选备注",

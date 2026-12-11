@@ -30,7 +30,7 @@
       "passesLast30Days": "通关记录数（过去30天）"
     },
     "difficulties": {
-      "title": "关卡统计",
+      "title": "关卡数据统计",
       "graphModes": {
         "passes": "按通关记录",
         "levels": "按关卡数量"
