@@ -24,7 +24,8 @@
     "superadmin": "Super Admin",
     "curator": "Curator",
     "headCurator": "Head Curator",
-    "submissionManager": "Submission Manager"
+    "submissionManager": "Submission Manager",
+    "translator": "Translator"
   },
   "errors": {
     "passwordRequired": "Password is required",

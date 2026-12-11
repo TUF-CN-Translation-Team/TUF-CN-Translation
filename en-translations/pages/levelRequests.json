@@ -111,11 +111,17 @@
     "rule": "Choose a rule",
     "pass": "Choose a pass to report",
     "pass_level": "That pass is not on this level",
-    "missing_pass": "Pass not found"
+    "missing_pass": "Pass not found",
+    "evidence": "Evidence images could not be uploaded",
+    "evidence_max": "You can attach up to {{max}} images",
+    "evidence_size": "Each evidence image must be under {{maxMb}} MB",
+    "evidence_type": "Only JPEG, PNG, WebP, and GIF images are allowed",
+    "meta": "The report could not be sent"
   },
   "form": {
     "title": "Request change",
     "editTitle": "Request change",
+    "reportTitle": "Report",
     "reason": "Reason",
     "reasonOptional": "Reason (optional)",
     "reasonPlaceholder": "Explain the request. Mention levels as #123.",
@@ -186,7 +192,11 @@
     "submitted": "Request submitted",
     "save": "Save",
     "cancel": "Cancel",
-    "submitting": "Saving…"
+    "submitting": "Saving…",
+    "evidence": "Evidence (optional)",
+    "evidenceHint": "Up to {{max}} images, {{maxMb}} MB each.",
+    "evidenceUpload": "Add images ({{count}}/{{max}})",
+    "evidenceRemove": "Remove image"
   },
   "detail": {
     "levelMissing": "Level missing",
@@ -230,6 +240,7 @@
     "completeConfirm": "Mark this request as completed?",
     "rule": "Reported rule",
     "reportedPass": "Reported pass",
+    "evidence": "Evidence",
     "deleteDiscordConfirm": "Delete the Discord post for this request?",
     "closeDiscordConfirm": "Close the Discord thread for this request? The discussion will stay on Discord.",
     "ban": "Restrict rerate requests",
