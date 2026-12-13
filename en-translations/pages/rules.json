@@ -1,0 +1,27 @@
+{
+  "loading": "Loading rules…",
+  "groupNav": "Condition groups",
+  "loadError": "Could not load the rules.",
+  "censorLink": "Censor conditions",
+  "censorTitle": "Censor conditions",
+  "censorIntro": "These are the conditions rating managers use when a chart is set to Censored. Limits that depend on the chart stay in the text of each condition.",
+  "censorMetaTitle": "Censor conditions",
+  "censorMetaDescription": "The censor conditions used when a TUF chart is rated as Censored.",
+  "censorOnLevel": "Censor reasons",
+  "warningPoints_one": "+{{count}} warning",
+  "warningPoints_other": "+{{count}} warnings",
+  "permanent": "Permanent ban",
+  "declineOnly": "Pass decline only",
+  "policy": {
+    "title": "How warnings add up",
+    "cap": "Up to {{count}} warnings lead to a ban. Each warning waits {{grace}} before it counts, then lasts {{months}} months.",
+    "ladder": "Ban lengths: {{steps}}.",
+    "permanent": "permanent",
+    "months_one": "{{count}} month",
+    "months_other": "{{count}} months",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "hours_one": "{{count}} hour",
+    "hours_other": "{{count}} hours"
+  }
+}

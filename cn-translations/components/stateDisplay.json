@@ -4,8 +4,8 @@
     "show": "显示",
     "only": "仅",
     "all": "所有",
-    "rankable": "Rankable",
-    "ratingOff": "Rating off",
+    "rankable": "可评级",
+    "ratingOff": "评级已关闭",
     "none": "无",
     "wf": "世界首通",
     "wfpp": "世界首杀",
@@ -25,11 +25,15 @@
     "off": "关",
     "single": "单点",
     "split": "拆分",
-    "requestExportDefault": "Default",
-    "requestExportFilters": "Use filters"
+    "requestExportDefault": "默认",
+    "requestExportFilters": "使用筛选",
+    "player": "玩家",
+    "creator": "创作者",
+    "bars": "条形",
+    "pie": "饼图"
   },
   "accessDenied": {
     "title": "拒绝访问",
     "message": "你需要适当的权限才能访问此页面。"
   }
-} 
+}

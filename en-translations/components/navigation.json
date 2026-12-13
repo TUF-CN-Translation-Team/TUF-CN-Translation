@@ -49,7 +49,10 @@
       },
       "tools": {
         "scoreCalculator": "Score calculator",
-        "adofaiModManager": "ADOFAI Mod Manager"
+        "adofaiModManager": "ADOFAI Mod Manager",
+        "tufReplay": "TUFReplay",
+        "tufReplayDownload": "Download TUFReplay",
+        "webAdofai": "WebADOFAI"
       },
       "more": {
         "passes": "Passes",
@@ -61,6 +64,7 @@
         "privacyPolicy": "Privacy Policy",
         "aboutUs": "About Us",
         "resources": "Resources",
+        "censorRules": "Censor conditions",
         "mods": "Mods",
         "apiDocs": "API Docs",
         "assets": "Assets",
@@ -89,7 +93,9 @@
         "songs": "Songs",
         "artists": "Artists",
         "keyboards": "Keyboards",
-        "resources": "Resources"
+        "resources": "Resources",
+        "badges": "Badges",
+        "rules": "Rules"
       }
     },
     "badges": {

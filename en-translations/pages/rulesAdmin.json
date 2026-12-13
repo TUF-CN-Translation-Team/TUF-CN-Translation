@@ -1,0 +1,62 @@
+{
+  "metaTitle": "Rules — Admin",
+  "metaDescription": "Edit pass rules, censor conditions, and the warning ladder",
+  "title": "Rules",
+  "back": "Back to admin",
+  "scope": "Catalog",
+  "language": "Language",
+  "enabled": "Shown",
+  "edit": "Edit",
+  "editRule": "Rule settings",
+  "editGroup": "Group settings",
+  "editPolicy": "Warning policy",
+  "tabs": {
+    "rules": "Rules",
+    "groups": "Groups"
+  },
+  "ruleCount_one": "{{count}} rule",
+  "ruleCount_other": "{{count}} rules",
+  "noRules": "No rules in this catalog yet.",
+  "noGroups": "No groups in this catalog yet.",
+  "save": "Save rule",
+  "savePolicy": "Save policy",
+  "saved": "Saved",
+  "saveError": "Could not save",
+  "loadError": "Could not load the catalog",
+  "close": "Close",
+  "up": "Up",
+  "down": "Down",
+  "create": "Create",
+  "newGroup": "New group",
+  "newRule": "New rule",
+  "scopes": {
+    "pass": "Pass clears",
+    "level": "Censor conditions"
+  },
+  "roles": {
+    "prose": "Explanation",
+    "offense": "Offense"
+  },
+  "punishments": {
+    "inherit": "Inherit from group",
+    "none": "None",
+    "decline": "Decline only",
+    "warnings": "Warnings",
+    "permanent": "Permanent ban"
+  },
+  "fields": {
+    "title": "Title",
+    "body": "Body",
+    "punishment": "Punishment",
+    "points": "Warning points",
+    "role": "Kind",
+    "group": "Group",
+    "summary": "Summary"
+  },
+  "policy": {
+    "cap": "Warnings before a ban",
+    "ttl": "Warning lifetime (months)",
+    "grace": "Grace period (hours)",
+    "ladder": "Ban ladder (months, or permanent)"
+  }
+}

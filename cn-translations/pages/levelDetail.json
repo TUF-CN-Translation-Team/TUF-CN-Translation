@@ -20,7 +20,8 @@
     "unlike": "取消收藏",
     "update": "上传关卡",
     "saveRating": "保存评级",
-    "addToPack": "添加至地图包"
+    "addToPack": "添加至地图包",
+    "report": "举报关卡"
   },
   "tooltips": {
     "loginRequired": "登录以收藏此关卡",
@@ -28,7 +29,7 @@
     "muteChartClears": "关闭此谱面的通关通知",
     "unmuteChartClears": "开启此谱面的通关通知",
     "purePerfectScore": "完美无瑕分数：{{score}}",
-    "referenceLevel": "This is a reference level for {{diffName}}"
+    "referenceLevel": "此关卡为{{diffName}}的参考关卡"
   },
   "links": {
     "download": "下载关卡",
@@ -65,6 +66,10 @@
       "label": "总通关次数",
       "value": "{{count}}",
       "tooltip": "共 {{total}} 次，共 {{unique}} 人"
+    },
+    "lowestKeyCount": {
+      "label": "最少键数",
+      "value": "{{player}} | {{count}}K"
     },
     "waiting": "加载中……"
   },
@@ -121,7 +126,8 @@
   },
   "components": {
     "clearCard": {
-      "feeling": "体感难度："
+      "feeling": "体感难度：",
+      "expected": "预期难度："
     }
   },
   "errors": {
@@ -133,10 +139,10 @@
     "unliked": "已取消收藏"
   },
   "curationHistory": {
-    "header": "Curation History",
-    "open": "Show curation history",
-    "close": "Close curation history",
-    "empty": "None"
+    "header": "精选历史",
+    "open": "查看精选历史",
+    "close": "关闭精选历史",
+    "empty": "暂无记录"
   },
   "rerateHistory": {
     "header": "重评历史",
@@ -162,6 +168,8 @@
     "tooltipEPerfect": "稍快/慢",
     "tooltipEarly": "太快/慢",
     "disablePP": "隐藏完美无瑕",
+    "legendThisLevel": "本关卡",
+    "legendDefault": "默认",
     "judgementsAria": "判定分布",
     "judgementMiss": "提前",
     "judgementEarly": "太快",
@@ -170,8 +178,15 @@
     "judgementLPerfect": "稍慢",
     "judgementLate": "太慢"
   },
+  "toCurationPending": {
+    "header": "正在精选评级中……",
+    "number": "精选评级",
+    "message": "精选信息",
+    "noDetails": "未填写额外精选信息。",
+    "open": "在精选页面中查看"
+  },
   "toRatePending": {
-    "header": "正在评级中……",
+    "header": "正在重评中……",
     "rerateNumber": "请求评级",
     "requesterFR": "请求评级",
     "rerateMessage": "重评信息",

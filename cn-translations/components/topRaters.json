@@ -29,7 +29,7 @@
     "stats": {
       "accuracy": "准确度",
       "special": "特殊 {{score}}",
-      "totalRatings": "合计",
+      "totalRatings": "总计",
       "averagePerDay": "平均每天"
     },
     "tooltip": {

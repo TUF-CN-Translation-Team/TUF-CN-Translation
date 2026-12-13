@@ -5,14 +5,15 @@
     "merge": "合并",
     "aliases": "别名",
     "links": "链接",
-    "credits": "制作人",
+    "credits": "艺术家",
     "evidence": "凭证",
     "levelSuffix": "关卡后缀"
   },
   "form": {
     "name": "名称",
     "verificationState": "认证状态",
-    "tufVerified": "已经 TUF 认证"
+    "tufVerified": "已经 TUF 认证",
+    "dedupeClears": "通关记录去重"
   },
   "merge": {
     "info": "将此音乐合并到另一音乐中。所有数据都将被转移。",
@@ -32,7 +33,7 @@
     "placeholder": "按名称搜索……",
     "role": "身份（可选）",
     "rolePlaceholder": "例如，Producer, Composer",
-    "existing": "现有制作人",
+    "existing": "现有艺术家",
     "add": "添加制作人"
   },
   "entityExtraInfo": {
@@ -50,13 +51,13 @@
     "uploaded": "已上传凭证",
     "existing": "现有凭证",
     "dropZoneText": "拖拽图像至此处或点击选择",
-    "dropZoneHint": "支持多文件选择",
+    "dropZoneHint": "支持选择多文件",
     "deleteConfirm": "你确定删除此凭证吗？"
   },
   "buttons": {
     "merge": "合并",
     "merging": "合并中……",
-    "addCredit": "添加制作人"
+    "addCredit": "添加艺术家"
   },
   "messages": {
     "updated": "歌曲更新成功",

@@ -33,7 +33,7 @@
     "evidence": "凭证：",
     "notes": "备注",
     "notesPlaceholder": "可选备注，供管理员查看",
-    "tagsEmpty": "No tags requested"
+    "tagsEmpty": "未申请任何标签"
   },
   "buttons": {
     "manageCreator": "管理创作者",
@@ -45,7 +45,7 @@
     "addSongRequest": "请求为新歌曲",
     "addArtistRequest": "添加新艺术家",
     "removeArtist": "移除艺术家",
-    "requestTags": "Request tags",
+    "requestTags": "申请标签",
     "allow": "通过",
     "decline": "拒绝",
     "addCharter": "添加采音师",
@@ -78,7 +78,7 @@
       "suffixUpdated": "后缀更新成功",
       "videoLinkUpdated": "视频链接更新成功",
       "notesUpdated": "备注更新成功",
-      "tagsUpdated": "Tags updated successfully"
+      "tagsUpdated": "标签更新成功"
     },
     "error": {
       "generic": "发生错误",
@@ -128,7 +128,7 @@
     "suffixUpdateFailed": "后缀更新失败",
     "videoLinkUpdateFailed": "视频链接更新失败",
     "notesUpdateFailed": "备注更新失败",
-    "tagsUpdateFailed": "Failed to update tags",
+    "tagsUpdateFailed": "标签更新失败",
     "videoLinkRequired": "视频链接不能为空",
     "updateSongFailed": "歌曲更新失败",
     "updateArtistFailed": "艺术家更新失败",

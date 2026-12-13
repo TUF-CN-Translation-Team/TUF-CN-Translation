@@ -1,0 +1,34 @@
+{
+  "title": "Top Curators",
+  "loading": "Loading top curators...",
+  "noRaters": "No curators found for the selected period",
+  "loadError": "Failed to fetch top curators",
+  "filters": {
+    "title": "Filters & Stats"
+  },
+  "dateSelector": {
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "stats": {
+    "totalUsers": "Total Users",
+    "averageRatingsPerDay": "Avg Curations/Day",
+    "totalRatings": "Total"
+  },
+  "legend": {
+    "circleOrnament": "5+ curations/day",
+    "crownOrnament": "15+ curations/day"
+  },
+  "raterEntry": {
+    "unknown": "Unknown User",
+    "stats": {
+      "totalRatings": "Total",
+      "averagePerDay": "Avg/Day"
+    }
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "pageInfo": "Page {{current}} of {{total}}"
+  }
+}

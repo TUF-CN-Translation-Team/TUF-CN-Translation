@@ -4,16 +4,16 @@
     "level": "关卡",
     "player": "玩家",
     "feelingDiff": "体感难度",
-    "feelingExplanation": "Feeling explanation",
+    "feelingExplanation": "体感说明",
     "expectedDiff": "预期难度",
-    "passDetails": "Details",
+    "passDetails": "补充说明",
     "speed": "飙速",
     "judgements": {
       "label": "判定结果信息",
       "tilecountMismatchTooltip": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致。",
       "tilecountMismatchTooltipWithAuto": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个）",
-      "tilecountMismatchTooltipWithMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，中旋{{autoTileCount}}个）",
-      "tilecountMismatchTooltipWithAutoAndMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个，中旋{{autoTileCount}}个）",
+      "tilecountMismatchTooltipWithMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，中旋{{midspinCount}}个）",
+      "tilecountMismatchTooltipWithAutoAndMidspin": "判定结果总数<b>{{hitSum}}</b>与物量数<b>{{tilecount}}</b>不一致（共{{rawTilecount}}个，自动砖块{{autoTileCount}}个，中旋{{midspinCount}}个）",
       "fields": {
         "earlyDouble": "提前",
         "earlySingle": "太快",
@@ -23,7 +23,9 @@
         "perfectPlus": "完美+",
         "lPerfect": "稍慢",
         "lateSingle": "太慢",
-        "lateDouble": "太慢！！"
+        "lateDouble": "太慢！！",
+        "xPerfect": "X完美",
+        "perfectCombined": "完美"
       }
     },
     "flags": {
@@ -37,7 +39,8 @@
         "16k": "16键",
         "adofaiV2": "ADOFAI v2",
         "adofaiVersion": "游戏版本",
-        "xPerfect": "X完美"
+        "xPerfect": "X完美",
+        "combinePerfects": "当“-完美”和“完美+”的判定数据合并显示时请选择该项"
       },
       "era": {
         "latest": "3.4.0",
@@ -55,7 +58,6 @@
   },
   "midspinWarning": {
     "willApply": "此关卡有{{count}}个中旋砖块。保存时将从完美数中减去。",
-    "alreadyApplied": "由中旋造成的额外完美判定数已从该通关记录中减去。",
     "missing": "此关卡没有中旋砖块，因此完美数不会被调整。",
     "perfectLt": "完美数比中旋格数少，因此完美数不会被调整。"
   },
@@ -79,7 +81,10 @@
   },
   "declinePrompt": {
     "title": "拒绝此通关记录？",
-    "message": "提交者会收到通知。你可以选择说明原因。"
+    "message": "提交者会收到通知。你可以选择说明原因。",
+    "rulesMessage": "选择该通关者未遵守的规则。警告次数将会累加并在一天的宽限期后生效。",
+    "notePlaceholder": "可选的提交者备注",
+    "needPlayer": "在应用警告或封禁前需要为提交项目分配玩家。"
   },
   "errors": {
     "noPlayer": "请在通过前分配一名玩家",
@@ -124,4 +129,4 @@
   "notifications": {
     "autoAllow": "已自动通过 {{count}} 项通关记录"
   }
-} 
+}

@@ -17,13 +17,20 @@
     "noMatches": "无匹配结果"
   },
   "queue": {
-    "pending": "{{count}} pending",
-    "drift": "The queue changed while this list was open. Scrolling further still follows the list without skipping entries. Resync reloads from the top in the current order, which reloads the videos on screen.",
-    "resync": "Resync"
+    "pending": "待处理 {{count}} 项"
   },
   "hideDifficulty": {
-    "label": "Hide difficulty",
-    "hint": "Check a subtype to hide those passes. Click the label to select or clear all."
+    "label": "隐藏难度",
+    "hint": "勾选难度以隐藏对应的通关记录。点击标签可全选或取消全选。"
+  },
+  "sort": {
+    "label": "排序依据",
+    "order": "排序顺序",
+    "submitted": "提交时间",
+    "difficulty": "难度",
+    "ratio": "通过 / 拒绝比例",
+    "asc": "升序排列",
+    "desc": "降序排列"
   },
   "jobs": {
     "title": "处理队列",
@@ -57,7 +64,7 @@
       "createLevel": "创建关卡",
       "notify": "通知",
       "chartStats": "谱面统计",
-      "requestedTags": "Requested tags",
+      "requestedTags": "申请的标签",
       "autoTags": "自动标签",
       "autorate": "自动评级",
       "cleanup": "清理",
@@ -70,6 +77,7 @@
     "lock": "锁定提交项目",
     "unlock": "解锁提交项目",
     "lockedHint": "已锁定——无法通过或拒绝",
-    "failed": "更新锁定状态失败"
+    "failed": "更新锁定状态失败",
+    "confirm": "锁定该提交项目？提交项目锁定时将无法被通过或拒绝。"
   }
 }

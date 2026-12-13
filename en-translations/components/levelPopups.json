@@ -31,6 +31,8 @@
         "previousBaseScore": "Previous Base Score",
         "rerateNumber": "Rerate Number",
         "rerateReason": "Rerate Reason",
+        "curationRerateNumber": "Curation number",
+        "curationRerateReason": "Curation reason",
         "selectSong": "Click to select song",
         "suffix": "Optional suffix (e.g., \"Nerfed\")"
       },
@@ -38,7 +40,8 @@
         "selected": "Selected"
       },
       "checkboxes": {
-        "toRate": "To Rate"
+        "toRate": "To Rate",
+        "toCuration": "To Curation"
       },
       "buttons": {
         "save": {
@@ -59,7 +62,10 @@
           "default": "Delete permanently",
           "deleting": "Deleting..."
         },
-        "manageTags": "Manage Tags"
+        "manageTags": "Manage Tags",
+        "manageCurations": "Manage curations",
+        "manageCurationsDisabled": "This level has no curation rating to manage",
+        "bulk": "Bulk"
       }
     },
     "confirmations": {
@@ -163,11 +169,24 @@
       "communityTags": "Community tags",
       "communityTagsHint": "These tags were added by community votes. Saving will not pin them unless you add them above.",
       "automaticTagsHint": "Length, VFX, DLC, and other tags read from the level file are set by the parser and cannot be requested.",
+      "blockVote": "Hide from clear voting",
+      "unblockVote": "Allow clear voting",
       "errors": {
         "fetchTags": "Failed to fetch tags",
         "saveTags": "Failed to save tags"
       }
     }
+  },
+  "curationDisplay": {
+    "openButton": "Curations",
+    "openButtonTitle": "Choose which curations show on this level",
+    "title": "Curation display",
+    "close": "Close",
+    "empty": "No curations assigned",
+    "blockLabel": "Block from curation page",
+    "toastSaved": "Curation display saved",
+    "toastError": "Failed to save curation display",
+    "blockedTooltip": "Curation blocked by creator"
   },
   "payloadSwap": {
     "openButton": "Swap",
@@ -211,6 +230,7 @@
     "close": "Close",
     "closePopup": "Close popup",
     "oversizedNotice": "This level file is too large to support conversion. Only the original zip is available for download.",
+    "missingSong": "This level does not have a song!",
     "step1": {
       "prompt": "Choose download format:",
       "downloadOriginal": "Download Original",

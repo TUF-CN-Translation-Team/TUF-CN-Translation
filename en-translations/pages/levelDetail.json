@@ -20,7 +20,8 @@
     "unlike": "Unlike",
     "update": "Update Level",
     "saveRating": "Save Rating",
-    "addToPack": "Add to Pack"
+    "addToPack": "Add to Pack",
+    "report": "Report level"
   },
   "tooltips": {
     "loginRequired": "Login to like this level",
@@ -65,6 +66,10 @@
       "label": "Total Clears",
       "value": "{{count}}",
       "tooltip": "{{total}} total clears, {{unique}} unique"
+    },
+    "lowestKeyCount": {
+      "label": "Lowest Keycount",
+      "value": "{{player}} | {{count}}K"
     },
     "waiting": "Loading..."
   },
@@ -121,7 +126,8 @@
   },
   "components": {
     "clearCard": {
-      "feeling": "Feeling:"
+      "feeling": "Feeling:",
+      "expected": "Expected:"
     }
   },
   "errors": {
@@ -162,6 +168,8 @@
     "tooltipEPerfect": "E/L perfect",
     "tooltipEarly": "Early/Late",
     "disablePP": "Disable PP",
+    "legendThisLevel": "this level",
+    "legendDefault": "default",
     "judgementsAria": "Judgement breakdown",
     "judgementMiss": "MISS",
     "judgementEarly": "EARLY",
@@ -170,8 +178,15 @@
     "judgementLPerfect": "LP",
     "judgementLate": "LATE"
   },
+  "toCurationPending": {
+    "header": "Curation in progress...",
+    "number": "Curation number",
+    "message": "Curation message",
+    "noDetails": "No curation details were provided.",
+    "open": "View curation"
+  },
   "toRatePending": {
-    "header": "Rating in progress...",
+    "header": "Rerate in progress...",
     "rerateNumber": "Rerate number",
     "requesterFR": "Requested rating",
     "rerateMessage": "Rerate message",

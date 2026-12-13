@@ -189,7 +189,8 @@
   },
   "actions": {
     "hide": "Hide from leaderboard",
-    "unhide": "Show on leaderboard"
+    "unhide": "Show on leaderboard",
+    "report": "Report pass"
   },
   "confirm": {
     "hide": {

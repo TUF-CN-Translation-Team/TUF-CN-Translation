@@ -25,12 +25,14 @@
         "previousDifficulty": "先前评级"
       },
       "placeholders": {
-        "ppDiffId": "PP Difficulty",
+        "ppDiffId": "完美无瑕难度",
         "baseScore": "基础分",
         "ppBaseScore": "无瑕基础分",
         "previousBaseScore": "先前基础分",
         "rerateNumber": "重评评级",
         "rerateReason": "重评原因",
+        "curationRerateNumber": "精选评级",
+        "curationRerateReason": "精选重评原因",
         "selectSong": "点击选择歌曲",
         "suffix": "可选后缀（例如，\"Nerfed\"）"
       },
@@ -38,7 +40,8 @@
         "selected": "已选择"
       },
       "checkboxes": {
-        "toRate": "标记为待评级"
+        "toRate": "标记为待评级",
+        "toCuration": "标记为待精选"
       },
       "buttons": {
         "save": {
@@ -59,7 +62,10 @@
           "default": "永久删除",
           "deleting": "删除中……"
         },
-        "manageTags": "管理标签"
+        "manageTags": "管理标签",
+        "manageCurations": "管理精选",
+        "manageCurationsDisabled": "此关卡没有可管理的精选评级",
+        "bulk": "批量"
       }
     },
     "confirmations": {
@@ -141,11 +147,11 @@
       },
       "perfectsDifference": {
         "title": "更新通关记录完美数？",
-        "message": "中旋数已由 {{from}} 改为 {{to}}。每个通关记录的完美数将变动{{delta}}。",
+        "message": "中旋数已由 {{from}} 改为 {{to}}。判定总数恰好等于有效物量数（{{tilecount}}）的旧通关记录，其完美数将变动 {{delta}}。",
         "unset": "未设置",
         "question": "将此变动应用到该关卡的所有通关记录？",
         "toastSavedWithPasses": "谱面数据已保存。{{count}} 个通关记录的完美数已更新。",
-        "toastSavedWithPassesSkipped": "谱面数据已保存。{{count}} 个通关记录的完美数已更新。{{skipped}} 个通关记录由于完美数将低于 0 而已跳过。",
+        "toastSavedWithPassesSkipped": "谱面数据已保存。{{updated}} 个通关记录的完美数已更新。{{skipped}} 个通关记录未做更改。",
         "toastSavedNoneUpdated": "谱面数据已保存。未更新任何通关记录。（未更改 {{skipped}} 个）"
       }
     },
@@ -162,7 +168,9 @@
       "addTag": "添加标签",
       "communityTags": "社区标签",
       "communityTagsHint": "这些标签由社区投票产生。保存时不会固定它们，除非你把它们加到上方。",
-      "automaticTagsHint": "Length, VFX, DLC, and other tags read from the level file are set by the parser and cannot be requested.",
+      "automaticTagsHint": "时长、特效、DLC 等从关卡文件中读取的标签由解析器自动设置且无法申请修改。",
+      "blockVote": "在通关投票中隐藏",
+      "unblockVote": "允许通关投票",
       "errors": {
         "fetchTags": "标签获取失败",
         "saveTags": "标签保存失败"
@@ -204,13 +212,16 @@
       "add": "关卡绑定失败",
       "remove": "绑定取消失败",
       "saveShare": "共享设置更新失败"
-    }
+    },
+    "subgroupNone": "无",
+    "shareScore": "已评级"
   },
   "download": {
     "title": "下载选项",
     "close": "关闭",
     "closePopup": "关闭窗口",
     "oversizedNotice": "此关卡文件过大，无法进行转换。仅提供原始压缩文件下载。",
+    "missingSong": "此关卡没有音乐！",
     "step1": {
       "prompt": "选择下载方式：",
       "downloadOriginal": "下载原始文件",
@@ -250,5 +261,16 @@
     "searchPlaceholder": "搜索创作者…",
     "noResults": "没有匹配的创作者",
     "keepSelfOwner": "自己是所有者时不能把自己删除"
+  },
+  "curationDisplay": {
+    "blockedTooltip": "精选已被创作者禁用",
+    "toastError": "精选显示保存失败",
+    "blockLabel": "从精选页面中隐藏",
+    "title": "精选显示设置",
+    "empty": "未被精选",
+    "openButtonTitle": "选择哪个精选显示在关卡上",
+    "close": "关闭",
+    "toastSaved": "精选显示设置已保存",
+    "openButton": "精选显示设置"
   }
 }

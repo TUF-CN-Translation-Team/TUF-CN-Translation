@@ -1,0 +1,17 @@
+{
+  "noCurations": "暂无需要公告的精选关卡",
+  "noRerates": "暂无需要公告的精选重评",
+  "errors": {
+    "removeLevel": "移除 {{song}} 失败，请重试。"
+  },
+  "card": {
+    "title": "{{song}} - {{artist}}",
+    "change": "{{before}} → {{after}}",
+    "team": " • {{team}}"
+  },
+  "buttons": {
+    "edit": "编辑关卡",
+    "remove": "不发公告并移除",
+    "removeTooltip": "不发公告并移除"
+  }
+}

@@ -12,6 +12,9 @@
     "evidence": "Evidence",
     "levels": "Levels"
   },
+  "duration": {
+    "aria": "Length {{duration}}"
+  },
   "backToList": "Back to Songs",
   "errors": {
     "notFound": "Song not found",

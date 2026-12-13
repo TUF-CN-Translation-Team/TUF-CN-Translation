@@ -125,6 +125,7 @@
     "sections": {
       "difficultyBreakdown": {
         "title": "Levels by difficulty",
+        "display": "Display",
         "expand": "Expand difficulty breakdown",
         "collapse": "Collapse difficulty breakdown"
       }

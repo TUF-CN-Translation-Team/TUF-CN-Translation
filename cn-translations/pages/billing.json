@@ -88,7 +88,7 @@
   },
   "history": {
     "title": "记录",
-    "subtitle": "",
+    "subtitle": "付款记录",
     "noReferences": "—",
     "cols": {
       "date": "时间",
@@ -182,8 +182,7 @@
       "REFUND_ALREADY_REFUNDED": "该次消费已退款。",
       "REFUND_ZERO_AMOUNT": "无可退款金额。",
       "REFUND_NOT_ELIGIBLE": "该次消费无法退款。",
-      "STRIPE_ERROR": "Stripe 无法完成退款，请重试或联系客服。",
-      "tl_comment": "从 “copyDetailsAria” 到这里都看不到在哪里出现的，谁能帮我看一下。。。"
+      "STRIPE_ERROR": "Stripe 无法完成退款，请重试或联系客服。"
     }
   },
   "pages": {
@@ -232,9 +231,6 @@
     "sessionForbidden": "该付款链接与当前账号不匹配。",
     "sessionNotFound": "未找到该结账会话。",
     "fulfillmentFailed": "付款已记录，但未能完成权益开通。请携带结账会话 ID 寻求帮助。"
-  },
-  "tl_comments":{
-    "tl_comment": "上面一大坨都看不到在哪里出现的，很难整"
   },
   "adminGrants": {
     "openMode": "管理员赠予模式",
