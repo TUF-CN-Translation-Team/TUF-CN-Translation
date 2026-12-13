@@ -38,20 +38,20 @@
     "reconnectFolder": "重新连接{{language}}",
     "folderReady": "已将{{language}}注入到已连接标签页",
     "folderDiskReload": "已从硬盘中更新翻译文本。",
-    "folderWaiting": "",
-    "folderRemembered": "",
-    "folderReconnectFailed": "",
-    "folderInitialized": "",
-    "folderInitializeConfirm": "",
-    "folderError": "",
+    "folderWaiting": "打开一个包含翻译文件的文件夹以将翻译文本注入到已连接标签页。",
+    "folderRemembered": "此浏览器仍有\\\"{{language}}\\\"的记录。重新连接以继续使用。",
+    "folderReconnectFailed": "无法重新打开该文件夹。请重新选择。",
+    "folderInitialized": "为{{language}}创建空文件夹。保存时将添加字符串。",
+    "folderInitializeConfirm": "确定在\\\"{{language}}\\\"内创建空翻译文件？每次保存将在文件中添加一个字符串。",
+    "folderError": "无法读取该文件夹",
     "folderErrorFile": "无法读取文件{{file}}。",
-    "folderUnsupported": "",
-    "tooltipPlaceholderClick": "",
+    "folderUnsupported": "该浏览器无法编辑本地翻译文件。请使用Chrome或Edge浏览器。",
+    "tooltipPlaceholderClick": "点击翻译该字段的占位符",
     "tooltipEdit": "双击编辑",
     "tooltipEditClick": "点击编辑",
     "tooltipEditLinked": "按住shift点击编辑提示文本",
-    "tooltipMissing": "",
-    "tooltipMissingClick": "",
+    "tooltipMissing": "文件夹中缺失。双击翻译。",
+    "tooltipMissingClick": "文件夹中缺失。点击翻译。",
     "editorSave": "保存",
     "editorCancel": "取消",
     "saved": "已保存{{key}}",
@@ -101,7 +101,7 @@
     "sortAsc": "升序",
     "sortDesc": "降序",
     "filterTitle": "筛选设置",
-    "filterNamespace": "命名空间",
+    "filterNamespace": "命名空间（即文件夹名称）",
     "filterNamespaceAll": "所有命名空间",
     "filterNamespaceCommon": "Common",
     "filterNamespacePages": "Pages",
@@ -120,20 +120,20 @@
       "title": "搜索帮助",
       "closeButton": "关闭",
       "v2": {
-        "subtitle": "",
+        "subtitle": "按文件名搜索文件，或搜索英文原文及已打开的翻译文本。",
         "examplesTitle": "示例",
         "groups": {
           "basics": {
             "title": "搜索",
-            "intro": "",
+            "intro": "纯文本匹配适用于文件名、键名，以及英文原文和已打开翻译文件中的表述。匹配时不区分大小写。使用逗号分隔表示各部分均须匹配；使用竖线分隔表示任一匹配即可。若将某词语置于引号内，则系统会按其原样（包括其中的冒号和逗号）进行搜索。",
             "examples": {
-              "plain": "",
-              "and": "",
-              "or": ""
+              "plain": "使用<b><code>welcome</code></b>将匹配文件名称，键值或包含该文本的语句。",
+              "and": "使用<b><code>home, ns:pages</code></b>将同时匹配名称和命名空间。",
+              "or": "使用<b><code>text:welcome | key:title</code></b>将匹配满足文本表述条件或键值条件的内容。"
             }
           },
           "fields": {
-            "title": "",
+            "title": "字段",
             "intro": "",
             "examples": {
               "file": "",
@@ -143,12 +143,12 @@
             }
           },
           "filters": {
-            "title": "",
-            "intro": "",
+            "title": "筛选",
+            "intro": "使用过滤按钮无需输入即可缩小列表范围。这些选择与搜索框一同生效。",
             "bullets": {
-              "namespace": "",
-              "missing": "",
-              "extra": "",
+              "namespace": "命名空间将列表限制为common，pages或components.",
+              "missing": "缺失字符串使用“显示”，“隐藏”或“仅”",
+              "extra": "“多余键值”针对那些未包含在英文原文中的键值执行同样的操作。",
               "combined": "",
               "sort": ""
             }
@@ -156,8 +156,8 @@
         },
         "fields": {
           "operatorColon": {
-            "title": "",
-            "desc": ""
+            "title": "字段匹配",
+            "desc": "使用方法：<code>field:value</code>。值中可使用空格。"
           },
           "operatorEquals": {
             "title": "",
@@ -189,11 +189,11 @@
           },
           "text": {
             "title": "",
-            "desc": ""
+            "desc": "使用<code>text</code>，<code>value</code>和<code>content</code>将同时在英文原文和已打开翻译文件中搜索字符串值。"
           },
           "en": {
-            "title": "",
-            "desc": ""
+            "title": "英文原文",
+            "desc": "使用<code>en:welcome</code>将仅搜索英文原文。"
           },
           "tr": {
             "title": "",

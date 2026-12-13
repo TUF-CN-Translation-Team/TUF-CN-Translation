@@ -12,7 +12,8 @@
   "form": {
     "name": "名称",
     "verificationState": "认证状态",
-    "tufVerified": "已经 TUF 认证"
+    "tufVerified": "已经 TUF 认证",
+    "dedupeClears": "通关记录去重"
   },
   "merge": {
     "info": "将此音乐合并到另一音乐中。所有数据都将被转移。",

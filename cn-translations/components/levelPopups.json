@@ -41,9 +41,7 @@
       },
       "checkboxes": {
         "toRate": "标记为待评级",
-        "toCuration": "标记为待精选",
-        "songPassDedupDisabled": "关闭歌曲去重",
-        "songPassDedupDisabledHint": "该关卡的通关记录将不被视为相同歌曲的不同谱面的重击破。"
+        "toCuration": "标记为待精选"
       },
       "buttons": {
         "save": {
@@ -214,7 +212,9 @@
       "add": "关卡绑定失败",
       "remove": "绑定取消失败",
       "saveShare": "共享设置更新失败"
-    }
+    },
+    "subgroupNone": "无",
+    "shareScore": "已评级"
   },
   "download": {
     "title": "下载选项",
