@@ -244,6 +244,8 @@
     "clearRules": {
       "title": "Clear rules",
       "standing": "{{active}} active and {{pending}} pending of {{cap}}. Ladder bans so far: {{bans}}.",
+      "pickPlaceholder": "Select a rule",
+      "removeRule": "Remove {{title}}",
       "note": "Optional note stored with this action",
       "apply": "Apply selected rules",
       "applied": "Rules applied",

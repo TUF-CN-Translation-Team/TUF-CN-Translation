@@ -1,4 +1,9 @@
 {
+  "title": "Rules",
+  "tabs": {
+    "pass": "Pass rules",
+    "censor": "Censor conditions"
+  },
   "loading": "Loading rules…",
   "groupNav": "Condition groups",
   "loadError": "Could not load the rules.",
@@ -7,6 +12,8 @@
   "censorIntro": "These are the conditions rating managers use when a chart is set to Censored. Limits that depend on the chart stay in the text of each condition.",
   "censorMetaTitle": "Censor conditions",
   "censorMetaDescription": "The censor conditions used when a TUF chart is rated as Censored.",
+  "passMetaTitle": "Pass rules",
+  "passMetaDescription": "The pass submission rules for TUF, including how warnings add up.",
   "censorOnLevel": "Censor reasons",
   "warningPoints_one": "+{{count}} warning",
   "warningPoints_other": "+{{count}} warnings",
