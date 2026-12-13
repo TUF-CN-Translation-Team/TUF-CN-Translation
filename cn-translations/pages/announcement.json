@@ -6,9 +6,9 @@
   "header": {
     "title": "公告"
   },
-  "listCount": "共 {{count}} 项",
+  "listCount": "共{{count}}条",
   "tabs": {
-    "newLevels": "新关卡",
+    "newLevels": "关卡评级",
     "rerates": "关卡重评",
     "curations": "精选关卡",
     "curationRerates": "精选重评",
@@ -39,7 +39,7 @@
     "title": "发送进度",
     "inProgress": "进行中",
     "recent": "近期",
-    "emptyInProgress": "暂无进行中的公告",
+    "emptyInProgress": "暂无进行中公告",
     "emptyRecent": "暂无近期公告",
     "noAnnouncements": "暂无公告",
     "loading": "发送进度加载中……",

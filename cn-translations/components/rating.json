@@ -138,12 +138,12 @@
       "editLevel": "编辑关卡",
       "copied": "已复制！",
       "copyLink": "复制链接",
-      "settle": "评级为 {{difficulty}}",
+      "settle": "定级为 {{difficulty}}",
       "block": "停用自动评级",
       "unblock": "恢复自动评级"
     },
     "marks": {
-      "rankable": "可评级",
+      "rankable": "可定级",
       "ratingOff": "评级已关闭",
       "judgementLimit": "判定限制",
       "keyLimit": "键数限制",

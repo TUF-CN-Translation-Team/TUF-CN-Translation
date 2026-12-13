@@ -141,7 +141,7 @@
       "discard": "放弃并重新开始",
       "deckSize": "本次评级关卡数量",
       "deckSizeCustom": "自定义",
-      "peekHint": "共 {{peeks}} 次查看机会（每 5 个关卡 1 次）",
+      "peekHint": "共有{{peeks}}次查看机会（每 5 个关卡有 1 次查看机会）",
       "requestBands": "排除关卡（按自动评级）",
       "requestBandsHint": "勾选以排除指定自动评级范围的关卡",
       "sort": "优先级",

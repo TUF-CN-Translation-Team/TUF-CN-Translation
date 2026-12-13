@@ -134,12 +134,12 @@
           },
           "fields": {
             "title": "字段",
-            "intro": "",
+            "intro": "使用“field:value”将搜索文件的一部分。使用“field=value”将搜索完整值。若搜索内容中包含逗号则应在搜索条件中添加引号。",
             "examples": {
-              "file": "",
-              "text": "",
-              "status": "",
-              "percent": ""
+              "file": "使用<b><code>file=pages/home.json</code></b>将仅搜索该文件。使用<b><code>file:home</code></b>将匹配名称。",
+              "text": "使用<b><code>text:\\\"hello, world\\\"</code></b>将搜索翻译文本。使用<b><code>en:welcome</code></b>将仅搜索英文原文。使用<b><code>tr:预览模式</code></b>将仅搜索已打开翻译文本。",
+              "status": "使用<b><code>status:missing</code></b>将搜索仍有缺失字符串的文件。类似还有<b><code>complete</code></b>，<b><code>extra</code></b>和<b><code>empty</code></b>。",
+              "percent": "使用<b><code>percent:&lt;100</code></b>将搜索未完成的文件。使用<b><code>percent:&gt;=80</code></b>将搜索完整了至少80%的文件。"
             }
           },
           "filters": {
@@ -149,8 +149,8 @@
               "namespace": "命名空间将列表限制为common，pages或components.",
               "missing": "缺失字符串使用“显示”，“隐藏”或“仅”",
               "extra": "“多余键值”针对那些未包含在英文原文中的键值执行同样的操作。",
-              "combined": "",
-              "sort": ""
+              "combined": "搜索结果必须同时满足筛选设置和搜索条件。",
+              "sort": "排序设置将按文件名称，完成度或翻译文件在硬盘上的大小排序文件列表。未创建文件没有大小数据。"
             }
           }
         },
@@ -160,35 +160,35 @@
             "desc": "使用方法：<code>field:value</code>。值中可使用空格。"
           },
           "operatorEquals": {
-            "title": "",
-            "desc": ""
+            "title": "确切匹配",
+            "desc": "使用<code>field=value</code>将匹配完整文件名、键值或字符串。"
           },
           "operatorComma": {
-            "title": "",
-            "desc": ""
+            "title": "和",
+            "desc": "逗号表示所有条件都必须满足。"
           },
           "operatorPipe": {
-            "title": "",
-            "desc": ""
+            "title": "或",
+            "desc": "竖线表示满足任一条件即可。例如<code>ns:pages | ns:common</code>"
           },
           "operatorNot": {
-            "title": "",
-            "desc": ""
+            "title": "排除",
+            "desc": "使用<code>\\\\!ns:common</code>将隐藏common中的文件。使用<code>\\\\!status:complete</code>将隐藏已完成的文件。"
           },
           "file": {
-            "title": "",
-            "desc": ""
+            "title": "文件名称",
+            "desc": "使用<code>file</code>，<code>path</code>和<code>name</code>搜索文件路径。例如，使用<code>file=home</code>将匹配文件<code>pages/home.json</code>。"
           },
           "ns": {
-            "title": "",
-            "desc": ""
+            "title": "命名空间",
+            "desc": "<code>ns</code>或 <code>namespace</code>为以下三者中的一个：<code>common</code>，<code>pages</code>或<code>components</code>。"
           },
           "key": {
-            "title": "",
-            "desc": ""
+            "title": "键值",
+            "desc": "使用<code>key:helper.title</code>将匹配键值路径。使用<code>key=helper.title</code>将仅匹配该键值。"
           },
           "text": {
-            "title": "",
+            "title": "文本",
             "desc": "使用<code>text</code>，<code>value</code>和<code>content</code>将同时在英文原文和已打开翻译文件中搜索字符串值。"
           },
           "en": {
@@ -196,16 +196,16 @@
             "desc": "使用<code>en:welcome</code>将仅搜索英文原文。"
           },
           "tr": {
-            "title": "",
-            "desc": ""
+            "title": "翻译文本",
+            "desc": "使用<code>tr</code>或<code>target</code>将仅搜索已打开翻译文本。"
           },
           "status": {
-            "title": "",
-            "desc": ""
+            "title": "进度",
+            "desc": "使用<code>missing</code>将搜索仍有英文字符串需要翻译的文件。使用<code>complete</code>将搜索所有文件。使用<code>extra</code>将搜索有多余键值的文件。使用<code>empty</code>将搜索没有已翻译文本的文件。 <code>done</code>和<code>complete</code>结果相同。"
           },
           "percent": {
-            "title": "",
-            "desc": ""
+            "title": "已完成百分比",
+            "desc": "<code>percent:100</code>为确切数值。 <code>&lt;</code>，<code>&gt;</code>，<code>&lt;=</code>和<code>&gt;=</code>设置一个界限，与<code>percent:&lt;100</code>相同。"
           }
         }
       }

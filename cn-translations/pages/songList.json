@@ -56,11 +56,32 @@
       "groups": {
         "basics": {
           "title": "按名称搜索",
-          "intro": "纯文本将匹配歌曲名称和别名。逗号用来结合两个搜索条件。"
+          "intro": "纯文本将匹配歌曲名称和别名。逗号用来结合两个搜索条件。",
+          "examples": {
+            "id": "使用<b><code>#203</code></b>将搜索使用该ID的歌曲。",
+            "and": "使用<b><code>coma, time:>2m</code></b>表示名称条件和时长条件都要满足。",
+            "name": "使用<b><code>coma</code></b>将匹配歌曲名称或别名中包含该文本的歌曲。"
+          }
         },
         "artists": {
           "title": "艺术家数量",
-          "intro": "“artists:” 筛选项将筛选有多少艺术家创作了一首歌曲。"
+          "intro": "“artists:” 筛选项将筛选有多少艺术家创作了一首歌曲。",
+          "examples": {
+            "exact": "使用<b><code>artists:2</code></b>将搜索有两位艺术家的歌曲。",
+            "min": "使用<b><code>artists:2+</code></b>将搜索至少有两位艺术家的歌曲。",
+            "range": "使用<b><code>artists:2-4</code></b>将搜索有两到四位艺术家的歌曲。"
+          }
+        },
+        "length": {
+          "title": "歌曲时长",
+          "intro": "搜索条件“time:”使用与关卡搜索时“关卡长度”相同的单位。没有已测定歌曲时长的歌曲不显示。打开排序选项以按时长排序。",
+          "examples": {
+            "longer": "使用<b><code>time:>3m</code></b>将搜索时长大于3分钟的歌曲。",
+            "shorter": "使用<b><code>time:<50s</code></b>将搜索时长小于50秒的歌曲。",
+            "range": "使用<b><code>time:>=2m, time:<5m</code></b>将搜索时长不小于2分钟且小于5分钟的歌曲。",
+            "withName": "使用<b><code>camellia, time:>4m</code></b>表示同时搜索满足名称条件和最小时长的歌曲。",
+            "plainMs": "<b><code>time:>180000</code></b> —— 纯数字单位为毫秒。"
+          }
         }
       },
       "fields": {
@@ -70,19 +91,27 @@
         },
         "operatorNot": {
           "title": "排除",
-          "desc": "<code>\\\\!time:>10m</code> 筛选项将保留时长不超过10分钟的歌曲。没有时长信息的歌曲保持隐藏。"
+          "desc": "使用<code>\\\\!time:>10m</code>筛选项将保留时长不超过10分钟的歌曲。没有时长信息的歌曲保持隐藏。"
         },
         "hashtag": {
-          "title": "歌曲ID"
+          "title": "歌曲ID",
+          "desc": "使用 <code>#123</code> 将查找使用该ID的歌曲。粘贴歌曲页面链接效果相同。"
         },
         "time": {
-          "title": "歌曲时长"
+          "title": "歌曲时长",
+          "desc": "按已测定歌曲时长进行筛选。使用<code>h</code>，<code>m</code>，<code>s</code>和 <code>ms</code>表示单位或纯数字表示毫秒。"
         },
         "opGt": {
-          "title": "相对"
+          "title": "相对",
+          "desc": "使用<code>></code>，<code><</code>，<code>>=</code>和<code><=</code>将设置一个界限。<code>time:3m</code>没有符号表示确切数值。"
         },
         "operatorComma": {
-          "title": "和（AND）"
+          "title": "和（AND）",
+          "desc": "逗号表示输入框内的所有条件都必须满足。"
+        },
+        "operatorColon": {
+          "title": "字段匹配",
+          "desc": "使用<code>field:value</code>。对于歌曲时长，值内可以设置界限，例如<code>>3m</code>。"
         }
       },
       "subtitle": "按名称查找歌曲，或根据时长在列表中按与关卡中“谱面时长”的筛选逻辑相同的方式筛选。"
