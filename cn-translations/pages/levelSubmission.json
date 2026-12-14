@@ -67,10 +67,13 @@
     "videoLink": "视频链接",
     "charter": "谱师",
     "directLink": "下载/工坊/压缩文件",
-    "evidence": "凭证"
+    "evidence": "凭证",
+    "genAiAcknowledged": "生成式AI确认"
   },
   "warnings": {
-    "pendingProfiles": "下列个人资料将被创建："
+    "pendingProfiles": "下列个人资料将被创建：",
+    "genAiAcknowledge": "我确认我已遵守了生成式AI的要求：",
+    "genAiRequired": "请确认你遵守了参与艺术家的生成式AI要求"
   },
   "roles": {
     "charters": "采音师",

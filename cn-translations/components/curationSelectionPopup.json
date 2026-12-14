@@ -15,7 +15,7 @@
     "searchTypes": "搜索类型……",
     "noneSelected": "未选类型 — 不限制",
     "noneExcluded": "未排除",
-    "remove": "移除"
+    "remove": "删除"
   },
   "multiSelectHint": "点击单行可多选，使用下方按钮应用。",
   "loading": "正在加载精选关卡……",

@@ -61,7 +61,7 @@
     "previous": "上一页",
     "confirm": "确认",
     "add": "添加",
-    "remove": "移除",
+    "remove": "删除",
     "update": "更新",
     "upload": "上传",
     "return": "返回",
@@ -146,5 +146,21 @@
   },
   "videoResolver": {
     "resolving": "正在解析短链接……"
+  },
+  "genAi": {
+    "stance": {
+      "none": "无",
+      "declined": "已拒绝",
+      "allowed": "已允许",
+      "conditional": "有条件使用"
+    },
+    "chip": {
+      "allowed": "已允许使用生成式AI",
+      "conditional": "有条件使用生成式AI",
+      "declined": "不允许使用生成式AI"
+    },
+    "conditions": {
+      "tooltipAria": "查看生成式AI情况说明"
+    }
   }
 }

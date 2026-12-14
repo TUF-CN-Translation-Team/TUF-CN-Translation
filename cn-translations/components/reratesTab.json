@@ -21,6 +21,6 @@
     "buttons": {
         "edit": "编辑关卡",
         "remove": "删除关卡",
-        "removeTooltip": "移除但不进行公布"
+        "removeTooltip": "删除但不进行公布"
     }
 }

@@ -265,7 +265,7 @@
     "grantSuccess": "礼物已赠予。",
     "grantError": "无法赠予访问。",
     "retractAction": "取消",
-    "retractConfirm": "确定取消 {{name}} 的访问权限？该用户的剩余时长将被移除。",
+    "retractConfirm": "确定取消 {{name}} 的访问权限？该用户的剩余时长将被删除。",
     "retracting": "撤回中……",
     "retractSuccess": "赠予已取消。",
     "retractError": "无法取消赠予。",

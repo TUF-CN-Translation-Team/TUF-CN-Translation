@@ -34,6 +34,6 @@
     "userNotFound": "未找到用户",
     "alreadyHighestRole": "用户已拥有最高身份",
     "alreadyLowestRole": "用户已拥有最低身份",
-    "noRoleToRemove": "用户没有可移除的身份"
+    "noRoleToRemove": "用户没有可删除的身份"
   }
 }

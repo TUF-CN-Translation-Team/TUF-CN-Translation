@@ -12,7 +12,7 @@
     "typesNoneSelected": "尚未选择类型。",
     "typesNoResults": "没有匹配的类型。",
     "typesNoneAvailable": "没有可再分配的类型。",
-    "removeType": "移除类型",
+    "removeType": "删除类型",
     "addType": "添加类型",
     "type": "精选类型",
     "selectType": "选择一个精选关卡类型",
@@ -36,7 +36,7 @@
   "actions": {
     "save": "保存更改",
     "addCuration": "添加精选",
-    "removeCuration": "移除此精选",
+    "removeCuration": "删除此精选",
     "saveAll": "全部保存"
   },
   "warnings": {

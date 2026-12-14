@@ -172,7 +172,7 @@
     "slug": "标识符",
     "name": "名称",
     "empty": "暂无赛事系列。请使用上方表单添加。",
-    "deleteConfirm": "确定删除「{{name}}」？绑定的赛事将解除绑定系列，仅绑定该系列的奖励将被移除。",
+    "deleteConfirm": "确定删除「{{name}}」？绑定的赛事将解除绑定系列，仅绑定该系列的奖励将被删除。",
     "messages": {
       "created": "赛事系列创建成功",
       "updated": "赛事系列更新成功",
@@ -329,7 +329,7 @@
       "owners": "视觉编辑者（所有者）",
       "ownersHint": "可上传赛事与档位视觉资源的用户。上方主办方仍为展示用自由文本。",
       "ownersPlaceholder": "搜索用户并添加为所有者…",
-      "ownersRemove": "移除",
+      "ownersRemove": "删除",
       "status": "状态",
       "track": "赛事赛道",
       "placementMode": "放置模式",

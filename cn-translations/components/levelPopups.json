@@ -159,7 +159,7 @@
       "title": "管理关卡标签",
       "currentTags": "当前标签",
       "noTags": "未分配标签",
-      "removeTag": "移除标签",
+      "removeTag": "删除标签",
       "addTags": "添加标签",
       "searchPlaceholder": "搜索标签中……",
       "loading": "加载标签中……",
@@ -231,8 +231,8 @@
       "dropEvents": "删除事件",
       "keepEvents": "保留事件",
       "tooltips": {
-        "dropEvents": "从关卡中移除选中的事件和滤镜",
-        "keepEvents": "仅保留选中的事件并移除滤镜"
+        "dropEvents": "从关卡中删除选中的事件和滤镜",
+        "keepEvents": "仅保留选中的事件并删除滤镜"
       },
       "selectEventsPlaceholder": {
         "drop": "选择要删除的事件",
@@ -242,9 +242,9 @@
       "customBackground": "使用自定义背景颜色",
       "color": "颜色：",
       "opacity": "不透明度：",
-      "removeForegroundFlash": "移除前景闪光",
-      "dropFilters": "移除滤镜：",
-      "dropFiltersPlaceholder": "选择要移除的滤镜",
+      "removeForegroundFlash": "删除前景闪光",
+      "dropFilters": "删除滤镜：",
+      "dropFiltersPlaceholder": "选择要删除的滤镜",
       "back": "返回",
       "downloadConverted": "下载已转换关卡",
       "downloadV2": "下载 v2 版本"

@@ -209,7 +209,8 @@
           }
         }
       }
-    }
+    },
+    "notepadPosition": "第{{line}}行，第{{col}}列"
   },
   "verifier": {
     "title": "翻译文件校验器",

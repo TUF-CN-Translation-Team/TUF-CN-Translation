@@ -32,7 +32,7 @@
     "avatarUrl": "头像",
     "avatarUrlPlaceholder": "输入头像链接",
     "selectAvatarFile": "选择头像文件",
-    "removeAvatar": "移除",
+    "removeAvatar": "删除",
     "verificationState": "认证状态",
     "tufVerified": "已经 TUF 认证",
     "aliases": "别名",

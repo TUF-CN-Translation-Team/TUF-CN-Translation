@@ -203,7 +203,7 @@
       "tagVoteUnbanConfirm": "允许该玩家再次为社区标签投票？"
     },
     "link": {
-      "hint": "为该用户分配或移除绑定的创作者资料。"
+      "hint": "为该用户分配或删除绑定的创作者资料。"
     },
     "merge": {
       "warning": {
@@ -256,7 +256,9 @@
       "appeal": "应用永久封禁",
       "appealed": "永久封禁已应用。警告梯度已重启。",
       "appealError": "无法应用封禁",
-      "loadError": "无法加载通关规则"
+      "loadError": "无法加载通关规则",
+      "other": "其他",
+      "otherNote": "说明该特殊情况"
     },
     "errors": {
       "updateFailed": "玩家更新失败",

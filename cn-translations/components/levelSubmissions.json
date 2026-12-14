@@ -44,7 +44,7 @@
     "changeArtist": "更改艺术家",
     "addSongRequest": "请求为新歌曲",
     "addArtistRequest": "添加新艺术家",
-    "removeArtist": "移除艺术家",
+    "removeArtist": "删除艺术家",
     "requestTags": "申请标签",
     "allow": "通过",
     "decline": "拒绝",
@@ -60,7 +60,11 @@
   },
   "declinePrompt": {
     "title": "拒绝此谱面？",
-    "message": "提交者会收到通知。你可以选择说明原因。"
+    "message": "提交者会收到通知。你可以选择说明原因。",
+    "other": "其他",
+    "rulesMessage": "请选择该关卡违反的所有规则。",
+    "otherNotePlaceholder": "请说明该特殊情况。这将被发送至提交者。",
+    "notePlaceholder": "对提交者可选的备注"
   },
   "labels": {
     "levelName": "关卡",
@@ -90,7 +94,7 @@
     "artistUpdated": "艺术家更新成功",
     "songRequestAdded": "歌曲请求添加成功",
     "artistRequestAdded": "曲师请求添加成功",
-    "artistRequestRemoved": "曲师请求移除成功"
+    "artistRequestRemoved": "曲师请求删除成功"
   },
   "warnings": {
     "pendingProfiles": "将申请创建下列个人资料：",
@@ -137,4 +141,4 @@
     "removeArtistRequestFailed": "曲师请求删除失败",
     "processing": "提交项目处理失败"
   }
-} 
+}

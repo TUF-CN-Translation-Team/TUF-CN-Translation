@@ -108,6 +108,10 @@
       "discordThreadReopened": "Discord 子区已重新开启",
       "autorateSuccess": "自动评级成功",
       "notesCopied": "备注已复制"
+    },
+    "kinds": {
+      "difficulty": "评级",
+      "curation": "精选"
     }
   },
   "ratingCard": {

@@ -73,7 +73,7 @@
       "freeze": "应用已冻结",
       "unfreeze": "应用已解冻",
       "verify": "应用已验证",
-      "unverify": "已移除验证状态"
+      "unverify": "已删除验证状态"
     },
     "actionFail": {
       "freeze": "冻结失败",

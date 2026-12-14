@@ -10,7 +10,7 @@
   "typesNoneSelected": "未选择类型。",
   "typesNoResults": "无匹配结果",
   "typesNoneAvailable": "无法分配更多类型",
-  "removeType": "移除类型",
+  "removeType": "删除类型",
   "addType": "添加类型",
   "submit": "为 {{count}} 个关卡创建",
   "submitting": "创建中……"

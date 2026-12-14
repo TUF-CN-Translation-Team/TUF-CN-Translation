@@ -162,7 +162,7 @@
   },
   "trustedDevices": {
     "title": "受信任设备",
-    "subtitle": "可跳过双重验证（2FA）的设备。若有不认识的设备请移除。",
+    "subtitle": "可跳过双重验证（2FA）的设备。若有不认识的设备请删除。",
     "empty": "无受信任设备。",
     "thisDevice": "本设备",
     "unknownDevice": "未知设备",
@@ -170,18 +170,18 @@
     "location": "位置",
     "lastUsed": "上次使用",
     "expires": "失效时间",
-    "revoke": "移除",
-    "revokeSuccess": "已移除",
-    "revokeError": "无法移除该设备"
+    "revoke": "删除",
+    "revokeSuccess": "已删除",
+    "revokeError": "无法删除该设备"
   },
   "oauthApps": {
     "title": "已授权应用",
     "subtitle": "可访问你的TUF个人资料的第三方应用和模组。可随时撤销访问权限。",
     "empty": "无已授权应用。",
     "connected": "授权日期",
-    "revoke": "移除",
-    "revokeSuccess": "已移除",
-    "revokeError": "无法移除该应用"
+    "revoke": "删除",
+    "revokeSuccess": "已删除",
+    "revokeError": "无法删除该应用"
   },
   "player": {
     "title": "玩家信息",
@@ -421,9 +421,9 @@
     "dropzonePrimary": "点击或拖拽图片至此",
     "invalidFileType": "不支持的文件类型。请使用.JPEG，.PNG，.WebP，.GIF或.SVG格式的文件。",
     "cropperTitle": "裁剪图像",
-    "removeCustom": "移除自定义横幅",
-    "removedCustom": "自定义横幅已移除",
-    "removeError": "无法移除自定义横幅",
+    "removeCustom": "删除自定义横幅",
+    "removedCustom": "自定义横幅已删除",
+    "removeError": "无法删除自定义横幅",
     "lockedHint": "你已保存自定义横幅，但横幅目前不可用，因为你的帐户未启用自定义横幅功能。作为替代，预设横幅会暂时公开展示。",
     "manifestLoading": "正在加载横幅列表……",
     "manifestLoadError": "无法加载横幅列表。在该问题修复之前仅默认预设横幅可用。"
@@ -570,7 +570,7 @@
     "label": "个人资料模块",
     "counter": "已使用{{used}}个，共{{cap}}个",
     "reset": "恢复默认",
-    "resetConfirm": "将模块恢复至预设？收藏将被移除。你仍然需要保存。",
+    "resetConfirm": "将模块恢复至预设？收藏将被删除。你仍然需要保存。",
     "discard": "放弃更改",
     "saveSuccess": "个人资料模块已保存",
     "saveError": "无法保存个人资料模块",
