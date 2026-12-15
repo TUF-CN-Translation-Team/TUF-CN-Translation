@@ -78,7 +78,7 @@
     "byAdded": "添加日期"
   },
   "search": {
-    "placeholder": "按关卡名称，创作者或难度搜索"
+    "placeholder": "搜索关卡（格式为 field:value）"
   },
   "labels": {
     "totalRatings": "{{count}} 个待评级关卡",

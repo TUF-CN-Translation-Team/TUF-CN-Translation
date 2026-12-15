@@ -274,5 +274,9 @@
       "slot": "前20名中的位置",
       "missingCdn": "此关卡文件不在CDN上，因此预计通关不会计入排位分中。"
     }
+  },
+  "announcementDelay": {
+    "button": "设置定时公告",
+    "buttonActive": "已设置定时公告"
   }
 }

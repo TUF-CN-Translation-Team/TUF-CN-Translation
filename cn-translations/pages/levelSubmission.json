@@ -122,5 +122,9 @@
   },
   "tooltips": {
     "downloadImport": "将从该链接尝试下载谱面压缩文件"
+  },
+  "announcementDelay": {
+    "button": "设置定时公告",
+    "buttonActive": "已设置定时公告"
   }
 }

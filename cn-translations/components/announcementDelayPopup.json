@@ -1,0 +1,35 @@
+{
+  "title": "定时公告",
+  "close": "关闭",
+  "cancel": "取消",
+  "save": "保存",
+  "dontAnnounce": "不发送公告",
+  "dontAnnounceHint": "使用垃圾箱图标以在公告列表中删除公告项目。",
+  "willAnnounceIn": "",
+  "willNotAnnounce": "",
+  "willNotAnnounceLevel": "",
+  "previewPlaceholder": "",
+  "minutesLabel": "",
+  "hoursLabel": "",
+  "daysLabel": "",
+  "datetimeLabel": "",
+  "modes": {
+    "minutes": "分钟",
+    "hours": "小时",
+    "days": "天",
+    "datetime": "具体日期"
+  },
+  "duration": {
+    "days_one": "{{count}}天",
+    "days_other": "{{count}}天",
+    "hours_one": "{{count}}小时",
+    "hours_other": "{{count}}小时",
+    "minutes_one": "{{count}}分钟",
+    "minutes_other": "{{count}}分钟"
+  },
+  "errors": {
+    "past": "",
+    "max": "",
+    "invalid": ""
+  }
+}
