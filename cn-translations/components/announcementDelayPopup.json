@@ -1,0 +1,35 @@
+{
+  "title": "定时公告",
+  "close": "关闭",
+  "cancel": "取消",
+  "save": "保存",
+  "dontAnnounce": "不发送公告",
+  "dontAnnounceHint": "使用垃圾箱图标以在公告列表中删除公告项目。",
+  "willAnnounceIn": "将在{{time}}后发送公告",
+  "willNotAnnounce": "此通关记录将不公告",
+  "willNotAnnounceLevel": "此关卡将不公告",
+  "previewPlaceholder": "请选择定时时间以预览公告时间",
+  "minutesLabel": "自此分钟数",
+  "hoursLabel": "自此小时数",
+  "daysLabel": "自此天数",
+  "datetimeLabel": "确切公告日期",
+  "modes": {
+    "minutes": "分钟",
+    "hours": "小时",
+    "days": "天",
+    "datetime": "具体日期"
+  },
+  "duration": {
+    "days_one": "{{count}}天",
+    "days_other": "{{count}}天",
+    "hours_one": "{{count}}小时",
+    "hours_other": "{{count}}小时",
+    "minutes_one": "{{count}}分钟",
+    "minutes_other": "{{count}}分钟"
+  },
+  "errors": {
+    "past": "时间不能早于今天",
+    "max": "定时时间不能超过365天",
+    "invalid": "请输入有效公告时间"
+  }
+}

@@ -39,6 +39,7 @@
     "ePerfect": "稍快",
     "perfectMinus": "-完美",
     "perfect": "完美",
+    "xPerfect": "X完美",
     "perfectPlus": "完美+",
     "lPerfect": "稍慢",
     "tooearly": "提前",
@@ -48,9 +49,8 @@
     "fillRemainingZero": "将剩余判定设为 0",
     "purePerfect": "完美无瑕",
     "purePerfectTooltip": "将“完美”设为 {{count}}，其余判定设为 0",
-    "xPerfect": "X完美",
-    "combinePerfectsTooltip": "当“-完美”和“完美+”的判定数据合并显示时请选择该项",
-    "pureXPerfectTooltip": "将“X完美”设为 {{count}}，其余判定设为 0"
+    "pureXPerfectTooltip": "将“X完美”设为 {{count}}，其余判定设为 0",
+    "combinePerfectsTooltip": "当“-完美”和“完美+”的判定数据合并显示时请选择该项"
   },
   "acc": "精准度：",
   "scoreCalc": "分数：",
@@ -70,6 +70,10 @@
     "willApply": "此关卡有{{count}}个中旋砖块。保存时将从完美数量中减去。",
     "missing": "此关卡没有中旋砖块，因此完美数不会被调整。",
     "perfectLt": "完美数比中旋格数少，因此完美数不会被调整。"
+  },
+  "announcementDelay": {
+    "button": "设置定时公告",
+    "buttonActive": "已设置定时公告"
   },
   "alert": {
     "success": "通关记录提交成功！",

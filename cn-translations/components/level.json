@@ -324,7 +324,7 @@
     "reconnectWarning": "此现有 TUFHelperLite 库将与当前下载合并。在更改任一文件夹之前，会先检查重复关卡是否与最新官方文件匹配。",
     "startReconnect": "合并并重新连接",
     "folderErrors": {
-      "selection_token_invalid": "请重新选择文件夹；之前的选择已过期。",
+      "selection_token_invalid": "请重新选择文件夹，之前的选择已失效。",
       "folder_picker_busy": "另一个文件夹选择窗口已打开。",
       "folder_picker_not_found": "找不到文件夹选择窗口。请重新选择文件夹。",
       "folder_picker_failed": "无法打开文件夹选择窗口。",
@@ -340,8 +340,8 @@
     },
     "states": {
       "idle": "就绪",
-      "copying": "正在复制",
-      "verifying": "正在校验",
+      "copying": "复制中",
+      "verifying": "校验中",
       "switching": "正在变更文件夹",
       "cleaning": "正在清理文件",
       "cleanup_pending": "需要清理文件",

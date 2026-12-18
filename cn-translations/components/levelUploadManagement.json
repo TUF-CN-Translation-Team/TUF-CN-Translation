@@ -3,7 +3,7 @@
   "dropToUpload": "松开以上传",
   "pasteHint": "可拖拽压缩包或粘贴已复制的压缩包以上传",
   "errors": {
-    "invalidZip": "压缩文件无效。支持如下格式：.zip、.rar、.7z、.tar、.tar.gz、.tgz。",
+    "invalidZip": "压缩文件无效。",
     "invalidZipSize": "压缩文件过大（最大 {{maxSize}} MB）",
     "fetchFailed": "获取关卡文件失败",
     "uploadFailed": "上传关卡文件失败",
@@ -24,7 +24,7 @@
       },
       "songFiles": {
         "title": "音乐文件",
-        "size": "({{size}} MB)"
+        "size": "（{{size}} MB）"
       },
       "currentTarget": "当前选中：{{name}}"
     }

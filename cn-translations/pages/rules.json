@@ -1,4 +1,9 @@
 {
+  "title": "规则",
+  "tabs": {
+    "pass": "通关记录规则",
+    "censor": "Censored 条件"
+  },
   "loading": "正在加载规则信息……",
   "groupNav": "情况分组",
   "loadError": "无法加载规则。",
@@ -7,6 +12,8 @@
   "censorIntro": "以下为当某个关卡被评为 Censored 时评级员使用的说明。取决于关卡的限制条件保留在各种条件的说明文本中。",
   "censorMetaTitle": "Censored 条件",
   "censorMetaDescription": "当一个关卡被评为 Censored 时将使用这些说明。",
+  "passMetaTitle": "通关记录规则",
+  "passMetaDescription": "TUF的通关记录提交规则，包括警告次数如何累计。",
   "censorOnLevel": "Censored 原因",
   "warningPoints_one": "警告次数+{{count}}",
   "warningPoints_other": "警告次数+{{count}}",
@@ -23,12 +30,5 @@
     "days_other": "{{count}} 天",
     "hours_one": "{{count}} 小时",
     "hours_other": "{{count}} 小时"
-  },
-  "title": "规则",
-  "tabs": {
-    "pass": "通关记录规则",
-    "censor": "Censored 条件"
-  },
-  "passMetaTitle": "通关记录规则",
-  "passMetaDescription": "TUF的通关记录提交规则，包括警告次数如何累计。"
+  }
 }

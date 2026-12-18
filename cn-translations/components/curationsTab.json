@@ -2,7 +2,7 @@
   "noCurations": "暂无需要公告的精选关卡",
   "noRerates": "暂无需要公告的精选重评",
   "errors": {
-    "removeLevel": "移除 {{song}} 失败，请重试。"
+    "removeLevel": "删除 {{song}} 失败，请重试。"
   },
   "card": {
     "title": "{{song}} - {{artist}}",
@@ -11,7 +11,7 @@
   },
   "buttons": {
     "edit": "编辑关卡",
-    "remove": "不发公告并移除",
-    "removeTooltip": "不发公告并移除"
+    "remove": "删除公告项目",
+    "removeTooltip": "删除公告项目，不发布公告"
   }
 }

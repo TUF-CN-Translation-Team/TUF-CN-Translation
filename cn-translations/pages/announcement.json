@@ -20,17 +20,32 @@
     "selectAll": "全选",
     "deselectAll": "取消全选",
     "announce": "公告选中项目",
-    "announcing": "公告发布中……"
+    "announcing": "公告发布中……",
+    "delayedList": "定时公告",
+    "mainList": "返回队列"
   },
   "success": {
-    "queued": "公告已加入队列。请在侧边栏查看进度。"
+    "queued": "公告已加入队列。请在侧边栏查看进度。",
+    "scheduled": "已将{{count}}项通关记录移动至定时公告列表。",
+    "delaySaved": "定时公告已保存。",
+    "returned": "已挪回公告队列。",
+    "removed": "已删除公告项目。"
   },
   "errors": {
     "fetchFailed": "获取项目失败，请重试。",
     "announceFailed": "公告发布失败，请重试。",
     "invalidIds": "部分选中项目的 ID 无效。",
     "discordBlocked": "Discord webhook 已被临时封锁。请于 {{time}} 后重试。",
-    "discardFailed": "公告取消失败。"
+    "discardFailed": "公告取消失败。",
+    "delayFailed": "定时公告保存失败。",
+    "returnFailed": "通关记录返回公告列表失败。",
+    "removeFailed": "通关记录删除失败。"
+  },
+  "delay": {
+    "returnConfirm": "将此通关记录挪回至公告队列？定时时间将被清除。",
+    "removeConfirm": "删除该通关记录的公告项目？",
+    "empty": "无定时通关记录",
+    "scheduledIn": "将于{{time}}后发送公告"
   },
   "gate": {
     "banner": "Discord 发送系统已被封锁。{{time}} 后重试。"

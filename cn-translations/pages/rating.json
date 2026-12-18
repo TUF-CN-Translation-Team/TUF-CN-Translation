@@ -39,10 +39,10 @@
     "manageRaters": "管理评级员",
     "help": "评级指南",
     "topRaters": "评级员排行榜",
+    "topCurators": "精选委员排行榜",
     "zenMode": "沉浸模式",
     "resumeZenMode": "继续沉浸模式",
-    "announcements": "公告",
-    "topCurators": "精选委员排行榜"
+    "announcements": "公告"
   },
   "toggles": {
     "detailedView": {
@@ -78,7 +78,7 @@
     "byAdded": "添加日期"
   },
   "search": {
-    "placeholder": "按关卡名称，创作者或难度搜索"
+    "placeholder": "搜索关卡（格式为 field:value）"
   },
   "labels": {
     "totalRatings": "{{count}} 个待评级关卡",

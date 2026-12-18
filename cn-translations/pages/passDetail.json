@@ -150,6 +150,10 @@
         "label": "完美",
         "value": "{{count}}"
       },
+      "xPerfect": {
+        "label": "X完美",
+        "value": "{{count}}"
+      },
       "perfectMinus": {
         "label": "-完美",
         "value": "{{count}}"
@@ -176,10 +180,6 @@
       },
       "tooLate": {
         "label": "太慢！！",
-        "value": "{{count}}"
-      },
-      "xPerfect": {
-        "label": "X完美",
         "value": "{{count}}"
       }
     }

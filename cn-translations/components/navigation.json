@@ -64,11 +64,11 @@
         "privacyPolicy": "隐私政策",
         "aboutUs": "关于我们",
         "resources": "资料",
+        "rules": "规则",
         "mods": "模组",
         "apiDocs": "API 文档",
         "assets": "资源",
-        "developers": "开发者门户",
-        "rules": "规则"
+        "developers": "开发者门户"
       },
       "user": {
         "myProfile": "个人资料",

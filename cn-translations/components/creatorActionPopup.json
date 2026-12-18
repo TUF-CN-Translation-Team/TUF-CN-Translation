@@ -80,7 +80,7 @@
       "splitFailed": "拆分创作者失败",
       "fetchDiscordFailed": "获取 Discord 用户失败",
       "updateDiscordFailed": "更新 Discord 信息失败",
-      "removeDiscordFailed": "移除 Discord 信息失败",
+      "removeDiscordFailed": "删除 Discord 信息失败",
       "unlinkFailed": "解绑用户失败"
     },
     "success": {
@@ -88,7 +88,7 @@
       "merged": "创作者合并成功",
       "split": "创作者拆分成功",
       "discordUpdated": "Discord 信息更新成功",
-      "discordRemoved": "Discord 信息移除成功",
+      "discordRemoved": "Discord 信息删除成功",
       "userUnlinked": "用户解绑成功"
     }
   }

@@ -26,7 +26,7 @@
     "dragDropOrClick": "拖拽文件至此或点击上传",
     "removeAvatar": "删除头像",
     "removing": "正在删除……",
-    "confirmRemove": "你确定移除你的头像吗？此操作不可撤销。"
+    "confirmRemove": "你确定删除你的头像吗？此操作不可撤销。"
   },
   "nicknameMoved": {
     "hint": "昵称在 设置 ➔ 玩家 中更改。"
@@ -93,12 +93,12 @@
     "synced": "已同步",
     "rename": "重命名",
     "renamePrompt": "通行密钥名称",
-    "delete": "移除",
-    "deleteConfirm": "移除通行密钥\"{{name}}\"？",
+    "delete": "删除",
+    "deleteConfirm": "删除通行密钥\"{{name}}\"？",
     "addSuccess": "通行密钥已添加",
     "addError": "无法添加通行密钥",
-    "deleteSuccess": "通行密钥已移除",
-    "deleteError": "无法移除通行密钥",
+    "deleteSuccess": "通行密钥已删除",
+    "deleteError": "无法删除通行密钥",
     "unsupported": "此浏览器不支持通行密钥。"
   },
   "linkedAccounts": {
@@ -142,8 +142,8 @@
     "successCanceled": "已取消注销账户。",
     "errorSchedule": "无法安排注销账户。",
     "errorCancel": "无法取消注销账户。",
-    "includeCreatorCheckbox": "同时移除我的创作者资料与谱面参与信息。仅由我制作的关卡将隐藏（软删除）且不再显示创作者；合作谱面仅移除我的参与信息。",
-    "pendingIncludesCreator": "删除执行时将移除创作者资料，删除参与信息（创作者显示为未知），单人关卡软删除以保留谱面文件。"
+    "includeCreatorCheckbox": "同时删除我的创作者资料与谱面参与信息。仅由我制作的关卡将隐藏（软删除）且不再显示创作者；合作谱面仅删除我的参与信息。",
+    "pendingIncludesCreator": "删除执行时将删除创作者资料，删除参与信息（创作者显示为未知），单人关卡软删除以保留谱面文件。"
   }
 }
 

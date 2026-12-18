@@ -203,7 +203,7 @@
       "tagVoteUnbanConfirm": "允许该玩家再次为社区标签投票？"
     },
     "link": {
-      "hint": "为该用户分配或移除绑定的创作者资料。"
+      "hint": "为该用户分配或删除绑定的创作者资料。"
     },
     "merge": {
       "warning": {
@@ -246,7 +246,9 @@
       "standing": "已生效：{{active}}个，待办：{{cap}}个中的{{pending}}个。已生效梯度：{{bans}}。",
       "pickPlaceholder": "选择规则",
       "removeRule": "删除 {{title}}",
+      "other": "其他",
       "note": "该操作的可选备注",
+      "otherNote": "说明该特殊情况",
       "apply": "应用已选规则",
       "applied": "规则已应用",
       "applyError": "无法应用规则",
@@ -268,7 +270,7 @@
       "mergeFailed": "玩家合并失败",
       "mergeSelf": "不能将玩家与自己合并",
       "noticeFailed": "发送提醒失败",
-      "noticeLength": "备注不能超过 4000 个字符"
+      "noticeLength": "备注不能超过{{max}}个字符"
     },
     "success": {
       "updated": "玩家更新成功",

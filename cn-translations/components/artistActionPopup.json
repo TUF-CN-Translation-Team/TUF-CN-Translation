@@ -15,7 +15,10 @@
     "avatarUrlPlaceholder": "输入头像链接",
     "avatarCdnInfo": "CDN 托管的头像只能通过上传或删除的方式更改。",
     "verificationState": "认证状态",
-    "tufVerified": "已经 TUF 认证"
+    "tufVerified": "已经 TUF 认证",
+    "genAiStance": "生成式AI立场",
+    "genAiConditions": "生成式AI情况",
+    "genAiConditionsPlaceholder": "当允许生成式AI时填写。（最多2000字符）将在立场信息下显示为提示。"
   },
   "merge": {
     "info": "将此艺术家合并至另一位艺术家。所有数据都将被转移。",
@@ -76,7 +79,7 @@
     "deleteAvatar": "删除头像",
     "selectAvatar": "选择头像文件",
     "addRelation": "添加所属团队",
-    "removeRelation": "移除所属团队"
+    "removeRelation": "删除所属团队"
   },
   "messages": {
     "updated": "艺术家更新成功",
@@ -90,7 +93,7 @@
     "evidenceDeleted": "凭证删除成功",
     "entityExtraInfoUpdated": "额外信息更新成功",
     "relationAdded": "所属团队添加成功",
-    "relationRemoved": "所属团队移除成功"
+    "relationRemoved": "所属团队删除成功"
   },
   "errors": {
     "updateFailed": "更新艺术家失败",

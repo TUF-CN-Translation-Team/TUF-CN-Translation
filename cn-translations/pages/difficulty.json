@@ -78,11 +78,11 @@
         "title": "⚠️ 警告：危险操作 ⚠️",
         "message": "你将要删除此等级：{{name}}",
         "description": "此操作：",
-        "points": [
-          "无法恢复",
-          "将影响该等级下的所有关卡",
-          "在删除之前必须做好备份"
-        ],
+        "points": {
+          "0": "无法恢复",
+          "1": "将影响该等级下的所有关卡",
+          "2": "在删除之前必须做好备份"
+        },
         "highlight": "请确保你已经做好了备份！"
       }
     }
@@ -152,7 +152,7 @@
       "icon": {
         "label": "图标（可选）",
         "preview": "预览",
-        "remove": "移除图标"
+        "remove": "删除图标"
       },
       "createButton": "创建",
       "cancelButton": "取消",
@@ -171,7 +171,7 @@
       "icon": {
         "label": "图标（可选）",
         "preview": "预览",
-        "remove": "移除图标"
+        "remove": "删除图标"
       },
       "updateButton": "更新",
       "cancelButton": "取消",
@@ -183,7 +183,7 @@
     "delete": {
       "title": "删除标签",
       "message": "你确定删除标签 \"{{name}}\" 吗？",
-      "description": "此操作不可撤销。此标签将从所有关卡中移除。",
+      "description": "此操作不可撤销。此标签将从所有关卡中删除。",
       "deleteButton": "删除",
       "cancelButton": "取消"
     },
@@ -229,4 +229,4 @@
       "deleteFailed": "分组删除失败"
     }
   }
-} 
+}

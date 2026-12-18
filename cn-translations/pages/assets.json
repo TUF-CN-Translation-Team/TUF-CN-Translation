@@ -4,7 +4,7 @@
     "description": "The Universal Forums 上所有资源的目录视图，包括标签、难度、精选类型、SVG 图标，以及位于 components/common/icons 和 src/assets 目录下的静态文件。"
   },
   "header": {
-    "title": "资源文件",
+    "title": "资源文件列表",
     "lede": "本页汇总展示全部资源文件（标签、难度、精选类型），以及位于 <code>components/common/icons</code> 与 <code>src/assets</code> 目录下的 SVG 图标与静态文件。"
   },
   "sections": {

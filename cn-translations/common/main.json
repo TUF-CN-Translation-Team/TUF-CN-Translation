@@ -61,7 +61,7 @@
     "previous": "上一页",
     "confirm": "确认",
     "add": "添加",
-    "remove": "移除",
+    "remove": "删除",
     "update": "更新",
     "upload": "上传",
     "return": "返回",
@@ -114,6 +114,18 @@
     "allowed": "已授权",
     "tuf_verified": "已经 TUF 认证"
   },
+  "genAi": {
+    "label": "AI立场",
+    "stance": {
+      "none": "无",
+      "conditional": "有条件使用",
+      "declined": "已拒绝",
+      "allowed": "已允许"
+    },
+    "conditions": {
+      "tooltipAria": "查看生成式AI情况说明"
+    }
+  },
   "pass": {
     "updated": "通关记录已更新",
     "deleted": "通关记录已删除",
@@ -143,8 +155,5 @@
     "unlistedNote": "不公开列出的视频将保持隐藏。",
     "allowAccess": "允许访问频道",
     "loadFailed": "无法加载你的YouTube视频"
-  },
-  "videoResolver": {
-    "resolving": "正在解析短链接……"
   }
 }

@@ -262,8 +262,8 @@
           "body": "{{artist}} - {{song}} 已被添加为 {{difficultyNames}} 的参考关卡。"
         },
         "removed": {
-          "title": "已从参考关卡中移除",
-          "body": "{{artist}} - {{song}} 已从 {{difficultyNames}} 的参考关卡中移除。"
+          "title": "已从参考关卡中删除",
+          "body": "{{artist}} - {{song}} 已从 {{difficultyNames}} 的参考关卡中删除。"
         },
         "type": {
           "title": "参考关卡类型已更改",
