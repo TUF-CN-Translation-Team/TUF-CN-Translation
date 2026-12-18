@@ -61,12 +61,6 @@
         "confirm": {
           "message": "确认更新此玩家的 Discord 信息？"
         }
-      },
-      "creatorAssignment": {
-        "searchLabel": "搜索并选择创作者",
-        "typeToSearch": "输入以搜索创作者……",
-        "assign": "分配创作者",
-        "searchPlaceholder": "输入以搜索创作者……"
       }
     },
     "errors": {

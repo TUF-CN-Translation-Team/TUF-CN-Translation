@@ -33,6 +33,9 @@
   },
   "tooltip": "未知难度。仍然可以提交，但请确保管理员能够读懂。正确的难度格式范例：G13；P7~P13；21.1+；19~20.0+",
   "suffixTooltip": "这将被放在曲名之后。例如，在此处输入 \"<bold>Nerfed</bold>\" 将显示为 \"曲名 <bold>Nerfed</bold>\"",
+  "tooltips": {
+    "downloadImport": "将从该链接尝试下载谱面压缩文件"
+  },
   "buttons": {
     "addCharter": "添加采音师",
     "addVfxer": "添加特效师",
@@ -46,6 +49,10 @@
     "requestTags": "申请标签",
     "submit": "提交",
     "submitWait": "……"
+  },
+  "announcementDelay": {
+    "button": "设置定时公告",
+    "buttonActive": "已设置定时公告"
   },
   "alert": {
     "success": "关卡提交成功！",
@@ -119,12 +126,5 @@
     "body": "有人通关你的谱面时，要接收通知吗？",
     "enable": "开启",
     "dismiss": "暂不"
-  },
-  "tooltips": {
-    "downloadImport": "将从该链接尝试下载谱面压缩文件"
-  },
-  "announcementDelay": {
-    "button": "设置定时公告",
-    "buttonActive": "已设置定时公告"
   }
 }

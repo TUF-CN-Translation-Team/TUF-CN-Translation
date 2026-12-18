@@ -125,9 +125,9 @@
     "sections": {
       "difficultyBreakdown": {
         "title": "关卡统计列表",
+        "display": "显示为",
         "expand": "展开",
-        "collapse": "收起",
-        "display": "显示为"
+        "collapse": "收起"
       }
     },
     "funFacts": {

@@ -14,7 +14,13 @@
       "saveChanges": "保存更改",
       "help": "帮助",
       "switchToExtended": "切换到扩展视图",
-      "switchToCompact": "切换到紧凑视图"
+      "switchToCompact": "切换到紧凑视图",
+      "goToCuration": "查看精选",
+      "goToDifficulty": "查看难度"
+    },
+    "tabs": {
+      "charting": "采音",
+      "vfx": "特效"
     },
     "watch": {
       "watchDifficulty": "关注 {{name}} 参考关卡",
@@ -51,8 +57,29 @@
         "K+": "Keycount+ - 包含极高按键数（16K+）游戏或复杂按键数模式的关卡。"
       }
     },
+    "curationHelp": {
+      "title": "精选参考列表",
+      "description": "按精选类型分类的采音和特效参考关卡列表。超管可按与难度参考列表相同的方式编辑该列表。",
+      "charting": {
+        "title": "采音",
+        "body": "C0到C3和O1到O3。使用类别标签为关卡分组，例如 Planetary，Galactic，Universal 或 Balancing issues。"
+      },
+      "vfx": {
+        "title": "特效",
+        "body": "V0到V3。特效与难度无关。类别为相同列表中的可选标签。"
+      },
+      "types": {
+        "title": "类别",
+        "body": "类别为自由形式的标签，比如 Planetary 和 Balancing issues。"
+      }
+    },
     "editMode": {
       "placeholder": "输入关卡 ID，使用逗号分隔",
+      "curationPlaceholder": "Planetary: 123, 456",
+      "curationFormat": {
+        "typed": "有类型：Planetary: 123, 456",
+        "noType": "无类型：123, 456"
+      },
       "help": {
         "title": "参考列表系统",
         "description": "参考系统使用字母组合对参考列表进行分类：",
@@ -72,13 +99,13 @@
         },
         "rules": {
           "title": "规则",
-          "list": [
-            "每行可以有一个类型前缀",
-            "不同类型可以组合（例如 RI、TK）",
-            "关卡 ID 必须用逗号分隔",
-            "空行将被忽略",
-            "非类型参考列表单独占一行"
-          ]
+          "list": {
+            "0": "每行可以有一个类型前缀",
+            "1": "不同类型可以组合（例如 RI、TK）",
+            "2": "关卡 ID 必须用逗号分隔",
+            "3": "空行将被忽略",
+            "4": "非类型参考列表单独占一行"
+          }
         }
       }
     }

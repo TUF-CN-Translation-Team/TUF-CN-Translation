@@ -177,6 +177,17 @@
       }
     }
   },
+  "curationDisplay": {
+    "openButton": "精选显示设置",
+    "openButtonTitle": "选择哪个精选显示在关卡上",
+    "title": "精选显示设置",
+    "close": "关闭",
+    "empty": "未被精选",
+    "blockLabel": "从精选页面中隐藏",
+    "toastSaved": "精选显示设置已保存",
+    "toastError": "精选显示保存失败",
+    "blockedTooltip": "精选已被创作者禁用"
+  },
   "payloadSwap": {
     "openButton": "信息互换",
     "openButtonTitle": "与另一个关卡互换信息",
@@ -206,15 +217,15 @@
     "toastRemoved": "已解绑",
     "shareChart": "采音",
     "shareVfx": "特效",
+    "shareScore": "已评级",
+    "subgroupNone": "无",
     "errors": {
       "sameLevel": "不能将关卡与自己绑定",
       "alreadyLinked": "该关卡已在此组中",
       "add": "关卡绑定失败",
       "remove": "绑定取消失败",
       "saveShare": "共享设置更新失败"
-    },
-    "subgroupNone": "无",
-    "shareScore": "已评级"
+    }
   },
   "download": {
     "title": "下载选项",
@@ -261,16 +272,5 @@
     "searchPlaceholder": "搜索创作者…",
     "noResults": "没有匹配的创作者",
     "keepSelfOwner": "自己是所有者时不能把自己删除"
-  },
-  "curationDisplay": {
-    "blockedTooltip": "精选已被创作者禁用",
-    "toastError": "精选显示保存失败",
-    "blockLabel": "从精选页面中隐藏",
-    "title": "精选显示设置",
-    "empty": "未被精选",
-    "openButtonTitle": "选择哪个精选显示在关卡上",
-    "close": "关闭",
-    "toastSaved": "精选显示设置已保存",
-    "openButton": "精选显示设置"
   }
 }

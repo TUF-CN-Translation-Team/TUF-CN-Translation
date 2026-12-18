@@ -2,8 +2,8 @@
   "title": "编辑关卡精选",
   "description": "自定义此关卡的精选设置",
   "descriptionLevel": "选择精选类型（标签），并编辑本关卡的描述、CSS 与颜色。每个关卡只有一条精选记录承载这些内容。",
-  "rowTitle": "精选 {{n}}",
   "emptyHint": "暂无精选。点击下方添加，或直接保存以清空本关卡全部精选。",
+  "rowTitle": "精选 {{n}}",
   "form": {
     "types": "精选类型",
     "typesCurrent": "已选类型",

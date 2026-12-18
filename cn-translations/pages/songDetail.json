@@ -12,12 +12,12 @@
     "evidence": "凭证",
     "levels": "关卡"
   },
+  "duration": {
+    "aria": "时长 {{duration}}"
+  },
   "backToList": "返回",
   "errors": {
     "notFound": "未找到歌曲",
     "loadFailed": "歌曲加载失败"
-  },
-  "duration": {
-    "aria": "时长 {{duration}}"
   }
 }

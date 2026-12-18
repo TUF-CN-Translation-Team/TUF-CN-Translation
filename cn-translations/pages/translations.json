@@ -17,6 +17,8 @@
     "ping": "定位",
     "stop": "退出",
     "start": "重启",
+    "modeTitle": "翻译模式",
+    "modeBody": "该选项在你重新打开之前将保持关闭。关闭时其他标签页将隐藏翻译工具。",
     "stopped": "翻译模式已关闭。其他页面将隐藏翻译工具提示。",
     "unsupported": "该浏览器无法连接其他页面。请使用正确的Chrome，Edge或火狐浏览器版本。",
     "chipWaiting": "翻译模式已开启。请打开翻译工具页面。",
@@ -68,7 +70,7 @@
     "notepadSource": "英文原文",
     "notepadTarget": "翻译文本",
     "notepadPrefill": "预填并整理",
-    "notepadPrefillDone": "已整理{{file}}已匹配英文原文文件。",
+    "notepadPrefillDone": "已整理{{file}}以匹配英文原文文件。",
     "notepadMissingCount": "缺失键值数目：{{count}}",
     "notepadExtraCount": "多余键值数目：{{count}}",
     "notepadJsonValid": "JSON格式正确",
@@ -76,6 +78,7 @@
     "notepadFillMode": "编辑文本",
     "notepadRawMode": "原始文件",
     "notepadSave": "保存",
+    "notepadPosition": "第{{line}}行，第{{col}}列",
     "notepadClose": "关闭",
     "notepadInvalid": "该文件非有效JSON文件。",
     "notepadError": "无法打开文件。",
@@ -209,8 +212,7 @@
           }
         }
       }
-    },
-    "notepadPosition": "第{{line}}行，第{{col}}列"
+    }
   },
   "verifier": {
     "title": "翻译文件校验器",

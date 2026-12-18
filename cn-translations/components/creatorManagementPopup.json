@@ -246,7 +246,9 @@
       "standing": "已生效：{{active}}个，待办：{{cap}}个中的{{pending}}个。已生效梯度：{{bans}}。",
       "pickPlaceholder": "选择规则",
       "removeRule": "删除 {{title}}",
+      "other": "其他",
       "note": "该操作的可选备注",
+      "otherNote": "说明该特殊情况",
       "apply": "应用已选规则",
       "applied": "规则已应用",
       "applyError": "无法应用规则",
@@ -256,9 +258,7 @@
       "appeal": "应用永久封禁",
       "appealed": "永久封禁已应用。警告梯度已重启。",
       "appealError": "无法应用封禁",
-      "loadError": "无法加载通关规则",
-      "other": "其他",
-      "otherNote": "说明该特殊情况"
+      "loadError": "无法加载通关规则"
     },
     "errors": {
       "updateFailed": "玩家更新失败",
@@ -270,7 +270,7 @@
       "mergeFailed": "玩家合并失败",
       "mergeSelf": "不能将玩家与自己合并",
       "noticeFailed": "发送提醒失败",
-      "noticeLength": "备注不能超过 4000 个字符"
+      "noticeLength": "备注不能超过{{max}}个字符"
     },
     "success": {
       "updated": "玩家更新成功",

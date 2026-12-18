@@ -18,10 +18,10 @@
     }
   },
   "card": {
-    "by": "关卡设计 {{creator}}"
+    "by": "关卡设计：{{creator}}"
   },
   "loading": {
     "featured": "正在加载精选关卡……",
     "recent": "正在加载最近关卡……"
   }
-} 
+}

@@ -3,13 +3,13 @@
   "loading": "加载中……",
   "errors": {
     "loadGuilds": "加载 Discord 服务器失败",
-    "createGuild": "创建服务器失败",
-    "updateGuild": "更新服务器失败",
-    "deleteGuild": "删除服务器失败",
-    "createRole": "创建身份组失败",
-    "updateRole": "更新身份组失败",
-    "deleteRole": "删除身份组失败",
-    "reorderRoles": "重排身份组顺序失败"
+    "createGuild": "服务器创建失败",
+    "updateGuild": "服务器更新失败",
+    "deleteGuild": "服务器删除失败",
+    "createRole": "身份组创建失败",
+    "updateRole": "身份组更新失败",
+    "deleteRole": "身份组删除失败",
+    "reorderRoles": "身份组顺序重排失败"
   },
   "success": {
     "guildCreated": "服务器创建成功",
@@ -76,7 +76,7 @@
   },
   "confirmClose": {
     "title": "未保存更改",
-    "message": "你有未保存更改。你确定关闭页面吗？",
+    "message": "你有未保存更改。确定关闭页面吗？",
     "discard": "放弃更改"
   }
 }

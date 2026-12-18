@@ -113,6 +113,13 @@
         }
       }
     },
+    "shortcuts": {
+      "title": "快捷键",
+      "description": "当评级页面或翻译编辑器打开时用于确认操作或保存的快捷键。",
+      "label": "保存快捷键",
+      "ctrlEnter": "Ctrl / Cmd + Enter",
+      "ctrlS": "Ctrl / Cmd + S"
+    },
     "privacy": {
       "title": "隐私",
       "publicFollows": {
@@ -120,13 +127,6 @@
         "description": "切换是否在关注者列表中显示你。关闭后，你会和其他选择此选项的人一起显示为“隐藏关注者”。",
         "error": "无法更新关注者列表可见性"
       }
-    },
-    "shortcuts": {
-      "title": "快捷键",
-      "ctrlEnter": "Ctrl / Cmd + Enter",
-      "ctrlS": "Ctrl / Cmd + S",
-      "label": "保存快捷键",
-      "description": "当评级页面或翻译编辑器打开时用于确认操作或保存的快捷键。"
     }
   },
   "sessions": {

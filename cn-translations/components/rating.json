@@ -1,6 +1,10 @@
 {
   "detailPopup": {
     "closeButton": "关闭弹窗",
+    "kinds": {
+      "difficulty": "评级",
+      "curation": "精选"
+    },
     "labels": {
       "creator": "制作者：",
       "currentDifficulty": "当前难度：",
@@ -108,10 +112,6 @@
       "discordThreadReopened": "Discord 子区已重新开启",
       "autorateSuccess": "自动评级成功",
       "notesCopied": "备注已复制"
-    },
-    "kinds": {
-      "difficulty": "评级",
-      "curation": "精选"
     }
   },
   "ratingCard": {
@@ -183,16 +183,16 @@
       },
       "extras": {
         "title": "额外评级功能",
-        "features": [
-          {
+        "features": {
+          "0": {
             "title": "评论中的ID链接",
             "description": "你可以在评论区添加关卡 ID，例如 “#1527”。这将自动将其转换为 idPrefixDontChange:1527"
           },
-          {
+          "1": {
             "title": "隐藏投票",
             "description": "你可以通过在搜索栏中添加 \"-vote\" 来隐藏处于投票中的关卡。"
           }
-        ]
+        }
       },
       "averaging": {
         "title": "平均评级",

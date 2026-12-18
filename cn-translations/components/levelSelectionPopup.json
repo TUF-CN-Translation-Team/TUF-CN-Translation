@@ -5,7 +5,7 @@
   "descriptionAdd": "选择关卡以按默认设置添加至精选关卡",
   "filters": {
     "search": "搜索关卡",
-    "searchPlaceholder": "按歌曲、艺术家或创作者搜索……"
+    "searchPlaceholder": "按歌曲，艺术家或创作者搜索……"
   },
   "loading": "正在加载关卡",
   "empty": "未找到关卡",

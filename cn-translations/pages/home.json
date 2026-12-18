@@ -65,12 +65,12 @@
       "aboutUs": "关于我们",
       "levels": "关卡",
       "resources": "资料",
+      "rules": "规则",
       "mods": "模组",
       "privacyPolicy": "隐私政策",
       "termsOfService": "服务条款",
       "apiDocs": "API 文档",
-      "developers": "开发者门户",
-      "rules": "规则"
+      "developers": "开发者门户"
     },
     "community": {
       "title": "社区链接",

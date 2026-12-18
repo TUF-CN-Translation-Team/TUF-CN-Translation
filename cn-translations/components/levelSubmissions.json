@@ -61,10 +61,10 @@
   "declinePrompt": {
     "title": "拒绝此谱面？",
     "message": "提交者会收到通知。你可以选择说明原因。",
-    "other": "其他",
     "rulesMessage": "请选择该关卡违反的所有规则。",
-    "otherNotePlaceholder": "请说明该特殊情况。这将被发送至提交者。",
-    "notePlaceholder": "对提交者可选的备注"
+    "other": "其他",
+    "notePlaceholder": "对提交者可选的备注",
+    "otherNotePlaceholder": "请说明该特殊情况。这将被发送至提交者。"
   },
   "labels": {
     "levelName": "关卡",

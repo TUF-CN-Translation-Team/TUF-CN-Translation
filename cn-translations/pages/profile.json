@@ -9,6 +9,7 @@
   "emailVerification": "请验证邮箱地址以访问所有功能",
   "emailMissing": "请添加邮箱地址以访问所有功能",
   "banned": "你的账号已被封禁",
+  "passWarnings": "已有{{active}}次警告生效，{{pending}}次警告处于宽限期内。{{cap}}次警告将导致封禁。",
   "bannedUntil": "你的账号已被封禁至 {{date}}",
   "accountScheduledDeletion": "你的账号已安排在 {{date}} 注销。在此之前可在“编辑个人资料”中取消。",
   "accountScheduledDeletionWithCreator": "你的账号已安排在 {{date}} 注销，并将删除创作者资料（删除参与信息、单人谱面软删除）。在此之前可在“编辑个人资料”中取消。",
@@ -98,7 +99,7 @@
       "unseriesed": "其他赛事",
       "unknownTournament": "赛事",
       "openPack": "打开地图包",
-      "othersCount": "+{{count}} 其他人"
+      "othersCount": "另有{{count}}人"
     },
     "scoreBreakdown": {
       "title": "分数信息",
@@ -142,9 +143,9 @@
     "difficultyBreakdown": {
       "title": "通关记录统计列表",
       "includeDupes": "包含重击破",
+      "display": "显示为",
       "expand": "展开",
-      "collapse": "收起",
-      "display": "显示为"
+      "collapse": "收起"
     },
     "rankHistory": {
       "title": "名次变化",
@@ -190,6 +191,8 @@
     "expandAria": "显示所有统计数据",
     "collapseAria": "收起统计数据",
     "difficultyHeaderGridCellTooltip": "{{name}} · {{count}} 个通关记录",
+    "difficultyFrameCreditPp": "{{count}}个完美无瑕",
+    "difficultyFrameCreditWf": "{{count}}个世界首通",
     "clearsByTypeTooltip": "通过的关卡数：{{count}}",
     "clearsByTypeTooltipWithReclears": "共{{unique}}个关卡，{{total}}个通关记录",
     "groups": {
@@ -266,9 +269,7 @@
       "GALACTIC": "G级谱面",
       "UNIVERSAL": "U级谱面",
       "SPECIAL": "特殊"
-    },
-    "difficultyFrameCreditPp": "{{count}}个完美无瑕",
-    "difficultyFrameCreditWf": "{{count}}个世界首通"
+    }
   },
   "modules": {
     "missing": "此模块无可展示项目。",
@@ -439,6 +440,5 @@
       "generic": "Discord 身份组刷新失败",
       "tooManyRequests": "请求过多。请稍后再试。（{{retryAfter}}）"
     }
-  },
-  "passWarnings": "已有{{active}}次警告生效，{{pending}}次警告处于宽限期内。{{cap}}次警告将导致封禁。"
+  }
 }

@@ -75,9 +75,14 @@
   },
   "lock": {
     "lock": "锁定提交项目",
+    "confirm": "锁定该提交项目？提交项目锁定时将无法被通过或拒绝。",
     "unlock": "解锁提交项目",
     "lockedHint": "已锁定——无法通过或拒绝",
-    "failed": "更新锁定状态失败",
-    "confirm": "锁定该提交项目？提交项目锁定时将无法被通过或拒绝。"
+    "failed": "更新锁定状态失败"
+  },
+  "announcementRequest": {
+    "afterLabel": "请求发布公告剩余时长：",
+    "afterDetail": "{{date}}（{{time}}）",
+    "skip": "请求不发布公告"
   }
 }
